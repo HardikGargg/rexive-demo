@@ -1,0 +1,93 @@
+# =============================================================================
+# Secrets & credentials  (NEVER commit)
+# =============================================================================
+.env
+.env.*
+!.env.example
+**/.env
+**/.env.*
+!**/.env.example
+
+# Firebase Admin SDK service account key (full admin access — keep private)
+firebase-admin.json
+**/firebase-admin.json
+*-firebase-adminsdk-*.json
+serviceAccountKey.json
+
+# Generic credential files
+*.pem
+*.key
+*.p12
+*.pfx
+credentials.json
+
+# =============================================================================
+# Node / client
+# =============================================================================
+node_modules/
+**/node_modules/
+client/dist/
+client/build/
+.vite/
+*.tsbuildinfo
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+logs/
+*.log
+
+# =============================================================================
+# Python / server
+# =============================================================================
+.venv/
+**/.venv/
+venv/
+env/
+__pycache__/
+**/__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+*.egg-info/
+dist/
+build/
+
+# Sentence-transformers / HF model cache (can be GBs)
+.cache/
+**/.cache/
+models/
+
+# =============================================================================
+# OS / editor
+# =============================================================================
+.DS_Store
+Thumbs.db
+desktop.ini
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# =============================================================================
+# Vercel / deploy artifacts
+# =============================================================================
+.vercel/
+.next/
+
+# =============================================================================
+# Local data dumps you don't want on GitHub
+# =============================================================================
+# Uncomment if these CSVs get large or are regenerated:
+# conferences_database.csv
+# conferences_database.legacy.csv
+# data/

@@ -1,0 +1,50 @@
+{
+  "total_rows": 1714,
+  "errors": [],
+  "error_count": 0,
+  "warnings": [],
+  "warning_count": 0,
+  "stats": {
+    "by_domain": {
+      "computer_science": 1057,
+      "business_economics": 73,
+      "medicine": 70,
+      "physical_sciences": 58,
+      "environmental_earth": 50,
+      "law": 48,
+      "life_sciences": 48,
+      "social_sciences": 48,
+      "education": 47,
+      "management_logistics": 47,
+      "humanities_arts": 45,
+      "engineering": 42,
+      "agriculture_food": 41,
+      "multidisciplinary": 40
+    },
+    "by_type": {
+      "journal": 369,
+      "conference": 1345
+    },
+    "by_source_quality": {
+      "verified": 473,
+      "curated": 327,
+      "indexed": 914
+    },
+    "cs_share_pct": 61.7,
+    "cs_rows_with_url_or_dblp": 182,
+    "cs_url_coverage_pct": 17.2,
+    "journal_rows": 369,
+    "journals_with_issn_or_oa": 68,
+    "journal_id_coverage_pct": 18.4,
+    "alias_count": 1740,
+    "aliased_venue_keys": 1371
+  },
+  "acceptance": {
+    "placeholder_urls_in_catalog": 0,
+    "rows_missing_required_fields": 0,
+    "cs_url_target_met": false,
+    "journal_id_target_met": false,
+    "alias_target_met": true,
+    "cs_share_target_met": false
+  }
+}

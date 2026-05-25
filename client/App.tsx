@@ -1,0 +1,199 @@
+import React, { useState, useEffect } from 'react';
+import { BrowserRouter, Routes, Route, Navigate, useParams, useNavigate } from 'react-router-dom';
+import { onAuthChange, type FirebaseUser } from './firebase';
+import { apiFetch } from './services/api';
+import { fetchNotifications, markAllRead, subscribeToNotifications } from './services/notificationService';
+
+import Login from './components/auth/Login';
+import OnboardingWizard from './components/auth/OnboardingWizard';
+import Sidebar from './components/layout/Sidebar';
+import Header from './components/layout/Header';
+import ForYouHome from './components/home/ForYouHome';
+import VenuesBrowse from './components/venues/VenuesBrowse';
+import VenueDashboard from './components/venues/VenueDashboard';
+import FellowshipsBrowse from './components/fellowships/FellowshipsBrowse';
+import ProfileView from './components/profile/ProfileView';
+import SettingsView from './components/profile/SettingsView';
+
+import type { RexiveUser, UserProfile, Notification } from './types';
+
+// ─── Dark mode helper ────────────────────────────────────────────────────────
+const useDarkMode = () => {
+  const [dark, setDark] = useState(() => window.matchMedia('(prefers-color-scheme: dark)').matches);
+  useEffect(() => {
+    document.documentElement.classList.toggle('dark', dark);
+  }, [dark]);
+  return { dark, toggle: () => setDark(d => !d) };
+};
+
+// ─── Protected layout ────────────────────────────────────────────────────────
+const AppLayout: React.FC<{
+  rexUser: RexiveUser;
+  profile: UserProfile | null;
+  notifications: Notification[];
+  onMarkAllRead: () => void;
+  onProfileUpdate: () => void;
+  onSignOut: () => void;
+}> = ({ rexUser, profile, notifications, onMarkAllRead, onProfileUpdate, onSignOut }) => {
+  const navigate = useNavigate();
+
+  const handleVenueClick = (id: string) => navigate(`/venues/${id}`);
+
+  return (
+    <div className="flex min-h-screen bg-slate-50 dark:bg-zinc-950">
+      <Sidebar dbUserId={rexUser.user_id} onVenueClick={handleVenueClick} />
+      <div className="ml-64 flex-1 flex flex-col min-h-screen">
+        <Header notifications={notifications} onMarkAllRead={onMarkAllRead} />
+        <main className="flex-1 p-8 max-w-6xl w-full mx-auto">
+          <Routes>
+            <Route path="/" element={
+              <ForYouHome dbUserId={rexUser.user_id} hasProfile={!!profile?.has_vector} />
+            } />
+            <Route path="/venues" element={<VenuesBrowse dbUserId={rexUser.user_id} />} />
+            <Route path="/venues/:id" element={<VenueDashboardPage dbUserId={rexUser.user_id} />} />
+            <Route path="/fellowships" element={<FellowshipsBrowse dbUserId={rexUser.user_id} />} />
+            <Route path="/fellowships/:id" element={<FellowshipsBrowse dbUserId={rexUser.user_id} />} />
+            <Route path="/profile" element={<ProfileView user={rexUser} profile={profile} />} />
+            <Route path="/settings" element={
+              <SettingsView user={rexUser} profile={profile} onProfileUpdate={onProfileUpdate} onSignOut={onSignOut} />
+            } />
+            <Route path="*" element={<Navigate to="/" replace />} />
+          </Routes>
+        </main>
+      </div>
+    </div>
+  );
+};
+
+const VenueDashboardPage: React.FC<{ dbUserId: number }> = ({ dbUserId }) => {
+  const { id } = useParams<{ id: string }>();
+  return <VenueDashboard venueId={id!} dbUserId={dbUserId} />;
+};
+
+// ─── Root App ─────────────────────────────────────────────────────────────────
+const App: React.FC = () => {
+  useDarkMode();
+
+  const [firebaseUser, setFirebaseUser] = useState<FirebaseUser | null | undefined>(undefined); // undefined = loading
+  const [rexUser,      setRexUser]      = useState<RexiveUser | null>(null);
+  const [profile,      setProfile]      = useState<UserProfile | null>(null);
+  const [notifications, setNotifications] = useState<Notification[]>([]);
+  const [needsOnboarding, setNeedsOnboarding] = useState(false);
+  const [syncLoading,  setSyncLoading]  = useState(false);
+  const [syncError,    setSyncError]    = useState<string | null>(null);
+
+  // Firebase auth state
+  useEffect(() => {
+    return onAuthChange(user => {
+      setFirebaseUser(user);
+      if (!user) { setRexUser(null); setProfile(null); setNeedsOnboarding(false); setSyncError(null); }
+    });
+  }, []);
+
+  // Sync to Supabase when Firebase user changes
+  useEffect(() => {
+    if (!firebaseUser) return;
+    setSyncLoading(true);
+    setSyncError(null);
+    apiFetch('/api/v1/auth/sync', {
+      method: 'POST',
+      body: JSON.stringify({
+        displayName: firebaseUser.displayName,
+        email:       firebaseUser.email,
+        photoUrl:    firebaseUser.photoURL,
+      }),
+    })
+      .then(res => {
+        if (!res.ok) throw new Error(`Server error ${res.status}`);
+        return res.json();
+      })
+      .then((data: { user: RexiveUser; needs_onboarding: boolean }) => {
+        setRexUser(data.user);
+        setNeedsOnboarding(data.needs_onboarding);
+      })
+      .catch((err: Error) => setSyncError(err.message ?? 'Could not reach server. Is it running?'))
+      .finally(() => setSyncLoading(false));
+  }, [firebaseUser]);
+
+  // Load profile when we have a user
+  const loadProfile = () => {
+    if (!rexUser) return;
+    apiFetch('/api/v1/profile')
+      .then(res => res.ok ? res.json() : null)
+      .then(setProfile)
+      .catch(console.error);
+  };
+
+  useEffect(() => { loadProfile(); }, [rexUser]);
+
+  // Notifications
+  useEffect(() => {
+    if (!rexUser) return;
+    fetchNotifications(rexUser.user_id).then(setNotifications).catch(console.error);
+
+    const channel = subscribeToNotifications(rexUser.user_id, (n) => {
+      setNotifications(prev => [n, ...prev]);
+    });
+    return () => { channel.unsubscribe(); };
+  }, [rexUser]);
+
+  const handleMarkAllRead = async () => {
+    if (!rexUser) return;
+    await markAllRead(rexUser.user_id);
+    setNotifications(prev => prev.map(n => ({ ...n, is_read: true })));
+  };
+
+  const handleSignOut = () => {
+    setRexUser(null);
+    setProfile(null);
+    setFirebaseUser(null);
+  };
+
+  // ── Loading state ──
+  if (firebaseUser === undefined || syncLoading) {
+    return (
+      <div className="min-h-screen flex items-center justify-center bg-white dark:bg-black">
+        <div className="flex flex-col items-center gap-4">
+          <div className="w-10 h-10 bg-black dark:bg-white rounded-xl flex items-center justify-center">
+            <span className="text-white dark:text-black font-black text-xl">R</span>
+          </div>
+          <div className="w-6 h-6 border-2 border-slate-200 border-t-black dark:border-neutral-700 dark:border-t-white rounded-full animate-spin" />
+        </div>
+      </div>
+    );
+  }
+
+  // ── Not authenticated ──
+  if (!firebaseUser || !rexUser) {
+    return (
+      <BrowserRouter>
+        <Login onSuccess={() => {}} serverError={syncError} />
+      </BrowserRouter>
+    );
+  }
+
+  // ── Needs onboarding ──
+  if (needsOnboarding) {
+    return (
+      <BrowserRouter>
+        <OnboardingWizard onFinish={() => { setNeedsOnboarding(false); loadProfile(); }} />
+      </BrowserRouter>
+    );
+  }
+
+  // ── Authenticated ──
+  return (
+    <BrowserRouter>
+      <AppLayout
+        rexUser={rexUser}
+        profile={profile}
+        notifications={notifications}
+        onMarkAllRead={handleMarkAllRead}
+        onProfileUpdate={loadProfile}
+        onSignOut={handleSignOut}
+      />
+    </BrowserRouter>
+  );
+};
+
+export default App;

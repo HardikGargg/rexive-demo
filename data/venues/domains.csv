@@ -1,0 +1,48 @@
+domain_slug,domain_label,subfield_slug,subfield_label
+medicine,Medicine & Health Sciences,oncology,Oncology
+medicine,Medicine & Health Sciences,cardiology,Cardiology
+medicine,Medicine & Health Sciences,neurology,Neurology
+medicine,Medicine & Health Sciences,general,General Medicine
+life_sciences,Life Sciences & Biology,genomics,Genomics & Molecular Biology
+life_sciences,Life Sciences & Biology,ecology,Ecology & Evolution
+life_sciences,Life Sciences & Biology,bioinformatics,Bioinformatics
+life_sciences,Life Sciences & Biology,general,General Biology
+physical_sciences,Physical Sciences & Mathematics,physics,Physics
+physical_sciences,Physical Sciences & Mathematics,chemistry,Chemistry
+physical_sciences,Physical Sciences & Mathematics,mathematics,Mathematics
+physical_sciences,Physical Sciences & Mathematics,astronomy,Astronomy & Space Science
+engineering,Engineering & Technology,electrical,Electrical & Electronics
+engineering,Engineering & Technology,mechanical,Mechanical & Aerospace
+engineering,Engineering & Technology,biomedical,Biomedical Engineering
+engineering,Engineering & Technology,general,General Engineering
+computer_science,Computer Science,ai_ml,AI & Machine Learning
+computer_science,Computer Science,systems,Systems & Networking
+computer_science,Computer Science,security,Security & Cryptography
+computer_science,Computer Science,databases,Databases & Information Systems
+computer_science,Computer Science,hci,Human-Computer Interaction
+computer_science,Computer Science,theory,Theory & Algorithms
+computer_science,Computer Science,se,Software Engineering
+computer_science,Computer Science,cv,Computer Vision & Graphics
+computer_science,Computer Science,general,General / Other
+business_economics,Business & Economics,economics,Economics
+business_economics,Business & Economics,finance,Finance
+business_economics,Business & Economics,management,Management
+management_logistics,Management & Logistics,operations,Operations Research
+management_logistics,Management & Logistics,supply_chain,Supply Chain & Logistics
+social_sciences,Social Sciences,sociology,Sociology
+social_sciences,Social Sciences,psychology,Psychology
+social_sciences,Social Sciences,political_science,Political Science
+social_sciences,Social Sciences,geography,Geography
+humanities_arts,Humanities & Arts,literature,Literature & Linguistics
+humanities_arts,Humanities & Arts,history,History
+humanities_arts,Humanities & Arts,philosophy,Philosophy
+humanities_arts,Humanities & Arts,arts,Arts & Fine Arts
+law,Law & Legal Studies,general,General Law
+environmental_earth,Environmental & Earth Sciences,earth,Earth Sciences
+environmental_earth,Environmental & Earth Sciences,climate,Climate & Atmospheric Science
+environmental_earth,Environmental & Earth Sciences,ecology_env,Environmental Ecology
+agriculture_food,Agriculture & Food Sciences,crop,Crop & Soil Science
+agriculture_food,Agriculture & Food Sciences,food_tech,Food Science & Technology
+agriculture_food,Agriculture & Food Sciences,animal,Animal Science
+education,Education,general,General Education
+multidisciplinary,Multidisciplinary,general,Multidisciplinary

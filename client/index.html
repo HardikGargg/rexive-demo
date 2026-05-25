@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Rexive | Research Discovery</title>
+    <meta name="description" content="Discover fellowships, grants, venues, and conferences tailored to your research profile." />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        darkMode: 'class',
+        theme: {
+          extend: {
+            fontFamily: {
+              sans: ['Inter', 'sans-serif'],
+              mono: ['JetBrains Mono', 'monospace'],
+            },
+            colors: {
+              brand: {
+                DEFAULT: '#000000',
+                grey: '#71717a',
+              }
+            }
+          },
+        },
+      }
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <style>
+      :root {
+        --rn-accent: #000000;
+        --rn-black: #000000;
+        --rn-border: #f1f5f9;
+        --rn-bg: #ffffff;
+      }
+      .dark {
+        --rn-accent: #ffffff;
+        --rn-black: #ffffff;
+        --rn-bg: #000000;
+        --rn-border: #1a1a1a;
+      }
+      body {
+        font-family: 'Inter', sans-serif;
+        color: var(--rn-black);
+        background-color: #fafafa;
+        -webkit-font-smoothing: antialiased;
+        transition: background-color 0.2s ease, color 0.2s ease;
+      }
+      .dark body {
+        background-color: #000000;
+        color: #f8fafc;
+      }
+      .mono {
+        font-family: 'JetBrains Mono', monospace;
+      }
+      .rx-card {
+        background: white;
+        border-radius: 1rem;
+        border: 1px solid #f1f5f9;
+        transition: box-shadow 0.2s ease, border-color 0.2s ease;
+      }
+      .dark .rx-card {
+        background: #0a0a0a;
+        border-color: #1a1a1a;
+      }
+      .rx-card:hover {
+        box-shadow: 0 4px 20px rgba(0,0,0,0.06);
+        border-color: #e2e8f0;
+      }
+      @keyframes rx-slide-up {
+        from { opacity: 0; transform: translateY(8px); }
+        to   { opacity: 1; transform: translateY(0); }
+      }
+      .animate-rx {
+        animation: rx-slide-up 0.2s ease forwards;
+      }
+    </style>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/main.tsx"></script>
+  </body>
+</html>

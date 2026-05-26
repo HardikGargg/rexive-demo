@@ -29,7 +29,8 @@ def _get_user_vector(firebase_uid: str) -> Optional[list]:
 
 @router.get("/for-you")
 async def for_you(
-    limit: int = Query(20, le=60),
+    limit: int = Query(40, le=80),
+    min_similarity: float = Query(0.15, ge=0.0, le=1.0),
     firebase_uid: str = Depends(get_current_firebase_uid),
 ):
     vector = _get_user_vector(firebase_uid)
@@ -37,14 +38,14 @@ async def for_you(
         # Fall back to featured items if no profile vector yet
         fellowships = (
             _supabase.table("fellowships")
-            .select("id,name,category,funder,deadline,rolling_deadline,website,featured")
+            .select("id,name,category,funder,deadline,rolling_deadline,website,featured,domain")
             .eq("featured", True)
             .limit(8)
             .execute()
         )
         venues = (
             _supabase.table("venues")
-            .select("id,type,acronym,full_name,field,core_rank,website")
+            .select("id,type,acronym,full_name,field,core_rank,website,domain")
             .limit(8)
             .execute()
         )
@@ -58,7 +59,7 @@ async def for_you(
                 "similarity": 0.0,
                 "deadline":  f.get("deadline"),
                 "url":       f.get("website", ""),
-                "meta":      {"category": f.get("category")},
+                "meta":      {"category": f.get("category"), "domain": f.get("domain")},
             })
         for v in (venues.data or []):
             items.append({
@@ -69,7 +70,7 @@ async def for_you(
                 "similarity": 0.0,
                 "deadline":  None,
                 "url":       v.get("website", ""),
-                "meta":      {"tier": v.get("core_rank")},
+                "meta":      {"tier": v.get("core_rank"), "field": v.get("field"), "domain": v.get("domain")},
             })
         return items
 
@@ -78,10 +79,109 @@ async def for_you(
         result = _supabase.rpc("match_discovery", {
             "query_embedding": vector,
             "match_count":     limit,
+            "match_threshold": min_similarity,
         }).execute()
         return result.data or []
     except Exception:
         return []
+
+
+@router.get("/venues")
+async def recommended_venues(
+    limit: int = Query(12, le=30),
+    min_similarity: float = Query(0.15, ge=0.0, le=1.0),
+    firebase_uid: str = Depends(get_current_firebase_uid),
+):
+    """Return venues ranked by similarity to the user's research profile."""
+    vector = _get_user_vector(firebase_uid)
+    if not vector:
+        return []
+
+    try:
+        result = _supabase.rpc("match_venues", {
+            "query_embedding":  vector,
+            "match_count":      limit,
+            "match_threshold":  min_similarity,
+        }).execute()
+        rows = result.data or []
+    except Exception:
+        return []
+
+    # Enrich with next upcoming deadline
+    venue_ids = [str(r["id"]) for r in rows]
+    deadlines: dict[str, str | None] = {}
+    if venue_ids:
+        try:
+            from datetime import date
+            today = date.today().isoformat()
+            events_res = (
+                _supabase.table("venue_events")
+                .select("venue_id,submission_deadline")
+                .in_("venue_id", venue_ids)
+                .gte("submission_deadline", today)
+                .order("submission_deadline")
+                .execute()
+            )
+            seen: set[str] = set()
+            for ev in (events_res.data or []):
+                vid = str(ev["venue_id"])
+                if vid not in seen:
+                    deadlines[vid] = ev.get("submission_deadline")
+                    seen.add(vid)
+        except Exception:
+            pass
+
+    items = []
+    for r in rows:
+        vid = str(r["id"])
+        vtype = r.get("type", "conference")
+        items.append({
+            "item_type": f"venue_{vtype}",
+            "item_id":   vid,
+            "title":     r.get("acronym", ""),
+            "subtitle":  r.get("full_name", ""),
+            "similarity": r.get("similarity", 0.0),
+            "deadline":  deadlines.get(vid),
+            "url":       r.get("website", ""),
+            "meta":      {"tier": r.get("core_rank"), "field": r.get("field")},
+        })
+    return items
+
+
+@router.get("/fellowships")
+async def recommended_fellowships(
+    limit: int = Query(12, le=30),
+    min_similarity: float = Query(0.15, ge=0.0, le=1.0),
+    firebase_uid: str = Depends(get_current_firebase_uid),
+):
+    """Return fellowships ranked by similarity to the user's research profile."""
+    vector = _get_user_vector(firebase_uid)
+    if not vector:
+        return []
+
+    try:
+        result = _supabase.rpc("match_fellowships", {
+            "query_embedding":  vector,
+            "match_count":      limit,
+            "match_threshold":  min_similarity,
+        }).execute()
+        rows = result.data or []
+    except Exception:
+        return []
+
+    items = []
+    for r in rows:
+        items.append({
+            "item_type": "fellowship",
+            "item_id":   r.get("id", ""),
+            "title":     r.get("name", ""),
+            "subtitle":  r.get("funder", ""),
+            "similarity": r.get("similarity", 0.0),
+            "deadline":  r.get("deadline"),
+            "url":       r.get("website", ""),
+            "meta":      {"category": r.get("category"), "country": r.get("country")},
+        })
+    return items
 
 
 @router.get("/closing-soon")

@@ -3,10 +3,14 @@ import { useNavigate } from 'react-router-dom';
 import {
   fetchAllVenues, fetchResearchAreas, toggleFollowVenue,
 } from '../../services/venueService';
+import { fetchRecommendedVenues } from '../../services/discoverService';
 import type { Venue, ResearchArea, VenueFilters, VenueSort } from '../../types';
+import type { DiscoverItem } from '../../types';
+import { RecommendedSection } from '../shared/RecommendedSection';
 
 interface VenuesBrowseProps {
   dbUserId: number | null;
+  hasProfile?: boolean;
 }
 
 // ─── Rank badge ───────────────────────────────────────────────────────────────
@@ -83,6 +87,9 @@ const VenueCard: React.FC<{
             )}
             {venue.open_submission && (
               <span className="text-[8px] font-black bg-emerald-600 text-white px-1.5 py-0.5 rounded uppercase tracking-widest">CFP Open</span>
+            )}
+            {venue.has_deadline_update && (
+              <span className="text-[8px] font-black bg-amber-500 text-white px-1.5 py-0.5 rounded uppercase tracking-widest">Updated</span>
             )}
           </div>
           <h3 className="text-lg font-black text-black dark:text-white tracking-tight leading-tight group-hover:text-violet-600 dark:group-hover:text-violet-400 transition-colors">
@@ -179,6 +186,7 @@ const FilterBar: React.FC<{
           <option value="acronym">A – Z</option>
           <option value="tier">By Tier</option>
           <option value="deadline_soonest">Earliest Deadline</option>
+          <option value="recently_updated">Recently Updated</option>
         </select>
       </div>
 
@@ -226,10 +234,12 @@ const FilterBar: React.FC<{
 };
 
 // ─── Main ─────────────────────────────────────────────────────────────────────
-const VenuesBrowse: React.FC<VenuesBrowseProps> = ({ dbUserId }) => {
-  const [venues,  setVenues]  = useState<Venue[]>([]);
-  const [areas,   setAreas]   = useState<ResearchArea[]>([]);
-  const [loading, setLoading] = useState(true);
+const VenuesBrowse: React.FC<VenuesBrowseProps> = ({ dbUserId, hasProfile = false }) => {
+  const [venues,      setVenues]      = useState<Venue[]>([]);
+  const [areas,       setAreas]       = useState<ResearchArea[]>([]);
+  const [loading,     setLoading]     = useState(true);
+  const [recommended, setRecommended] = useState<DiscoverItem[]>([]);
+  const [recLoading,  setRecLoading]  = useState(false);
   const [q,          setQ]          = useState('');
   const [typeFilter, setTypeFilter] = useState<'' | 'conference' | 'journal'>('');
   const [tierFilter, setTierFilter] = useState<string[]>([]);
@@ -253,6 +263,16 @@ const VenuesBrowse: React.FC<VenuesBrowseProps> = ({ dbUserId }) => {
   useEffect(() => {
     fetchResearchAreas().then(setAreas).catch(console.error);
   }, []);
+
+  // Load recommendations if profile exists
+  useEffect(() => {
+    if (!hasProfile) return;
+    setRecLoading(true);
+    fetchRecommendedVenues(12, 0.15)
+      .then(setRecommended)
+      .catch(console.error)
+      .finally(() => setRecLoading(false));
+  }, [hasProfile]);
 
   useEffect(() => {
     if (debounceRef.current) clearTimeout(debounceRef.current);
@@ -278,6 +298,17 @@ const VenuesBrowse: React.FC<VenuesBrowseProps> = ({ dbUserId }) => {
         </p>
       </div>
 
+      {/* Recommended for You strip */}
+      {(hasProfile || recLoading) && (
+        <RecommendedSection
+          title="Recommended for You"
+          emoji="✨"
+          items={recommended}
+          loading={recLoading}
+          compact
+          skeletonCount={4}
+        />
+      )}
       <FilterBar q={q} onQChange={setQ} typeFilter={typeFilter} onTypeChange={setTypeFilter}
         tierFilter={tierFilter} onTierChange={setTierFilter} areaFilter={areaFilter} onAreaChange={setAreaFilter}
         openOnly={openOnly} onOpenOnlyChange={setOpenOnly} sort={sort} onSortChange={setSort} areas={areas} />

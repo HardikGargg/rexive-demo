@@ -3,11 +3,15 @@ import {
   fetchFellowships, toggleFollowFellowship,
   ALL_CATEGORIES, ALL_COUNTRIES, countryFlag,
 } from '../../services/fellowshipService';
+import { fetchRecommendedFellowships } from '../../services/discoverService';
 import type { Fellowship, FellowshipCategory, FellowshipFilters } from '../../types';
+import type { DiscoverItem } from '../../types';
 import FellowshipDetail from './FellowshipDetail';
+import { RecommendedSection } from '../shared/RecommendedSection';
 
 interface FellowshipsBrowseProps {
   dbUserId: number | null;
+  hasProfile?: boolean;
 }
 
 // ─── Category badge ───────────────────────────────────────────────────────────
@@ -178,10 +182,12 @@ const FilterBar: React.FC<{
 };
 
 // ─── Main ─────────────────────────────────────────────────────────────────────
-const FellowshipsBrowse: React.FC<FellowshipsBrowseProps> = ({ dbUserId }) => {
+const FellowshipsBrowse: React.FC<FellowshipsBrowseProps> = ({ dbUserId, hasProfile = false }) => {
   const [fellowships,     setFellowships]     = useState<Fellowship[]>([]);
   const [loading,         setLoading]         = useState(true);
   const [selectedId,      setSelectedId]      = useState<string | null>(null);
+  const [recommended,     setRecommended]     = useState<DiscoverItem[]>([]);
+  const [recLoading,      setRecLoading]      = useState(false);
   const [q,               setQ]               = useState('');
   const [categoryFilter,  setCategoryFilter]  = useState<FellowshipCategory | ''>('');
   const [countryFilter,   setCountryFilter]   = useState('');
@@ -206,6 +212,16 @@ const FellowshipsBrowse: React.FC<FellowshipsBrowseProps> = ({ dbUserId }) => {
     return () => { if (debounceRef.current) clearTimeout(debounceRef.current); };
   }, [q, categoryFilter, countryFilter, hideExpired, sort, load]);
 
+  // Load recommendations if profile exists
+  useEffect(() => {
+    if (!hasProfile) return;
+    setRecLoading(true);
+    fetchRecommendedFellowships(12, 0.15)
+      .then(setRecommended)
+      .catch(console.error)
+      .finally(() => setRecLoading(false));
+  }, [hasProfile]);
+
   const handleFollowChange = (id: string, following: boolean) => {
     setFellowships(prev => prev.map(f => f.id === id ? { ...f, is_following: following } : f));
   };
@@ -224,6 +240,17 @@ const FellowshipsBrowse: React.FC<FellowshipsBrowseProps> = ({ dbUserId }) => {
         <p className="text-sm text-slate-500 dark:text-slate-400 mt-1">Track deadlines for fellowships, grants, and travel awards worldwide.</p>
       </div>
 
+      {/* Recommended for You strip */}
+      {(hasProfile || recLoading) && (
+        <RecommendedSection
+          title="Recommended for You"
+          emoji="✨"
+          items={recommended}
+          loading={recLoading}
+          compact
+          skeletonCount={4}
+        />
+      )}
       <FilterBar q={q} onQChange={setQ} categoryFilter={categoryFilter} onCategoryChange={setCategoryFilter}
         countryFilter={countryFilter} onCountryChange={setCountryFilter}
         hideExpired={hideExpired} onHideExpiredChange={setHideExpired}

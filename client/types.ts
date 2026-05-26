@@ -66,7 +66,20 @@ export interface Venue {
   papers?: VenuePaper[];
   papers_total?: number;
   has_new_papers?: boolean;
+  has_deadline_update?: boolean;
+  last_update_at?: string | null;
+  recent_updates?: VenueUpdate[];
   is_following?: boolean;
+}
+
+export interface VenueUpdate {
+  id: number;
+  field: string;
+  old_value: string | null;
+  new_value: string | null;
+  source: string | null;
+  year: number | null;
+  logged_at: string;
 }
 
 export interface VenuePaper {
@@ -92,7 +105,7 @@ export interface VenuePapersPage {
   has_more: boolean;
 }
 
-export type VenueSort = 'acronym' | 'tier' | 'deadline_soonest';
+export type VenueSort = 'acronym' | 'tier' | 'deadline_soonest' | 'recently_updated';
 export type PaperSort = 'pub_date_desc' | 'pub_date_asc' | 'citations_desc' | 'created_desc';
 
 export interface VenueFilters {
@@ -151,6 +164,8 @@ export interface FellowshipFilters {
 
 // ─── Discover ─────────────────────────────────────────────────────────────────
 
+export type MatchTier = 'excellent' | 'good' | 'moderate';
+
 export interface DiscoverItem {
   item_type: 'fellowship' | 'venue_conference' | 'venue_journal';
   item_id: string;
@@ -160,7 +175,25 @@ export interface DiscoverItem {
   deadline: string | null;
   url: string;
   meta: Record<string, unknown>;
+  match_tier?: MatchTier;
+  reason?: string;
 }
+
+/** Classify a 0–1 similarity score into a display tier. */
+export const getMatchTier = (similarity: number): MatchTier => {
+  if (similarity >= 0.70) return 'excellent';
+  if (similarity >= 0.40) return 'good';
+  return 'moderate';
+};
+
+/** Derive a one-line "why matched" snippet from a DiscoverItem's meta. */
+export const getMatchReason = (item: DiscoverItem): string => {
+  const meta = item.meta ?? {};
+  if (item.item_type === 'fellowship') {
+    return [meta.domain, meta.category].filter(Boolean).join(' · ') as string;
+  }
+  return [meta.field, meta.tier ? `CORE ${meta.tier}` : null].filter(Boolean).join(' · ') as string;
+};
 
 // ─── Notifications ────────────────────────────────────────────────────────────
 

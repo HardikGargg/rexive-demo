@@ -163,6 +163,30 @@ def upsert_venues(rows: list[dict], dry_run: bool) -> dict[str, str]:
                         venue_key_to_id[r["venue_key"]] = res.data[0]["id"]
                         inserted += 1
                 except Exception as e2:
+                    # Legacy rows seeded in migration 004 share an acronym but lack
+                    # venue_key, so the INSERT side of upsert collides on
+                    # idx_venues_acronym. Fall back to UPDATE-by-acronym.
+                    err_str = str(e2)
+                    is_acronym_conflict = (
+                        "idx_venues_acronym" in err_str
+                        or ("23505" in err_str and "acronym" in err_str.lower())
+                    )
+                    if is_acronym_conflict:
+                        try:
+                            patch = {k: v for k, v in r.items() if v is not None}
+                            res2 = (
+                                client.table("venues")
+                                .update(patch)
+                                .eq("acronym", r["acronym"])
+                                .execute()
+                            )
+                            if res2.data:
+                                venue_key_to_id[r["venue_key"]] = res2.data[0]["id"]
+                                inserted += 1
+                                continue
+                        except Exception as e3:
+                            print(f"    SKIP {r['venue_key']}: acronym-update fallback also failed: {e3}")
+                            continue
                     print(f"    SKIP {r['venue_key']}: {e2}")
 
     # Fill any gaps (rows that existed already and weren't returned)

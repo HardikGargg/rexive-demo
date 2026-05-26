@@ -85,6 +85,22 @@ def _has_new_papers(venue_id: str, seven_days_ago: str) -> bool:
         return False
 
 
+def _has_deadline_update(venue_id: str, since_iso: str) -> bool:
+    try:
+        recent = (
+            _supabase.table("venue_updates_log")
+            .select("id")
+            .eq("venue_id", venue_id)
+            .gte("logged_at", since_iso)
+            .in_("field", ["submission_deadline", "notification_date", "conference_date"])
+            .limit(1)
+            .execute()
+        )
+        return bool(recent.data)
+    except Exception:
+        return False
+
+
 def _fallback_get_all_venues(type_filter: Optional[str] = None) -> list:
     q = _supabase.table("venues").select("*").order("acronym")
     if type_filter:
@@ -183,6 +199,7 @@ async def get_followed_venues(
     firebase_uid: Optional[str] = Depends(get_optional_firebase_uid),
 ):
     seven_days_ago = (datetime.now(timezone.utc) - timedelta(days=7)).isoformat()
+    thirty_days_ago = (datetime.now(timezone.utc) - timedelta(days=30)).isoformat()
     try:
         follows = (
             _supabase.table("user_follows")
@@ -205,10 +222,38 @@ async def get_followed_venues(
             )
             _annotate_with_next_event(v, ev.data or [])
             v["has_new_papers"] = _has_new_papers(v["id"], seven_days_ago)
+            v["has_deadline_update"] = _has_deadline_update(v["id"], thirty_days_ago)
             v["is_following"]   = True
             venues.append(v)
         return venues
     except Exception as e:
+        raise HTTPException(status_code=500, detail=str(e))
+
+
+@router.get("/{venue_id}/updates")
+async def get_venue_updates(
+    venue_id: str,
+    since: Optional[str] = Query(None, description="ISO timestamp; defaults to 30 days ago"),
+    limit: int = Query(20, ge=1, le=100),
+):
+    try:
+        since_iso = since
+        if not since_iso:
+            since_iso = (datetime.now(timezone.utc) - timedelta(days=30)).isoformat()
+
+        res = (
+            _supabase.table("venue_updates_log")
+            .select("id, field, old_value, new_value, source, year, logged_at")
+            .eq("venue_id", venue_id)
+            .gte("logged_at", since_iso)
+            .order("logged_at", desc=True)
+            .limit(limit)
+            .execute()
+        )
+        return res.data or []
+    except Exception as e:
+        if _is_schema_missing(e):
+            return []
         raise HTTPException(status_code=500, detail=str(e))
 
 
@@ -271,6 +316,22 @@ async def get_venue(venue_id: str, user_id: Optional[int] = Query(None)):
             venue["is_following"] = bool(follow_res.data)
         else:
             venue["is_following"] = False
+
+        thirty_days_ago = (datetime.now(timezone.utc) - timedelta(days=30)).isoformat()
+        venue["has_deadline_update"] = _has_deadline_update(venue_id, thirty_days_ago)
+        try:
+            upd = (
+                _supabase.table("venue_updates_log")
+                .select("id, field, old_value, new_value, source, year, logged_at")
+                .eq("venue_id", venue_id)
+                .gte("logged_at", thirty_days_ago)
+                .order("logged_at", desc=True)
+                .limit(5)
+                .execute()
+            )
+            venue["recent_updates"] = upd.data or []
+        except Exception:
+            venue["recent_updates"] = []
 
         return venue
     except HTTPException:

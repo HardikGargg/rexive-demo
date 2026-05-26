@@ -22,7 +22,13 @@ ALTER TABLE venues
   ADD COLUMN IF NOT EXISTS notes            TEXT,
   ADD COLUMN IF NOT EXISTS catalog_imported_at TIMESTAMPTZ;
 
-CREATE UNIQUE INDEX IF NOT EXISTS idx_venues_venue_key ON venues(venue_key) WHERE venue_key IS NOT NULL;
+-- Use a real UNIQUE CONSTRAINT (not a partial index) so PostgREST accepts it
+-- as a valid ON CONFLICT target. Multiple NULL venue_keys are still allowed.
+DO $$ BEGIN
+  ALTER TABLE venues ADD CONSTRAINT venues_venue_key_key UNIQUE (venue_key);
+EXCEPTION WHEN duplicate_object THEN NULL;
+END $$;
+
 CREATE INDEX IF NOT EXISTS idx_venues_domain   ON venues(domain);
 CREATE INDEX IF NOT EXISTS idx_venues_subfield ON venues(subfield);
 

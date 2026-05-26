@@ -1,8 +1,8 @@
 import { apiFetch } from './api';
-import type { Venue, ResearchArea, VenueFilters, VenuePapersPage, VenueEvent } from '../types';
+import type { Venue, ResearchArea, VenueFilters, VenuePapersPage, VenueEvent, VenueUpdate } from '../types';
 
-export type { Venue, ResearchArea, VenueFilters, VenuePapersPage, VenueEvent };
-export type VenueSort = 'acronym' | 'tier' | 'deadline_soonest';
+export type { Venue, ResearchArea, VenueFilters, VenuePapersPage, VenueEvent, VenueUpdate };
+export type VenueSort = 'acronym' | 'tier' | 'deadline_soonest' | 'recently_updated';
 export type PaperSort = 'pub_date_desc' | 'pub_date_asc' | 'citations_desc' | 'created_desc';
 
 export interface VenuePaperFilters {
@@ -87,6 +87,19 @@ export const fetchVenuePaperYears = async (venueId: string): Promise<number[]> =
 
 export const fetchVenueRelatedPapers = async (venueId: string, limit = 15) => {
   const res = await apiFetch(`/api/v1/venues/${venueId}/related-papers?limit=${limit}`);
+  if (!res.ok) return [];
+  return res.json();
+};
+
+export const fetchVenueUpdates = async (
+  venueId: string,
+  since?: string,
+  limit = 20,
+): Promise<VenueUpdate[]> => {
+  const qs = new URLSearchParams();
+  if (since) qs.set('since', since);
+  qs.set('limit', String(limit));
+  const res = await apiFetch(`/api/v1/venues/${venueId}/updates?${qs.toString()}`);
   if (!res.ok) return [];
   return res.json();
 };

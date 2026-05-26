@@ -64,6 +64,9 @@ const VenueRow: React.FC<{
           {venue.has_new_papers && (
             <span className="text-[8px] font-black bg-violet-600 text-white px-1 py-0.5 rounded uppercase tracking-widest flex-shrink-0">NEW</span>
           )}
+          {venue.has_deadline_update && (
+            <span className="text-[8px] font-black bg-amber-500 text-white px-1 py-0.5 rounded uppercase tracking-widest flex-shrink-0">UPD</span>
+          )}
           {venue.core_rank && venue.core_rank !== 'N/A' && (
             <span className={`text-[8px] font-bold px-1 py-0.5 rounded border flex-shrink-0 ${
               venue.core_rank === 'A*' ? 'border-amber-400 text-amber-600 dark:text-amber-400 bg-amber-50 dark:bg-amber-900/20'

@@ -38,6 +38,7 @@ const AppLayout: React.FC<{
   const navigate = useNavigate();
 
   const handleVenueClick = (id: string) => navigate(`/venues/${id}`);
+  const hasProfile = !!profile?.has_vector;
 
   return (
     <div className="flex min-h-screen bg-slate-50 dark:bg-zinc-950">
@@ -47,12 +48,12 @@ const AppLayout: React.FC<{
         <main className="flex-1 p-8 max-w-6xl w-full mx-auto">
           <Routes>
             <Route path="/" element={
-              <ForYouHome dbUserId={rexUser.user_id} hasProfile={!!profile?.has_vector} />
+              <ForYouHome dbUserId={rexUser.user_id} hasProfile={hasProfile} profile={profile} />
             } />
-            <Route path="/venues" element={<VenuesBrowse dbUserId={rexUser.user_id} />} />
+            <Route path="/venues" element={<VenuesBrowse dbUserId={rexUser.user_id} hasProfile={hasProfile} />} />
             <Route path="/venues/:id" element={<VenueDashboardPage dbUserId={rexUser.user_id} />} />
-            <Route path="/fellowships" element={<FellowshipsBrowse dbUserId={rexUser.user_id} />} />
-            <Route path="/fellowships/:id" element={<FellowshipsBrowse dbUserId={rexUser.user_id} />} />
+            <Route path="/fellowships" element={<FellowshipsBrowse dbUserId={rexUser.user_id} hasProfile={hasProfile} />} />
+            <Route path="/fellowships/:id" element={<FellowshipsBrowse dbUserId={rexUser.user_id} hasProfile={hasProfile} />} />
             <Route path="/profile" element={<ProfileView user={rexUser} profile={profile} />} />
             <Route path="/settings" element={
               <SettingsView user={rexUser} profile={profile} onProfileUpdate={onProfileUpdate} onSignOut={onSignOut} />

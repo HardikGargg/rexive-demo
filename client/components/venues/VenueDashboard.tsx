@@ -257,6 +257,22 @@ const VenueDashboard: React.FC<VenueDashboardProps> = ({ venueId, dbUserId }) =>
       {/* Overview tab */}
       {activeTab === 'overview' && (
         <div className="space-y-6">
+          {venue.has_deadline_update && (venue.recent_updates?.length ?? 0) > 0 && (
+            <div className="bg-amber-50 dark:bg-amber-900/20 rounded-2xl border border-amber-100 dark:border-amber-800/40 p-5">
+              <div className="flex items-center gap-2 mb-3">
+                <span className="text-[10px] font-black uppercase tracking-widest text-amber-700 dark:text-amber-400">Deadline updated recently</span>
+              </div>
+              <div className="space-y-2">
+                {(venue.recent_updates ?? []).slice(0, 3).map(u => (
+                  <p key={u.id} className="text-[12px] text-amber-900 dark:text-amber-200">
+                    {u.year ? `${u.year}: ` : ''}
+                    {u.field.replace(/_/g, ' ')} changed
+                    {u.new_value ? ` → ${new Date(u.new_value).toLocaleDateString('en-US', { month: 'short', day: 'numeric', year: 'numeric' })}` : ''}
+                  </p>
+                ))}
+              </div>
+            </div>
+          )}
           {nextEvent?.submission_deadline && (
             <div className="bg-white dark:bg-neutral-900 rounded-2xl border border-slate-100 dark:border-neutral-800 p-6">
               <div className="flex items-center gap-2 mb-4">

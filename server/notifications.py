@@ -1,12 +1,13 @@
-"""Notifications + deadline reminder cron endpoint."""
+"""Notifications + deadline reminder cron endpoints."""
 
 import os
-from datetime import date, timedelta
+from datetime import date, datetime, timezone
 from typing import Optional
 from fastapi import APIRouter, Depends, Header, HTTPException
 from supabase import Client
 
 from auth import get_current_firebase_uid
+from deadline_refresh import run_all as run_deadline_refresh
 
 router = APIRouter(prefix="/api/v1", tags=["notifications"])
 
@@ -52,11 +53,29 @@ async def mark_read(firebase_uid: str = Depends(get_current_firebase_uid)):
     return {"ok": True}
 
 
-@router.post("/cron/deadline-reminders")
-async def deadline_reminders(x_cron_secret: Optional[str] = Header(None)):
+def _verify_cron_secret(x_cron_secret: Optional[str]) -> None:
     expected = os.getenv("CRON_SECRET", "")
     if not expected or x_cron_secret != expected:
         raise HTTPException(status_code=401, detail="Invalid cron secret")
+
+
+@router.post("/cron/refresh-venue-deadlines")
+async def refresh_venue_deadlines(x_cron_secret: Optional[str] = Header(None)):
+    _verify_cron_secret(x_cron_secret)
+    stats = run_deadline_refresh(_supabase)
+    return {
+        "venues_scanned":   stats.venues_scanned,
+        "candidates_found": stats.candidates_found,
+        "events_upserted":  stats.events_upserted,
+        "events_changed":   stats.events_changed,
+        "sources_written":  stats.sources_written,
+        "errors":           stats.errors[:20],
+    }
+
+
+@router.post("/cron/deadline-reminders")
+async def deadline_reminders(x_cron_secret: Optional[str] = Header(None)):
+    _verify_cron_secret(x_cron_secret)
 
     today   = date.today()
     sent    = 0
@@ -80,6 +99,19 @@ async def deadline_reminders(x_cron_secret: Optional[str] = Header(None)):
             item_row = _supabase.table("fellowships").select("name,deadline").eq("id", item_id).maybe_single().execute()
         else:
             item_row = _supabase.table("venues").select("acronym").eq("id", item_id).maybe_single().execute()
+            if item_row and item_row.data:
+                ev = (
+                    _supabase.table("venue_events")
+                    .select("submission_deadline")
+                    .eq("venue_id", item_id)
+                    .gte("submission_deadline", datetime.now(timezone.utc).isoformat())
+                    .order("submission_deadline")
+                    .limit(1)
+                    .maybe_single()
+                    .execute()
+                )
+                if ev and ev.data:
+                    item_row.data["deadline"] = ev.data.get("submission_deadline")
 
         if not (item_row and item_row.data):
             continue
@@ -89,7 +121,8 @@ async def deadline_reminders(x_cron_secret: Optional[str] = Header(None)):
 
         # Days remaining
         try:
-            days_left = (date.fromisoformat(str(dl)) - today).days
+            dl_date = date.fromisoformat(str(dl)[:10])
+            days_left = (dl_date - today).days
         except Exception:
             days_left = "?"
 

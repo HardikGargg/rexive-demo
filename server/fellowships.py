@@ -70,7 +70,7 @@ async def list_fellowships(
     if sort == "name_az":
         query = query.order("name")
     else:
-        query = query.order("rolling_deadline", desc=True).order("deadline", nulls_last=True)
+        query = query.order("rolling_deadline", desc=True).order("deadline")
 
     query = query.range(offset, offset + limit - 1)
     result = query.execute()

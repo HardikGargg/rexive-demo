@@ -12,6 +12,7 @@ import ForYouHome from './components/home/ForYouHome';
 import VenuesBrowse from './components/venues/VenuesBrowse';
 import VenueDashboard from './components/venues/VenueDashboard';
 import FellowshipsBrowse from './components/fellowships/FellowshipsBrowse';
+import FellowshipDetail from './components/fellowships/FellowshipDetail';
 import ProfileView from './components/profile/ProfileView';
 import SettingsView from './components/profile/SettingsView';
 
@@ -53,7 +54,7 @@ const AppLayout: React.FC<{
             <Route path="/venues" element={<VenuesBrowse dbUserId={rexUser.user_id} hasProfile={hasProfile} />} />
             <Route path="/venues/:id" element={<VenueDashboardPage dbUserId={rexUser.user_id} />} />
             <Route path="/fellowships" element={<FellowshipsBrowse dbUserId={rexUser.user_id} hasProfile={hasProfile} />} />
-            <Route path="/fellowships/:id" element={<FellowshipsBrowse dbUserId={rexUser.user_id} hasProfile={hasProfile} />} />
+            <Route path="/fellowships/:id" element={<FellowshipDetailPage dbUserId={rexUser.user_id} />} />
             <Route path="/profile" element={<ProfileView user={rexUser} profile={profile} />} />
             <Route path="/settings" element={
               <SettingsView user={rexUser} profile={profile} onProfileUpdate={onProfileUpdate} onSignOut={onSignOut} />
@@ -69,6 +70,12 @@ const AppLayout: React.FC<{
 const VenueDashboardPage: React.FC<{ dbUserId: number }> = ({ dbUserId }) => {
   const { id } = useParams<{ id: string }>();
   return <VenueDashboard venueId={id!} dbUserId={dbUserId} />;
+};
+
+const FellowshipDetailPage: React.FC<{ dbUserId: number }> = ({ dbUserId }) => {
+  const { id } = useParams<{ id: string }>();
+  const navigate = useNavigate();
+  return <FellowshipDetail fellowshipId={id!} dbUserId={dbUserId} onBack={() => navigate('/fellowships')} />;
 };
 
 // ─── Root App ─────────────────────────────────────────────────────────────────

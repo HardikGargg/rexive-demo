@@ -1,4 +1,5 @@
 import React, { useState, useEffect, useCallback, useRef } from 'react';
+import { useNavigate } from 'react-router-dom';
 import {
   fetchFellowships, toggleFollowFellowship,
   ALL_CATEGORIES, ALL_COUNTRIES, countryFlag,
@@ -6,7 +7,6 @@ import {
 import { fetchRecommendedFellowships } from '../../services/discoverService';
 import type { Fellowship, FellowshipCategory, FellowshipFilters } from '../../types';
 import type { DiscoverItem } from '../../types';
-import FellowshipDetail from './FellowshipDetail';
 import { RecommendedSection } from '../shared/RecommendedSection';
 
 interface FellowshipsBrowseProps {
@@ -183,9 +183,9 @@ const FilterBar: React.FC<{
 
 // ─── Main ─────────────────────────────────────────────────────────────────────
 const FellowshipsBrowse: React.FC<FellowshipsBrowseProps> = ({ dbUserId, hasProfile = false }) => {
+  const navigate = useNavigate();
   const [fellowships,     setFellowships]     = useState<Fellowship[]>([]);
   const [loading,         setLoading]         = useState(true);
-  const [selectedId,      setSelectedId]      = useState<string | null>(null);
   const [recommended,     setRecommended]     = useState<DiscoverItem[]>([]);
   const [recLoading,      setRecLoading]      = useState(false);
   const [q,               setQ]               = useState('');
@@ -229,9 +229,7 @@ const FellowshipsBrowse: React.FC<FellowshipsBrowseProps> = ({ dbUserId, hasProf
   const featured = fellowships.filter(f => f.featured);
   const rest     = fellowships.filter(f => !f.featured);
 
-  if (selectedId) {
-    return <FellowshipDetail fellowshipId={selectedId} dbUserId={dbUserId} onBack={() => setSelectedId(null)} />;
-  }
+  const handleCardClick = (id: string) => navigate(`/fellowships/${id}`);
 
   return (
     <div className="space-y-6">
@@ -275,7 +273,7 @@ const FellowshipsBrowse: React.FC<FellowshipsBrowseProps> = ({ dbUserId, hasProf
                 <h3 className="text-[11px] font-black uppercase tracking-widest text-slate-400">Featured ({featured.length})</h3>
               </div>
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
-                {featured.map(f => <FellowshipCard key={f.id} fellowship={f} dbUserId={dbUserId} onClick={() => setSelectedId(f.id)} onFollowChange={handleFollowChange} />)}
+                {featured.map(f => <FellowshipCard key={f.id} fellowship={f} dbUserId={dbUserId} onClick={() => handleCardClick(f.id)} onFollowChange={handleFollowChange} />)}
               </div>
             </div>
           )}
@@ -286,7 +284,7 @@ const FellowshipsBrowse: React.FC<FellowshipsBrowseProps> = ({ dbUserId, hasProf
                 <h3 className="text-[11px] font-black uppercase tracking-widest text-slate-400">All Results ({rest.length})</h3>
               </div>
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
-                {rest.map(f => <FellowshipCard key={f.id} fellowship={f} dbUserId={dbUserId} onClick={() => setSelectedId(f.id)} onFollowChange={handleFollowChange} />)}
+                {rest.map(f => <FellowshipCard key={f.id} fellowship={f} dbUserId={dbUserId} onClick={() => handleCardClick(f.id)} onFollowChange={handleFollowChange} />)}
               </div>
             </div>
           )}

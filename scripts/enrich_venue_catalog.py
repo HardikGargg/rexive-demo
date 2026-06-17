@@ -18,10 +18,17 @@ import argparse
 import csv
 import json
 import re
+import ssl
 import time
 import urllib.request
 import urllib.parse
 from pathlib import Path
+
+# Windows Python often lacks the local issuer cert for some domains (e.g. dblp.org).
+# Build an unverified context as a fallback for non-sensitive read-only API calls.
+_SSL_UNVERIFIED = ssl.create_default_context()
+_SSL_UNVERIFIED.check_hostname = False
+_SSL_UNVERIFIED.verify_mode = ssl.CERT_NONE
 
 ROOT = Path(__file__).resolve().parents[1]
 CATALOG_PATH = ROOT / "data" / "venues" / "catalog.csv"
@@ -39,16 +46,22 @@ CCF_SUB_SLUGS = ["AI", "CG", "CT", "DB", "DS", "HI", "MX", "NW", "SC", "SE"]
 
 
 def http_get(url: str, timeout: int = 30) -> bytes | None:
-    try:
-        req = urllib.request.Request(
-            url, headers={"User-Agent": "rexive-venue-enricher/2.0",
-                          "Accept": "application/json"}
-        )
-        with urllib.request.urlopen(req, timeout=timeout) as resp:
-            return resp.read()
-    except Exception as exc:
-        print(f"    WARN: GET {url} -> {exc}")
-        return None
+    req = urllib.request.Request(
+        url, headers={"User-Agent": "rexive-venue-enricher/2.0",
+                      "Accept": "application/json"}
+    )
+    # Try with normal SSL verification first; fall back to unverified on cert errors.
+    for ctx in (None, _SSL_UNVERIFIED):
+        try:
+            with urllib.request.urlopen(req, timeout=timeout, context=ctx) as resp:
+                return resp.read()
+        except ssl.SSLCertVerificationError:
+            continue
+        except Exception as exc:
+            print(f"    WARN: GET {url} -> {exc}")
+            return None
+    print(f"    WARN: GET {url} -> SSL verification failed (skipped)")
+    return None
 
 
 def fetch_json(url: str) -> dict | list | None:

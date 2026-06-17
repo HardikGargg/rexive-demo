@@ -1,0 +1,769 @@
+venue_key,acronym,full_name,type,domain,submission_model,source,source_quality,pipeline_reason
+aaaaecc,AAAAECC,"International Symposium on Applied Algebra, Algebraic Algorithms and Error-Correcting Codes",conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+aaim,AAIM,Conference on Algorithmic Aspects in Information and Management,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+acal,ACAL,Australian Conference on Artificial Life,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+ace,ACE,Australasian Conference on Computer Science Education,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+acis,ACIS,Australasian Conference on Information Systems,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+acivs,ACIVS,Advanced Concepts for Intelligent Vision Systems,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+acm,ACM,ACM International Conference on Information and Knowledge Management (Google Scholar h5-index: 96),conference,computer_science,annual_cfp,Google Scholar - Databases & Information Systems,indexed,conference not in CCF-deadlines API
+acm-siggraph,ACM SIGGRAPH,ACM SIGGRAPH Annual Conference,conference,computer_science,annual_cfp,CCF-Deadlines,curated,conference not in CCF-deadlines API
+acm-siggraph-asia,ACM SIGGRAPH ASIA,ACM SIGGRAPH Annual Conference in Asia (Rank N/A),conference,computer_science,annual_cfp,CCF-Deadlines,curated,conference not in CCF-deadlines API
+acm-ht,ACM-HT,ACM Hypertext Conf,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+acmmm,ACMMM,ACM Multimedia Conference,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+acosm,ACOSM,Australian Conference on Software Metrics,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+acra,ACRA,Australian Conference on Robotics and Automation,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+acs,ACS,Australian Supercomputing Conf,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+acsc,ACSC,Australasian Computer Science Conference,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+acsd,ACSD,Application of Concurrency to System Design,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+adbis,ADBIS,Symposium on Advances in DB and Information Systems,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+adc,ADC,Australasian Database Conference,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+adcom,AdCom,International Conference on Advanced Computing and Communications,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+adcs,ADCS,Australasian Document Computing Symposium,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+adhoc-now,ADHOC-NOW,International Conference on AD-HOC Networks & Wireless,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+adti,ADTI,International Symposium on Advanced DB Technologies and Integration,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+aen,AEN,"IASTED International Conferenceon AI, Exp Sys & Neural Networks",conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+ah,AH,International Conference on Adaptive Hypermedia and Adaptive Web-Based Systems,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+ai,AI,IASTED International Conference on Applied Informatics,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+ai-ia,AI*IA,Congress of the Italian Assoc for AI,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+aia,AIA,Artificial Intelligence and Applications Conference,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+aid,AID,International Conference on AI in Design,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+aied,AIED,International Conference on Artificial Intelligence in Education,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+aiim,AIIM,Artificial Intelligence in Medicine,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+aij,AIJ,Artificial Intelligence,journal,computer_science,annual_cfp,Rexive Curated Journals,curated,journal / rolling (no deadline sync)
+ail,AIL,International Conference on Artificial Intelligence and Law,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+aime,AIME,Artificial Intelligence in Medicine in Europe,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+aiml,AiML,Advances in Modal Logic,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+aina,AINA,International Conference on Advanced Information Networking and Applications (was ICOIN),conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+ais,AIS,Advances in Intelligent Systems,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+aisat,AISAT,International Conference on Artificial Intelligence in Science and Technology,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+aisp,AISP,Australasia Conference on Information Security and Privacy,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+alenex,ALENEX,Workshop on Algorithm Engineering and Experiments,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+alex,ALEX,Algorithms and Experiments,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+alg,ALG,ENGG Workshop on Algorithm Engineering,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+algorithmica,Algorithmica,Algorithmica,journal,computer_science,annual_cfp,Rexive Curated Journals,curated,journal / rolling (no deadline sync)
+alife,ALIFE,International Conference on the Simulation and Synthesis of Living Systems,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+alp,ALP,International Conference on Algebraic and Logic Programming,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+altaw,ALTAW,Australasian Language Techology Association Workshop,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+amai,AMAI,Artificial Intelligence and Maths,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+amast,AMAST,Algebraic Methodology and Software Technology,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+amoc,AMOC,Asian International Mobile Computing Conferrence,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+analco,ANALCO,Workshop on Analytic Algorithms and Combinatorics,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+annes,ANNES,Conference on Artificial Neural Networks and Expert systems,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+annie,ANNIE,Artificial Neural Networks in Engineering Conference,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+ants,ANTS,International Workshop on Ant Colony,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+anziis,ANZIIS,Australian and New Zealand Intelligent Information Systems Conference,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+aofa,AofA,Conference on Analysis of Algorithms,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+aoir,AOIR,Internet Research,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+aois,AOIS,Agent-Oriented Information Systems Workshop,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+aosd,AOSD,Aspect-Oriented Software Development,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+aose,AOSE,Agent-Oriented Software Engineering Workshop,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+apcc,APCC,IEEE Asia Pacific Conference on Communications,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+apchi,APCHI,Asia-Pacific Conference on Computer Human Interaction,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+apcomin,APCOMin,Application of Computers and Operations Research in the Minerals Industries,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+apnoms,APNOMS,Asia-Pacific Network Operations and Management Symposium,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+apors,APORS,Conference of the Association of Asian-Pacific Operational Research Societies,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+appia-gulp-prode,APPIA/GULP/PRODE,Joint Conference on Declarative Programming APPIA-GULP-PRODE,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+approx,APPROX,International Workshop on Approximation Algorithms for Combinatorial Optimization Problems,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+apweb,APWEB,Asia Pacific Web Conference,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+aqsdt,AQSDT,Symposium on Assessment of Quality S/W Dev Tools,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+ara,ARA,National Conference of the Australian Robot Association,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+ares,ARES,"International Conference on Availability, Reliability and Security",conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+artdb,ARTDB,Active and Real-Time Database Systems,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+arvlsi,ARVLSI,Advanced Research in VLSI,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+asadm,ASADM,Chicago ASA Data Mining Conference- A Hard Look at DM,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+asc,ASC,IASTED International Conference on Artificial Intelligence and Soft Computing,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+asian,ASIAN,Asian Computing Science Conference,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+asis-t,ASIS&T,Annual conference of American Society for Information Science and Technology,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+asm,ASM,IASTED International Conference on Applied Simulation and Modelling,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+ass,ASS,IEEE Annual Simulation Symposium,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+aswec,ASWEC,Australian Software Engineering Conference,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+atc,ATC,USENIX Annual Technical Conference,conference,computer_science,annual_cfp,Rexive Curated CS,curated,conference not in CCF-deadlines API
+auic,AUIC,Australasian User Interface Conference,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+ausai,AusAI,Australian Joint Conference on Artificial Intelligence,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+ausdm,AusDM,Australian Data Mining Conference,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+auswit,AusWIT,Australian Women in IT Conference,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+avss,AVSS,Advanced Video and Signal Based Surveillance,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+awoca,AWOCA,Australasian Workshop on Combinatorial Algorithms,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+awre,AWRE,Australian Workshop on Requirements Engineering,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+awti,AWTI,Argentine Workshop on Theoretical Informatics,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+basys,BASYS,IEEE/IFIP International Conference on Information Technology for Balanced Automation Systems,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+bc,BC,IFIP International Conference on Broadband Communications,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+bibe,BIBE,IEEE Bioinformatics and Bioengineering,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+bncod,BNCOD,British National Conference on Databases,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+broadnets,Broadnets,"International Conference on Broadband Communications, Networks and Systems",conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+caadria,CAADRIA,Conference on Computer Aided Architectural Design Research in Asia,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+caai,CAAI,Canadian Artificial Intelligence Conference,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+caan,CAAN,Workshop on Combinatorial and Algorithmic Aspects of Networking,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+cacsd,CACSD,IEEE/IFAC Joint Symposium on Intelligent Control,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+caia,CAIA,Conference on Artificial Intelligence for Applications,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+caine,CAINE,ISCA International Conference on Computer Applications in Industry and Engineering,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+caip,CAIP,International Conference on Computer Analysis of Images and Patterns,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+canim,CANIM,Computer Animation,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+cases,CASES,"International Conference on Compilers, Architecture, and Synthesis for Embedded Systems",conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+cata,CATA,International Conference on Computers and their Applications,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+cate,CATE,IASTED International Conference on Computers and Advanced Technology in Education,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+cats,CATS,Computing: The Australasian Theory Symposium,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+cbse,CBSE,International Symposium Component-Based Software Engineering,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+cc,CC,International Conference on Compiler Construction,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+cca,CCA,IEEE International Conference on Control Applications,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+ccc,CCC,IEEE Symposium on Computational Complexity,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+ccrts,CCRTS,International Command and Control Research and Technology Symposium,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+cctaf,CCTAF,"Intelligent Multimedia, Computing and Communications Technologies and Applications of the Future",conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+ccw,CCW,IEEE Computer Communications Workshop,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+cd,CD,IFIP/ACM Working Conference on Component Deployment,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+cdb,CDB,Constraint Databases and Applications,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+cdc,CDC,IEEE Conference on Decision and Control,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+ceas,CEAS,International Conference on Email and Anti-Spam,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+cga,CGA,Workshop on Computational Geometry and Applications,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+cgo,CGO,Code Generation and Optimization,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+chpc,CHPC,International Conference on High Performance Computing,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+ciaa,CIAA,International Conference on Implementation and Application of Automata,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+ciac,CIAC,Italian Conference on Algorithms and Complexity,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+cibcb,CIBCB,IEEE Symposium on Computational Intelligence in Bioinformatics and Computational Biology,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+cicling,CICLING,Conference on Intelligent Text Processing and Computational Linguistics,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+cieaem,CIEAEM,Conference of the Commission Internationale pour l'Etude et l'Amelioration de l'Enseignement des Mathematiques,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+cimca,CIMCA,"International Conference on Computational Intelligence for Modelling, Control and Automation",conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+cirsys,CIRSYS,International Symposium on Circuits and Systems,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+cisst,CISST,"International Conference Image Science, Systems and Technology",conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+citb,CITB,Complexity and information-theoretic approaches to biology,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+cl,CL,Computational Linguistics,journal,computer_science,annual_cfp,Rexive Curated Journals,curated,journal / rolling (no deadline sync)
+cocoa,COCOA,Conference on Combinatorial Optimization and Applications,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+codas,CODAS,International Symposium on Cooperative Database Systems for Advanced Applications,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+commonsense,COMMONSENSE,Symposium on Logical Formalizations of Commonsense Reasoning,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+compdes,COMPDES,International Symposium on Computer Design,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+complife,CompLife,International Symposium on Computational Life Science,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+comsware,COMSWARE,te-Net/ICST International Conference on COMmunication System softWAre and MiddlewaRE,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+conpar,CONPAR,International Conference on Vector and Parallel Processing,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+coopis,CoopIS,International Conference on Cooperative Information Systems,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+coordination,Coordination,International Conference on Coordination Models and Lanuguages,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+cpaior,CPAIOR,International Conference on Integration of Artificial Intelligence and Operations Research Techniques in Constraint Programming for Combinatorial Optimization Problems,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+cpd,CPD,Constraint Programming Day,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+cpm,CPM,Combinatorial Pattern Matching,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+crypac,CryPAC,Cryptography Policy and Algorithms Conference,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+csb,CSB,IEEE Computational Systems Bioinformatics Conference,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+cscl,CSCL,Computer Supported Collaborative Learning,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+csee,CSEE,Conference on Software Engineering Education,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+csicc,CSICC,International CSI Computer Conference,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+csl,"CSL,",2 th Annual Conference on Computer Science Logic,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+cssac,CSSAC,Cognitive Science Society Annual Conference,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+ctac,CTAC,Computational Techniques and Applications Conference,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+cxs,CxS,International Conference on Complex Systems,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+dafx,DAFX,Digital Audio Effects Conference,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+dais,DAIS,IFIP International Conference on Distributed Applications and Inoperable Systems,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+das,DAS,International Workshop on Document Analysis Systems,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+dasd,DASD,"Symposium on Design, Analysis, and Simulation of Distributed Systems",conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+daswis,DASWIS,Data Semantics in Web Information Systems,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+dawak,DaWaK,Data Warehousing and Knowledge Discovery,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+db-is,DB&IS,International Baltic Conference on Databases and Information Systems,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+dbpl,DBPL,Databases and Programming Language,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+dcoss,DCOSS,IEEE Conference on Distributed Computing in Sensor Systems,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+dcw,Dcw,Distributed Communities on the Web Workshop,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+dexa,DEXA,International Conference on Database and Expert Systems Applications,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+dfrws-apac,DFRWS APAC,Digital Forensic Research Workshop Asia Pacific (Rank N/A),conference,computer_science,annual_cfp,CCF-Deadlines,curated,conference not in CCF-deadlines API
+dicta,DICTA,Australian Pattern Recognition Society Conference,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+dicta-ivcnz,DICTA/IVCNZ,Joint DICTA & IVCNZ,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+digra,DIGRA,Digital Games Research Conference,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+disc,DISC,International Symposium on Distributed Computing (ex WDAG),conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+disra,DISRA,IEEE International Workshop on Distributed Intelligent Simululation and Real-Time Applications,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+ditw,DITW,Internationale Tagung Wirtschaftsinformatik,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+dlt,DLT,Developments in Language Theory,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+dmkd,DMKD,Workshop on Research Issues in Data Mining and Knowledge Discovery,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+dmtcs,DMTCS,International Conference on Discrete Mathematics and Theoretical Computer Science,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+dna,DNA,Meeting on DNA Based Computers,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+doceng,DocEng,ACM Symposium on Document Engineering,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+dolap,DOLAP,International Workshop on Data Warehousing and OLAP,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+dood,DOOD,Deductive and Object-Oriented Databases,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+ds-rt,DS-RT,Distributed Simulation and Real-time Applications,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+dsaa,DSAA,International Conference on Database Systems for Advanced Applications,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+dsi,DSI,Annual Meeting of the Decision Sciences Institute,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+dslse,DSLSE,Domain - Specific Languages for Software Engineering,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+dss,DSS,Distributed Simulation Symposium,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+dstkm,DSTKM,International Conference on Decision Support Through Knowledge Management,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+dtve,DTVE,Workshop on Database Technology for Virtual Enterprises,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+dux,DUX,Design for User Experience,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+dvat,DVAT,Information Systems &Technologies /SPIE Conference on Digital Video Compression Algorithms & Techniques,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+dx,DX,Diagnostics,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+dyspan,DYSPAN,IEEE Dynamic Spectrum Access Networks,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+e-science,e-science,IEEE International Conference on e-science and Grid Computing,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+eaai,EAAI,Engineering Applications of Artifical Intelligence,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+ecaim,ECAIM,European Conference on AI in Medicine,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+ecal,ECAL,European Conferene on Artificial Life,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+ecbs,ECBS,Annual IEEE International Conference and Workshop on the Engineering of Computer Based Systems,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+eccb,ECCB,European Conference on Computational Biology,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+ecdl,ECDL,European Conference on Digital Libraries,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+eceg,ECEG,Eurpopean Conference on e-Government,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+ecml,ECML,European Conference on Machine Learning,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+ecrts,ECRTS,Euromicro Conference on Real-Time Systems,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+ecweb,ECWeb,International Conference on Electronic Commerce and Web Technology,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+ed-media,ED-MEDIA,"World Conference on Educational Multimedia, Hypermedia and Telecommunications",conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+edoc,EDOC,The Enterprise Computing Conference,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+efis-efdbs,EFIS/EFDBS,Engineering Federated Information (Database) Systems,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+eftf-ifcs,EFTF/IFCS,Joint Meeting of the European Frequency and Time Forum and the Institute of Electrical and Electronics Engineers In,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+egc,EGC,European Grid Conference,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+eicar,EICAR,European Institute for Computer Anti-Virus ResearchEICAR Conference,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+ekaw,EKAW,International Conference on Knowledge Engineering and Knowledge Management,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+ekm,EKM,European Conference on Knowledge Management,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+embc,EMBC,The Annual International Conference of the IEEE Engineering in Medicine and Biology Society,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+emcis,EMCIS,European Mediterranean Info Systems,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+emmsad,EMMSAD,Exploring Modelling Methods in Systems Analysis and Design,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+emnets,Emnets,IEEE Embedded Sensor Networks Worskhop,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+ep,EP,Annual Conference on Evolutionary Programming,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+epia,EPIA,Portuguese Conference on Artificial Intelligence,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+er,ER,International Conference on Conceptual Modeling,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+ercim-csclpercim,ERCIM/CSCLPERCIM,Annual Workshop on Constraint Solving and Contraint Logic Programming,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+esa,ESA,European Symposium on Algorithms,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+escape,ESCAPE,"Symposium On Combinatorics, Algorithms, Probabilistic and Experimental Methodologies",conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+esea,ESEA,Euromicro International Conference on software engineering and applications,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+esec,ESEC,European Software Engineering Conference,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+esm,ESM,European Simulation Multiconference,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+esop,ESOP,European Symposium on Programming,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+esqaru,ESQARU,International Joint Conference on Qualitative and Quantitative Practical Reasoning,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+ess,ESS,European Simulation Symposium,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+eswc,ESWC,European Semantic Web Conference,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+ethicomp,ETHICOMP,International Conference on the Social and Ethical Impacts of Information and Communication Technologies,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+euada,EuAda,Ada-Europe International Conference on Reliable Software Technologies,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+eufit,EUFIT,European Congress on Intelligent Techniques and Soft Computing,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+eurobot,EuroBot,European Workshop on Advanced Mobile Robots,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+eurocolt,EuroCOLT,European Conference on Computational Learning Theory,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+eurogp,EUROGP,European Conference on Genetic Programming,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+eurograph,EUROGRAPH,European Graphics Conference,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+europdp,EuroPDP,"EUROMICRO Conference on Parallel, Distributed and Network-Based processing",conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+europvm-mpi,EuroPVM/MPI,Euopean PVM/MPI Uswers' Group Conference,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+eurospeech,EuroSpeech,European Conference on Speech Communication and Technology,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+eurospi,EuroSPI,European SPI,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+ewcg,EWCG,European Workshop on Computational Geometry,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+ewlr,EWLR,European Workshop on Learning Robots,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+ewsn,EWSN,European conference on Wireless Sensor Networks,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+fase,FASE,Fundamental Approaches to Software Engineering,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+fates,FATES,A Satellite workshop on Formal Approaches to Testing of Software,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+fckaml,FCKAML,French Conference on Knowledge Acquisition & Machine Learning,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+fct,FCT,Fundamentals of Computation Theory,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+fem,FEM,International Conference on Formal Engineering Methods,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+fewfdb,FEWFDB,Far East Workshop on Future DB Systems,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+fie,FIE,Frontiers in Education,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+fincry,FINCRY,Financial Cryptography,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+fira,FIRA,FIRA Robot World Congress,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+flops,FLOPS,International Symposium on Functional and Logic Programming,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+fme,FME,Formal Methods Europe,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+fmics,FMICS,Int. Workshop on Formal Methods for Industrial Critical Systems,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+fmood,FMOOD,International Conference on Formal Methods for Open Object-Based Distributed Systems,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+fmp,FMP,Formal Methods Pacific,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+fmseds,FMSEDS,Formal Methods in Software Engineering and Defence Systems Workshop,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+fodo,FODO,International Conference on Foundation on Data Organization,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+foga,FOGA,Foundations of Genetic Algorithms,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+fool,FOOL,International Workshop on Foundations of Object-Oriented Languages,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+fossacs,FOSSACS,Foundations of Software Science and Computational Structures,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+fpsac,FPSAC,Formal Power Series and Algebraic Combinatorics,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+fqas,FQAS,Flexible Query-Answering Systems,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+fsencry,FSENCRY,Fast Software Encryption,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+fsr,FSR,International Conference on Field and Service Robotics,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+fst-tcs,FST&TCS,Foundations of Software Technology & Theoretical Computer Science,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+ftjp,FTJP,Workshop on Formal Techniques for Java Programs,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+ftp,FTP,International Workshops on First-Order Theorem Proving,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+ftrtft,FTRTFT,Formal Techniques in Real-Time and Fault Tolerant Systems,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+fun,FUN,Conference on fun with algorithms,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+fusion,FUSION,International Conference on Information Fusion,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+fuzz-ieee,FUZZ-IEEE,IEEE International Conference on Fuzzy Systems,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+gd,GD,Graph Drawing,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+geocomp,GeoComp,International Conference on GeoComputation,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+gor,GOR,Conference on Operations Research,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+gpce,GPCE,International Conference on Generative Programming and Component Engineering,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+grid,Grid,International Conference on Grid Computing,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+hase,HASE,IEEE International Symposiumon High Assurance Systems Engineering,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+haskell,HASKELL,Haskell Workshop,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+hci,HCI,International Conference on Human-Computer Interaction,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+healthcom,HealthCom,International Workshop on Enterprise Networking and Computing in Health Care Industry,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+hipc,HiPC,International Conference on High Performance Computing,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+hlpp,HLPP,International workshop on High-level parallel programming and applications,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+hlt,HLT,Human Language Technologies,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+hot-chips,Hot Chips,Hot Chips: A Symposium on High Performance Chips,conference,computer_science,annual_cfp,CCF-Deadlines,curated,conference not in CCF-deadlines API
+hotchips-hcs,HOTCHIPS (HCS),Symposium on High Performance Chips,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+hpc,HPC,International Conference and Exhibition on High Performance Computing in the Asia-Pacific Region,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+hpcn,HPCN,International Conference on High Performance Computing and Networking,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+hpsr,HPSR,IEEE Workshop on High Performance Switching and Routing,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+hypertext,Hypertext,ACM Conference on Hypertext and Hypermedia,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+i-span,I-SPAN,"International Symposium on Parallel Architectures, Algorithms and Networks",conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+i3dg,I3DG,ACM-SIGRAPH Interactive 3D Graphics,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+iaai,IAAI,Innovative Applications in AI,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+iadis-ac,IADIS AC,IADIS International Conference Applied Computing,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+iaif,IAIF,International Workshop on Image Analysis and Information Fusion,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+ias,IAS,IEEE Industry Applications Society Annual Conference,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+iat,IAT,ACM International Conference on Intelligent Agent Technology,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+iawtic,IAWTIC,"International Conference on Intelligent Agents, Web Technologies, and Internet Commerce",conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+ic,IC,International Conference on Internet Computing,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+ic-ai,IC-AI,International Conference on Artificial Intelligence,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+ic-soft,IC-Soft,International Conference on Software and Data Technologies,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+ic3n,IC3N,International Conference on Computer Communication and Networks,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+ica,ICA,IFAC Conference on Automation,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+icadl,ICADL,International Conference of Asian Digital Libraries,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+icail,ICAIL,International Conference on Artificial Intelligence and Law,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+icalt,ICALT,IEEE International Conference on Advanced Learning Technologies,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+icannga,ICANNGA,International Conference on Artificial Neural Networks and Genetic Algorithms,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+icaprdt,ICAPRDT,International Conference on Advances in Pattern Recognition and Digital Techniques,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+icarcv,ICARCV,"International Conference on Control, Automation, Robotics and Vision",conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+icatpn,ICATPN,International Conference on the Application and Theory of Petri Nets,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+iccb,ICCB,International Conference on Case-Based Reasoning,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+iccbss,ICCBSS,IEEE International Conference on COTS-Based Software Systems,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+icce,ICCE,International Conference on Computers in Education,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+icci,ICCI,International Conference on Computing and Information,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+iccima,ICCIMA,International Conference on Computational Intelligence and Multimedia Applications,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+iccit,ICCIT,International Conference on Computer and Information Technology,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+iccl,ICCL,IEEE International Conference on Computer Languages,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+iccs,ICCS,International Conference on Computational Science,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+iccsa,ICCSA,International Conference on Communication Systems and Applications,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+icdcn,ICDCN,IEEE International Conference on Distributed Computing and Networking,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+iceb,ICEB,International Conference on e-Business,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+icebe,ICEBE,IEEE Conference on e-Business Engineering,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+icec,ICEC,IEEE International Conference on Evolutionary Computation,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+icee,ICEE,International Conference on Engineering Education,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+iceimt,ICEIMT,International Confernce on Enterprise Integration and Modelling Technology,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+iceis,ICEIS,International Conference on Enterprise Information Systems,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+icer,ICER,International Computing Education Research Workshop,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+icga,ICGA,International Conference on Genetic Algorithms,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+icgt,ICGT,International Conference on Graph Transformations,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+iciap,ICIAP,International Conference on Image Analysis and Processing,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+icicsec,ICICSec,International Conference on Information and Communications Security,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+icil,ICIL,International Conference on Intelligent Systems,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+icis,ICIS,International Conference on Information Systems,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+icita,ICITA,International Conference on Information Technology and Applications,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+iclp,ICLP,International conference on Logic Programming,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+icmas,ICMAS,International Conference on Multi Agent Systems,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+icms,ICMS,International Conference on Multiagent Systems,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+icmso,ICMSO,"International Conference on Modelling, Simulation and Optimisation",conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+icnn,ICNN,IEEE International Conference on Neural Networks,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+icon,ICON,IEEE International Conference on Networks,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+icota,ICOTA,International Conference on Optimization: Techniques And Applications,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+icsc,ICSC,International Computer Science Conference,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+icsc2,ICSC2,International Computer Symposium Conference,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+icsea,ICSEA,International Conference on Software Engineering Advances,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+icsec,ICSEC,International Conferenceon Information and Communications Security,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+icsm,ICSM,International. Conferenceon Software Maintenance,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+icsp,ICSP,International Conference on Software Process,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+icspc,ICSPC,International Conference on Security in Pervasive Computing,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+icsr,ICSR,IEEE International Conference on Software Reuse,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+icsric,ICSRIC,"International Conference on Systems Research, Informatics and Cybernetics",conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+icssea,ICSSEA,"International Conference ""Software and Systems Engineering and their Applications""",conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+ictac,ICTAC,International Colloquium on Theoretical Ascpects of Computing,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+ictl,ICTL,International Coference on Temporal Logic,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+ictt,ICTT,International Conference on Information and Communication Technologies in Tourism,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+icvs,ICVS,International Conference on Virtual Storytelling,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+ida,IDA,Intelligent Data Analysis,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+idc,IDC,"IEEE Conference on Information, Decision and Control",conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+ideal,IDEAL,International Conference on Intelligent Data Engineering and Automated Learning,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+ideas,IDEAS,International Database Engineering and Applications Symposium,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+idfc,IDFC,IDF Congress,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+ie,IE,Interactive Entertainment,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+ieaai,IEAAI,International Conference on Industrial and Engineering Applications of Artificial Intelligence and Expert Systems,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+ieee-cec,IEEE CEC,IEEE Congress on Evolutionary Computation,conference,computer_science,annual_cfp,CCF-Deadlines,curated,conference not in CCF-deadlines API
+ieee-rfid,IEEE RFID,IEEE International Conference on Remote Frequency Identification,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+ieee-s-p,IEEE S&P,IEEE Symposium on Security and Privacy,conference,computer_science,annual_cfp,Rexive Curated CS,curated,conference not in CCF-deadlines API
+ieee-vis,IEEE VIS,IEEE Visualization Conference,conference,computer_science,annual_cfp,CCF-Deadlines,curated,conference not in CCF-deadlines API
+ieee-vr,IEEE VR,IEEE Virtual Reality,conference,computer_science,annual_cfp,CCF-Deadlines,curated,conference not in CCF-deadlines API
+ieee-alife,IEEE-Alife,IEEE International Symposium on Artificial Life,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+ieee-iv,IEEE-IV,Intelligent Vehicles Conference,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+ieee-mm,IEEE-MM,IEEE International Conference on Multimedia Computing and Systems,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+ieee-acm-cgo,IEEE/ACM CGO,The International Symposium on Code Generation and Optimization,conference,computer_science,annual_cfp,CCF-Deadlines,curated,conference not in CCF-deadlines API
+ieeetkde,IEEETKDE,IEEE Transactions on Knowledge and Data Engineering,journal,computer_science,annual_cfp,IIT Indore CSE List,indexed,journal / rolling (no deadline sync)
+iemss,iEMSs,Intenational Environmental Modelling and Software Society,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+ifac,IFAC,International Federation of Automatic Control World Congress,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+ifip-wg-11-9,IFIP WG 11.9,IFIP WG 11.9 International Conference on Digital Forensics (Rank N/A),conference,computer_science,annual_cfp,CCF-Deadlines,curated,conference not in CCF-deadlines API
+ifip-wg-11-3,IFIP_WG 11.3,IFIP WG 11.3 Working Conference on Data and Applications Security (was IFIP-DBSEC),conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+ifm,IFM,Integrated Formal Methods,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+ifsa,IFSA,IFSA World Congress,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+igarss,IGARSS,IEEE International Geoscience and Remote Sensing Symposium,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+iicisa,IICISA,International ICSC Congress on Intelligent Systems and Applications,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+iics,IICS,Innovative Internet Computer Systems,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+iiwas,IIWAS,Information Integration and Web-based Applications and Services,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+ijcnlp2,IJCNLP2,International Joint Conference on Computational Linguistics,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+ijcv,IJCV,International Journal of Computer Vision,journal,computer_science,annual_cfp,Rexive Curated Journals,curated,journal / rolling (no deadline sync)
+ilp,ILP,Inductive Logic Programming,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+ilps,ILPS,International Logic Programming Symposium,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+imsa,IMSA,"IASTED International Conference on Internet, Multimedia Systems and Applications",conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+in,IN,IEEE Intell Network Workshop,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+inap,INAP,International Conference on Applications of Prolog,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+inbs,INBS,IEEE International Symposium on Intelleligence in Neural & Biological Systems,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+inet,INET,Internet Society Conference,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+infh,INFH,Workshop on Information Hiding,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+infovis,InfoVis,IEEE Information Visualization Conference,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+insite,InSITE,Informing Science and IT Education Conference,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+interact,INTERACT,IFIP International Conference on Human-Computer Interaction,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+international,INTERNATIONAL,International Conference on Very Large Databases (Google Scholar h5-index: 90),conference,computer_science,annual_cfp,Google Scholar - Databases & Information Systems,indexed,conference not in CCF-deadlines API
+ipccc,IPCCC,IEEE International Performance Computing and Communications Conference,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+ipco,IPCO,MPS Conference on integer programming & combinatorial optimization,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+ips,IPS,IEEE International Conference on Intelligent Processing Systems,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+ipythc,IPythC,International Python Conference,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+iris,IRIS,Information Systems Research Seminar in Scandinavia,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+irita,IRITA,International Information Technology in Regional Areas Conference,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+isas-sci,ISAS-SCI,"World Multiconference on Systemics, Cybernetics and Informatics",conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+isaviia,ISAVIIA,"International Symposium on Audio, Video, Image Processing and Intelligent Applications",conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+iscis,ISCIS,International Symposium on Computer and Information Sciences,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+isd,ISD,International Conference on Information Systems Development,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+isdss,ISDSS,Conference of the International Society for Decision Support Systems,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+iseat,ISEAT,Integration of Software Engineering and Agent Technology,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+isecon,ISECON,Information Systems Education Conference,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+isese,ISESE,International Symposium on Empirical Software Engineering,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+isfst,ISFST,International Symposium on Future Software Technology,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+isic,ISIC,IEEE International Symposium on Intelligent Control,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+isimp,ISIMP,"International Symposium on Intelligent Multimedia, Video and Speech Processing",conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+isita,ISITA,IEEE International Symposium on Information Theory and Its Applications,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+isorc,ISORC,IEEE International Symposium on Object-Oriented Real-Time Distributed Computing,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+isr,ISR,International Symposium on Robotics,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+issa,ISSA,International Symposium on Static Analysis,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+issac,ISSAC,International. Symposium on Symbolic and Algebraic Computation,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+isscc,ISSCC,IEEE International Solid-State Circuits Conference,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+issdi,ISSDI,International Symposium on Spatial Data Infrastructures,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+issdq,ISSDQ,International Symposium on Spatial Data Quality,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+issr,ISSR,International Symposium on Robotics Research,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+isss,ISSS,International Symposium on System Synthesis,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+ista,ISTA,International Conference on Information Systems Technology and its Application,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+istcs,ISTCS,Israel Symposium on Theory of Computing and Systems,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+isw,ISW,Information Security Workshop,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+ithet,ITHET,International Conference on IT Based Higher Education and Training,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+iticse,ITiCSE,Annual Conference on Integrating Technology into Computer Science Education,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+itira,ITiRA,Information Technology in Regional Areas Conference,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+itis,ITIS,Symposium on Information Technology and Information Systems,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+its,ITS,International Conference on Intelligent Tutoring Systems,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+itw,ITW,"IEEE Information Theory Workshop on Detection, Estimation, Classification and Imaging",conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+ivcnz,IVCNZ,Image and Vision Computing Conference,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+iwann,IWANN,International Work-Conference on Artificial and Natural Neural Networks,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+iwc,IWC,International Web conference,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+iwcase,IWCASE,International Workshop on Cumpter-Aided Software Eng,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+iwcc,IWCC,IEEE International Workshop on Cluster Computing and the Grid,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+iwcmc,IWCMC,ACM International Wireless Communications and Mobile Computing Conference,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+iwpec,IWPEC,International Workshop on Parameterized and Exact Computation,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+jacm,JACM,Journal of the ACM,journal,computer_science,annual_cfp,Rexive Curated Journals,curated,journal / rolling (no deadline sync)
+jcdl,JCDL,ACM Conference on Digital Libraries,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+jcis,JCIS,Joint Conference on Information Sciences,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+jcsc,JCSC,Journal of Computing Science in Colleges (conference proceedings),journal,computer_science,annual_cfp,IIT Indore CSE List,indexed,journal / rolling (no deadline sync)
+jecgi,JECGI,Joint European Conference and Exhibition on Geographical Information,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+jelia,JELIA,"Logics in Artificial Intelligence, European Conference",conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+jfplc,JFPLC,International French Speaking Conference on Logic and Constraint Programming,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+jhpc,JHPC,Workshop On Java For High-Performance Computing,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+jicslp-iclp-ilps,JICSLP/ICLP/ILPS,International Conference/Symposium on Logic Programming (Joint),conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+jmlc,JMLC,Joint Modular Languages Conference,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+jmlr,JMLR,Journal of Machine Learning Research,journal,computer_science,annual_cfp,Rexive Curated Journals,curated,journal / rolling (no deadline sync)
+jurix,JURIX,International Conference on Legal Knowledge-based Systems,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+k-cap,K-CAP,Knowledge capture,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+kdd,KDD,ACM SIGKDD Conference on Knowledge Discovery and Data Mining,conference,computer_science,annual_cfp,Rexive Curated CS,curated,conference not in CCF-deadlines API
+kddmbd,KDDMBD,Knowledge Discovery and Data Mining in Biological Databases Meeting,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+kdeew,KDEEW,IEEE Knowledge and Data Engineering Exchange Workshop,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+kdex,KDEX,Knowledge and Data Engineering Exchange Workshop,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+kes,KES,International Conference on Knowledge-Based and Intelligent Information and Engineering Systems,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+ki,KI,German AI conference,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+koli,Koli,Calling   Baltic Sea Conference on Computing Education Research,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+krdb,KRDB,Knowledge Representation Meets Databases,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+l-l,L&L,Workshop on Logic and Learning,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+lanman,LANMAN,IEEE LAN/MAN Workshop,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+larc,LARC,NASA LaRC Formal Methods Workshop,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+latin,LATIN,International Symposium on Latin American Theoretical Informatics,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+lawtech,LawTech,IASTED International conference Law and Technology,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+lccs,LCCS,International Workshop on Logic and Complexity in Computer Science,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+ldta,LDTA,"Language Descriptions, Tools and Applications",conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+lenls,LENLS,Logic & Engineering of Natural Language Semantics,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+lfcs,LFCS,Logical Foundations of Computer Science,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+li,LI,Law via the Internet,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+localgos,LOCALGOS,Workshop on Localized Alg. and Protocols for Wireless,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+lopstr,LOPSTR,International Symposium on Logic-based Program Synthesis and Transformation,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+lpar,LPAR,Logic Programming and Automated Reasoning,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+lpma,LPMA,International Workshop on Logic Programming and Multi-Agents,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+lpnmr,LPNMR,International Conference on Logic Programming and Non-monotonic Reasoning,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+lrec,LREC,Language Resources and Evaluatin Conference,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+m2vip,M2VIP,Mechatronics and Machine Vision in Practice,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+mascots,MASCOTS,Symposium Model Analysis & Simulation of Computer & Telecommunications Systems,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+mass,MASS,IEEE International Conference on Mobile Ad-hoc and Sensor Systems,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+masspar,MassPar,Symposium on Frontiers of Massively Parallel Processing,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+mates,MATES,German conference on Multi-Agent system Technologies,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+mcu,MCU,Universal Machines and Computations,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+mdds,MDDS,Mobility in Databases and Distributed Systems,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+mdm,MDM,International Conference on Mobile Data Access/Management (MDA/MDM),conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+mdsria,MDSRIA,"International Workshop on Multimedia Data Storage, Retrieval, Integration and Applications",conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+mega,MEGA,Methods Effectives en Geometrie Algebrique,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+metrics,METRICS,(several conferences of these name - can't rank),conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+mews,MEWS,Mining for Enhanced Web Search,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+mfcs,MFCS,Mathematical Foundations of Computer Science,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+mic,MIC,"IASTED International Conference on Modelling, Identification, and Control",conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+mir,MIR,ACM SIGMM International Woekshop on Multimedia Information Retrieval,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+mlj,MLJ,Machine Learning,journal,computer_science,annual_cfp,Rexive Curated Journals,curated,journal / rolling (no deadline sync)
+mlmi,MLMI,Joint workshop on Multimodal Interaction and Related Machine Learnig Algorithms,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+mmcn,MMCN,ACM/SPIE Multimedia Computing and Networking,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+mme,MME,IEEE International Conference on Multimedia in Education,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+mmsp,MMSP,International Workshop on Multimedia Signal Processing,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+mobide,MobiDE,Workshop on Data Engineering for Wireless and Mobile Access,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+mobilehci,MobileHCI,International Conference on Human-Computer Interaction with Mobile Devices and Services,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+mobiquitous,Mobiquitous,International Conference on Mobile and Ubiquitous Systems: Networks and Services,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+modsim,MODSIM,International Congress on Modelling and Simulation,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+modss,MODSS,Multiple Objective Decision Support System Conference,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+mpc,MPC,Mathematics of Program Construction,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+mpcs,MPCS,International Conference on Massively Parallel Computing Systems,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+mpool,MPOOL,Workshop on Multiparadigm Programming with OO Languages,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+mppoi,MPPOI,Massively Parallel Processing Using Optional Interconnections,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+ms,MS,IASTED International Conference on Modelling and Simulation,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+mso,MSO,"IASTED International Conference on Modelling, Simulation and Optimization",conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+mtns,MTNS,International Symposium on the Mathematical Theory of Networks and Systems,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+mvsp,MVSP,"Intelligent Multimedia, Video and Speech Processing Symposium",conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+nafips,NAFIPS,North American Fuzzy Information Processing Society Conference,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+naiso,NAISO,NAISO Congress on Autonomous Intelligent System,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+nature-mi,Nature MI,Nature Machine Intelligence,journal,computer_science,annual_cfp,Rexive Curated Journals,curated,journal / rolling (no deadline sync)
+nca,NCA,?,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+ncc,NCC,National Conference Communications,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+nccis,NCCIS,National Conference on Computer and Information Systems,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+ndb,NDB,National Database Conference (China),conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+nemlap,NeMLaP,Joint Conference on New Methods in Language Processing and Computational Natural Language Learning,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+net-object-days,Net Object Days,"Includings [sic] MATES, ENASE etc.",conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+netstore,NetStore,Network Storage Symposium,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+networking-200x,Networking 200X,IFIP Networking 200X,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+nfm,NFM,The Northern Formal Methods Workshops,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+ngdb,NGDB,International Symposium on Next Generation Data Base Systems and Applications,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+nips,NIPS,Advances in Neural Information Processing Systems,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+nldb,NLDB,Applications of Natural Language to Data Bases,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+nnsp,NNSP,IEEE International Workshop on Neural Networks for Signal Processing,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+nordchi,NORDCHI,Norwegian Computer Human Interaction,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+npdp,NPDP,"Annual IASTED International Conference on Networks, Parallel and Distributed Processing and Applications",conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+npsc,NPSC,"International Conference on Neural, Parallel and Scientific Computations",conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+nrdm,NRDM,Workshop on Network-Related Data Management,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+oasis,OASIS,Organisations and Society in Information Systems Workshop,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+odp,ODP,IFIP International Conference on Open Distributed Processing,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+oess-iocc-acoft,OESS/IOCC/ACOFT,"Joint OECC, IOCC & ACOFT",conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+oodbs,OODBS,Workshop on Object-Oriented Database Systems,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+oois,OOIS,International Conference on Object Oriented Information Systems,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+openarch,OPENARCH,IEEE Conference on Open Architecture and Network Programming,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+opodis,OPODIS,International Conference on Principles of Distributed Systems,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+orpa,ORPA,Conference on Operational Research Practice in Africa,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+ota,OTA,Optimization: Techniques And Applications,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+ozchi,OZCHI,Australian Computer Human Interaction Conference,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+p-i,P&I,PACES & ICIL,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+p2p,P2P,IEEE International Conference on Peer-toPeer Computing,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+paam,PAAM,Practical Application of Intelligent Agents and Multi-Agent Technology Conference,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+paces,PACES,Pacific Asian Conference on Expert Systems,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+pacis,PACIS,Pacific Asia Conference on Information Systems,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+paclic,PACLIC,"Pacific Asia Conference on Language, Information and Computation",conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+pacling,PACLING,Conference of the Pacific Association for Computational Linguistics,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+padl,PADL,Practical Aspects of Declarative Languages,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+pado,PADO,Symposium on Programs as Data Objects,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+pads,PADS,ACM/IEEE/SCS Workshop on Parallel & Distributed Simulation,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+pap-pact,PAP/PACT,Practical Aspects of PROLOG/Constraint Technology,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+parco,PARCO,Parallel Computing,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+paste,PASTE,ACM SIGSOFT Workshop on Program Analysis for Software Tools and Engineering,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+patat,PATAT,Practice and Theory of Automated Timetabling,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+pcns,PCNS,SPIE - Conference on Performance and Control of Network Systems,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+pcs,PCS,International Picture Coding Symposium,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+pcw,PCW,International Parallel Computing Workshop,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+pdc,PDC,Participatory Design Conference,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+pdcn,PDCN,IASTED International Conference on Parallel and Distributed Computing and Networks,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+pdcs,PDCS,IASTED International Conference on Parallel and Distributed Computing and Systems,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+pdis,PDIS,Parallel and Distributed Information Systems,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+pdp,PDP,International Parallel and Distributed Processing Symposium,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+pdpta,PDPTA,International Conference on Parallel and Distributed Processing Techniques and Applications,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+pec-con,PEC&CON,Joint AUPEC & EECON,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+pepm,PEPM,ACM SIGPLAN Workshop on Partial Evalutation and Program Manipulation,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+pervasive,PERVASIVE,International Conference on Pervasive Computing,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+physdes,PHYSDES,International Symposium on Physical Design,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+pimrc,PIMRC,IEEE International Symposium on Personal and Indoor Mobile Radio Conference,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+pkaw,PKAW,Pacific Rim Knowledge Acquisition Workshop,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+pkdd,PKDD,European Conference on Principles and Practice of Knowledge Discovery in Databases,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+plilp,PLILP,Symposium on Programming Language Implementation and Logic Programming,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+pmip,PMIP,IEEE Pacific-Rim Conference on Multimedia,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+pods,PODS,ACM SIGMOD-SIGACT-SIGART Conferenceon Principles of Database Systems,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+ppcis,PPCIS,Pan Pacific Conference on Information Systems,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+ppdp,PPDP,International Conference on Principles and Practice of Declarative Programming,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+ppig,PPIG,Annual PPIG Workshop,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+prima,PRIMA,Pacific Rim International Workshop on Multi-Agents,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+pro-ve,PRO-VE,IFIP Working Conferences on Virtual Enterprises,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+profes,PROFES,Product Focused Software Process Improvement,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+prosim,PROSim,International Workshop on Software Process Simulation and Modeling,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+psb,PSB,Pacific Symposium on Biocomputing,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+psi,PSI,Ershov conference,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+psor,PSOR,"International Conference on Probability, Statistics and Operational Research",conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+pt,PT,Performance Tools - International Conference on Model Techniques & Tools for CPE,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+ptpc,PTPC,International Workshop on Practice and Theory in Public-Key Cryptography,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+qosa,QoSA,Conference on the Quality of Software Architectures,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+qsic,QSIC,International Quality Software Conference,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+qsine,Qsine,International Conference on Quality of Service in Heterogeneous Wired/Wireless Networks,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+qualit,QualIT,International Conference on Qualitative Research in IT & IT in Qualitative Research,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+quantcom,QuantCom,International Conference on Experimental Implementation of Quantum Computation,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+random,RANDOM,International Workshop on Randomization and Computation,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+rff,RFF,"International Conference on CAD/CAM, Robotics & Factories of the Future",conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+ride,RIDE,International Workshop on Research Issues in Data Engineering,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+rm,RM,IASTED International Conference on Robotics and Manufacturing,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+robocup,RoboCup,Robot Soccer World Cup,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+rovpia,ROVPIA,International Conference on Robotics,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+rs,RS,"Annual Convention for Survey, Mapping and Remote Sensing",conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+rsa,RSA,RSA Conference (a security conference),conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+rst,RST,International Conference on Reliable Software Technologies,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+rta,RTA,International Conference on Rewriting Techniques and Applications,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+rtcsa,RTCSA,International Conference on Real-Time and Embedded Computing Systems and Applications,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+rtdb,RTDB,Workshop on Real-Time Databases,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+safecomp,SAFECOMP,"International Conference on Computer Safety, Reliability and Security",conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+safeprocess,SAFEProcess,"IFAC Symposioum on Fault Detection, Supervision and Safety of Technical Processes",conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+saga,SAGA,"Symposium on Stochastic Algorithms, Foundations, and Applications",conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+sara,SARA,"Symposium on Abstraction, Reformulation and Approximation",conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+sarc,SARC,International Symposium on Automation and Robotics in Construction,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+sbbd,SBBD,Brazilian Symposium on Databases,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+scai,SCAI,Scandinavian Conference on Artifical Intelligence,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+scc,SCC,IEEE International Conference on Services Computing,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+scg,SCG,ACM Symposium on Computational Geometry,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+scopes,SCOPES,International Workshop on Software and Compilers for Embedded Systems,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+scraa,SCRAA,Smart Card Research and Advanced Application Conference,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+scsc,SCSC,Summer Computer Simulation Conference,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+scw,SCW,IEEE Workshop on Speech Coding,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+sdsdi,SDSDI,Unix Symposium on Operating Systems Design and Implementation,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+se,SE,IASTED International Conference on Software Engineering,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+sea,SEA,IASTED International Conference on Software Engineering and Applications,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+seal,SEAL,Asia-Pacific Conference on Simulated Evolution & Learning,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+secrypt,SECRYPT,International Conference on Information Security and Cryptology,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+security,SECURITY,Usenix Security Symposium,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+seep,SEEP,International Conference on Software Engineering: Education and Practice,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+seet,SEET,Software Engineering Education and Training Conference,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+sefm,SEFM,International Conference on Software Engineering and Formal Methods,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+selcryp,SELCRYP,Annual Workshop on Selected Areas in Cryptography,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+sensor-networks,Sensor Networks,Sensor Networks,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+seqapp,SEQAPP,International Conference on Sequences and their Applications,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+sfp,SFP,Scottish Functional Programming Workshop,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+sicomp,SICOMP,SIAM Journal on Computing,journal,computer_science,annual_cfp,Rexive Curated Journals,curated,journal / rolling (no deadline sync)
+sigchi-nz,SIGCHI-NZ,International NZ Conference on Computer-Human Interaction,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+siggraph,SIGGRAPH,ACM SIG International Conference on Computer Graphics and Interactive Techniques,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+siggraph-asia,SIGGRAPH Asia,ACM SIGGRAPH Asia,conference,computer_science,annual_cfp,Rexive Curated CS,curated,conference not in CCF-deadlines API
+sigops-atc,SIGOPS ATC,ACM SIGOPS Annual Technical Conference,conference,computer_science,annual_cfp,CCF-Deadlines,curated,conference not in CCF-deadlines API
+sigops-ew,SIGOPS-EW,ACM SIGOPS European Workshops,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+simtect,SimTecT,Simulation Technology and Training Conference,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+sint,SInT,IEEE International Symposium on Information Theory,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+sip,SIP,IASTED International Conference on Signal and Image Processing,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+sirc,SIRC,Spatial Information Research Centre Colloquium,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+sirocco,SIROCCO,Colloquium on Structural Information and Communication Complexity,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+sist,SIST,Spatial Information Science and Technology Conference,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+site,SITE,Society for Information Technology and Teacher Education Conference,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+sms,SMS,IEEE International Symposium on Software Metrics,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+softcomm,SOFTCOMM,Conferenceon Software in Tcomms and Comp Networks,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+somet,SoMeT,International Conference on Software Methods and Tools,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+spds,SPDS,ACM Symposium on Principles of Database Systems,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+spec,SPEC,Workshop on Security and Privacy in E-commerce,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+spice,SPICE,Software Process Improvement and Capability Determination,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+spicis,SPICIS,Singapore International Conferenceon Intelligent System,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+spire,SPIRE,International Symposium on String Processing and Information Retrieval,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+sqc,SQC,Software Quality Conference,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+sqm,SQM,International Conference on Software Quality Management,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+sreis,SREIS,Symposium on Requirements Engineering for Information Security,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+srig-et,SRIG-ET,Software Education Conference,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+ssc,SSC,IFAC Conference on System Structure and Control,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+ssdbm,SSDBM,International Conference on Scientific and Statistical Data Base Management,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+ssgrr,SSGRR,"International Conference on Advances in Infrastructure for Electronic Business, Science, and Education on the Internet",conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+sspr,SSPR,Structural and Statistical pattern recognition,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+ssr,SSR,ACM Symposium on Software Reusability,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+sss,SSS,"Symposium on Stabilization, Safety, and Security of Distributed Systems",conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+sst,SST,Australasian Speech Science & Technology,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+sstd,SSTD,International Symposium on Spatial Databases,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+stacs,STACS,Symposium on Theoretical Aspects of Computer Science,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+step,STEP,Software Technology and Engineering Practice Conference,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+super,SUPER,ACM/IEEE Supercomputing Conference,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+swat,SWAT,Scandinavian Workshop on Algorithm Theory,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+swdc,SWDC,International Conference on Software Development,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+tableaux,TABLEAUX,International Conference on Theorem Proving with Analytic Tableaux and Related Methods,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+tacas,TACAS,Tools and Algorithms for Construction and Analysis of Systems,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+tacl,TACL,Transactions of the Association for Computational Linguistics,journal,computer_science,annual_cfp,Rexive Curated Journals,curated,journal / rolling (no deadline sync)
+takma,TAKMA,Theory and Applications of Knowledge MAnagement,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+tark,TARK,Theoretical Aspects of Rationality and Knowledge,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+te,TE,International Conference on Technology Education,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+tencon,TENCON,IEEE Region Ten Conference,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+tidse,TIDSE,Technology for Interactive Digital Storytelling,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+tifs,TIFS,IEEE Transactions on Information Forensics and Security,journal,computer_science,annual_cfp,Rexive Curated Journals,curated,journal / rolling (no deadline sync)
+time,TIME,International Symposium on Temporal Representation and Reasoning,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+tkde,TKDE,IEEE Transactions on Knowledge and Data Engineering,journal,computer_science,annual_cfp,Rexive Curated Journals,curated,journal / rolling (no deadline sync)
+tnnls,TNNLS,IEEE Transactions on Neural Networks and Learning Systems,journal,computer_science,annual_cfp,Rexive Curated Journals,curated,journal / rolling (no deadline sync)
+toc,ToC,IEEE Transactions on Computers,journal,computer_science,annual_cfp,Rexive Curated Journals,curated,journal / rolling (no deadline sync)
+tochi,TOCHI,ACM Transactions on Computer-Human Interaction,journal,computer_science,annual_cfp,Rexive Curated Journals,curated,journal / rolling (no deadline sync)
+tods,TODS,ACM Transactions on Database Systems,journal,computer_science,annual_cfp,Rexive Curated Journals,curated,journal / rolling (no deadline sync)
+tog,TOG,ACM Transactions on Graphics,journal,computer_science,annual_cfp,Rexive Curated Journals,curated,journal / rolling (no deadline sync)
+tois,TOIS,ACM Transactions on Information Systems,journal,computer_science,annual_cfp,Rexive Curated Journals,curated,journal / rolling (no deadline sync)
+ton,ToN,IEEE/ACM Transactions on Networking,journal,computer_science,annual_cfp,Rexive Curated Journals,curated,journal / rolling (no deadline sync)
+tools,TOOLS,Technology of object-oriented languages and systems,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+toplas,TOPLAS,ACM Transactions on Programming Languages and Systems,journal,computer_science,annual_cfp,Rexive Curated Journals,curated,journal / rolling (no deadline sync)
+tops,TOPS,ACM Transactions on Privacy and Security,journal,computer_science,annual_cfp,Rexive Curated Journals,curated,journal / rolling (no deadline sync)
+tosem,TOSEM,ACM Transactions on Software Engineering and Methodology,journal,computer_science,annual_cfp,Rexive Curated Journals,curated,journal / rolling (no deadline sync)
+tpami,TPAMI,IEEE Transactions on Pattern Analysis and Machine Intelligence,journal,computer_science,annual_cfp,Rexive Curated Journals,curated,journal / rolling (no deadline sync)
+trec,TREC,Text Retrieval Conference,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+tse,TSE,IEEE Transactions on Software Engineering,journal,computer_science,annual_cfp,Rexive Curated Journals,curated,journal / rolling (no deadline sync)
+tvcg,TVCG,IEEE Transactions on Visualization and Computer Graphics,journal,computer_science,annual_cfp,Rexive Curated Journals,curated,journal / rolling (no deadline sync)
+ubicomp,UbiComp,Uniquitous Computing,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+ukais,UKAIS,UK Academy of Information Systems conference,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+ukss,UKSS,United Kingdom Systems Society,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+um,UM,International Conference on User Modelling,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+umc,UMC,Unconventional Models of Computation,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+uml,UML,Unified Modelling Language,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+usenix,USENIX,USENIX Annual Technical Conference,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+usenix-security,USENIX Security,USENIX Security Symposium,conference,computer_science,annual_cfp,CCF-Deadlines,curated,conference not in CCF-deadlines API
+usits,USITS,Unix Symposium on Internet Technologies,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+vapp,VAPP,Vector and Parallel Processing,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+vcip,VCIP,SPIE International Conference on Visual Communications and Image Processing,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+vdb,VDB,Visual Database Systems,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+vdbs,VDbS,IFIP Working Conference on Visual Database Systems,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+vdea,VDEA,SPIE Conference on Visual Data Exploration and Analysis,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+viip,VIIP,"IASTED International Conference on Visualization, Imaging, and Image Processing",conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+vip,VIP,Pan-Sydney Area Workshop on Visual Information Processing,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+vis,VIS,IEEE Visualization,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+visual,VISUAL,International Conference on Visual Information Systems,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+vl-hcc,VL/HCC,IEEE Symposium on Visual Languages and Human-Centric Computing (was VL),conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+vldbj,VLDBJ,The VLDB Journal,journal,computer_science,annual_cfp,Rexive Curated Journals,curated,journal / rolling (no deadline sync)
+vlfm,VLFM,Visual Languages and Formal Methods,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+vlsi,VLSI,IEEE Symposium VLSI Circuits,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+vtc,VTC,IEEE Vehicular Technology Conference,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+wabi,WABI,Workshop on Algorithms in Bioinformatics,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+wads,WADS,Workshop on Algorithms and Data Structures,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+wae,WAE,Workshop on Algorithm Engineering,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+wais,WAIS,International Workshop on Artificial Intelligence and Statistics,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+wces,WCES,World Congress on Expert Systems,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+wcnn,WCNN,World Congress on Neural Networks,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+wcre,WCRE,IEEE Working Conference on Reverse Engineering,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+wcss,WCSS,World Congress on Systems Simulation,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+wcw,WCW,Web Caching Workshop,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+wdag,WDAG,Workshop on Distributed Algorithms (DISC since 1998),conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+wg,WG,Workshop on Graph Theory,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+wi,WI,IEEE/WIC/ACM International Conference on Web Intelligence,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+wicsa,WICSA,EEE/IFIP Working Conference on Software Architecture,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+wiopt,WiOpt,"International. Symposium on Modeling and Optimization in Mobile, Ad Hoc, and Wireless Networks",conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+wise,WISE,International Conference on Web Information Systems Engineering,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+wollic,WoLLIC,"Workshop on Logic, Language, Information and Computation",conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+words,WORDS,International Workshop on Object-Oriented Real-Time Dependable Systems,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+wphol,WPHOL,International Conference on Theorem Proving in Higher Order Logics,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+wsc,WSC,Winter Simulation Conference,conference,computer_science,annual_cfp,IIT Indore CSE List,indexed,conference not in CCF-deadlines API
+aiaa-scitech,AIAA SciTech,AIAA SciTech Forum,conference,engineering,annual_cfp,Rexive Non-CS Top 20,verified,conference not in CCF-deadlines API
+applied-energy,Applied Energy,Applied Energy (Journal),journal,engineering,annual_cfp,Rexive Global Field Catalog,curated,journal / rolling (no deadline sync)
+asce-structures,ASCE Structures,Structures Congress (ASCE),conference,engineering,annual_cfp,Rexive Non-CS Top 20,verified,conference not in CCF-deadlines API
+asme-imece,ASME IMECE,ASME International Mechanical Engineering Congress,conference,engineering,annual_cfp,Rexive Global Field Catalog,curated,conference not in CCF-deadlines API
+automation-constr,Automation Constr,Automation in Construction,journal,engineering,rolling,Rexive Non-CS Top 20,verified,journal / rolling (no deadline sync)
+composites-sci-tech,Composites Sci Tech,Composites Science and Technology,journal,engineering,rolling,Rexive Non-CS Top 20,verified,journal / rolling (no deadline sync)
+energy-environ-sci,Energy Environ Sci,Energy & Environmental Science,journal,engineering,rolling,Rexive Non-CS Top 20,verified,journal / rolling (no deadline sync)
+ieee-asme-tmech,IEEE ASME TMECH,IEEE/ASME Transactions on Mechatronics,journal,engineering,rolling,Rexive Non-CS Top 20,verified,journal / rolling (no deadline sync)
+ieee-cdc,IEEE CDC,IEEE Conference on Decision and Control,conference,engineering,annual_cfp,Rexive Non-CS Top 20,verified,conference not in CCF-deadlines API
+ieee-ecoc,IEEE ECOC,European Conference on Optical Communication,conference,engineering,annual_cfp,Rexive Non-CS Top 20,verified,conference not in CCF-deadlines API
+ieee-embc,IEEE EMBC,IEEE Engineering in Medicine and Biology Conference,conference,engineering,annual_cfp,Rexive Curated Cross-Field,curated,conference not in CCF-deadlines API
+ieee-globecom,IEEE Globecom,IEEE Global Communications Conference,conference,engineering,annual_cfp,Rexive Non-CS Top 20,verified,conference not in CCF-deadlines API
+ieee-icc,IEEE ICC,IEEE International Conference on Communications,conference,engineering,annual_cfp,Rexive Global Field Catalog,curated,conference not in CCF-deadlines API
+ieee-icra,IEEE ICRA,IEEE International Conference on Robotics and Automation,conference,engineering,annual_cfp,Rexive Non-CS Top 20,verified,conference not in CCF-deadlines API
+ieee-iecon,IEEE IECON,IEEE International Conference on Industrial Electronics,conference,engineering,annual_cfp,Rexive Non-CS Top 20,verified,conference not in CCF-deadlines API
+ieee-iedm,IEEE IEDM,IEEE International Electron Devices Meeting,conference,engineering,annual_cfp,Rexive Curated Cross-Field,curated,conference not in CCF-deadlines API
+ieee-iot-j,IEEE IoT J,IEEE Internet of Things Journal,journal,engineering,rolling,Rexive Non-CS Top 20,verified,journal / rolling (no deadline sync)
+ieee-iros,IEEE IROS,IEEE/RSJ International Conference on Intelligent Robots and Systems,conference,engineering,annual_cfp,Rexive Non-CS Top 20,verified,conference not in CCF-deadlines API
+ieee-isscc,IEEE ISSCC,IEEE International Solid-State Circuits Conference,conference,engineering,annual_cfp,Rexive Curated Cross-Field,curated,conference not in CCF-deadlines API
+ieee-mtt-s,IEEE MTT-S,IEEE MTT-S International Microwave Symposium,conference,engineering,annual_cfp,Rexive Non-CS Top 20,verified,conference not in CCF-deadlines API
+ieee-pes-gm,IEEE PES GM,IEEE Power & Energy Society General Meeting,conference,engineering,annual_cfp,Rexive Non-CS Top 20,verified,conference not in CCF-deadlines API
+ieee-pvsc,IEEE PVSC,IEEE Photovoltaic Specialists Conference,conference,engineering,annual_cfp,Rexive Non-CS Top 20,verified,conference not in CCF-deadlines API
+ieee-sensors,IEEE Sensors,IEEE Sensors Conference,conference,engineering,annual_cfp,Rexive Non-CS Top 20,verified,conference not in CCF-deadlines API
+ieee-tac,IEEE TAC,IEEE Transactions on Automatic Control,journal,engineering,rolling,Rexive Non-CS Top 20,verified,journal / rolling (no deadline sync)
+ieee-tie,IEEE TIE,IEEE Transactions on Industrial Electronics,journal,engineering,rolling,Rexive Non-CS Top 20,verified,journal / rolling (no deadline sync)
+ieee-tmtt,IEEE TMTT,IEEE Transactions on Microwave Theory and Techniques,journal,engineering,rolling,Rexive Non-CS Top 20,verified,journal / rolling (no deadline sync)
+ieee-tps,IEEE TPS,IEEE Transactions on Power Systems,journal,engineering,rolling,Rexive Non-CS Top 20,verified,journal / rolling (no deadline sync)
+ieee-transducers,IEEE Transducers,IEEE International Conference on Micro Electro Mechanical Systems,conference,engineering,annual_cfp,Rexive Non-CS Top 20,verified,conference not in CCF-deadlines API
+ieee-tro,IEEE TRO,IEEE Transactions on Robotics,journal,engineering,rolling,Rexive Non-CS Top 20,verified,journal / rolling (no deadline sync)
+ieee-tsg,IEEE TSG,IEEE Transactions on Smart Grid,journal,engineering,rolling,Rexive Non-CS Top 20,verified,journal / rolling (no deadline sync)
+ieee-tvt,IEEE TVT,IEEE Transactions on Vehicular Technology,journal,engineering,rolling,Rexive Non-CS Top 20,verified,journal / rolling (no deadline sync)
+ijrr,IJRR,International Journal of Robotics Research,journal,engineering,annual_cfp,Rexive Curated Journals,curated,journal / rolling (no deadline sync)
+j-eng-mech,J Eng Mech,Journal of Engineering Mechanics,journal,engineering,rolling,Rexive Non-CS Top 20,verified,journal / rolling (no deadline sync)
+j-fluids-eng,J Fluids Eng,Journal of Fluids Engineering,journal,engineering,rolling,Rexive Non-CS Top 20,verified,journal / rolling (no deadline sync)
+mssp,MSSP,Mechanical Systems and Signal Processing,journal,engineering,rolling,Rexive Non-CS Top 20,verified,journal / rolling (no deadline sync)
+nature-electronics,Nature Electronics,Nature Electronics,journal,engineering,rolling,Rexive Non-CS Top 20,verified,journal / rolling (no deadline sync)
+nature-energy,Nature Energy,Nature Energy,journal,engineering,rolling,Rexive Non-CS Top 20,verified,journal / rolling (no deadline sync)
+prog-mater-sci,Prog Mater Sci,Progress in Materials Science,journal,engineering,rolling,Rexive Non-CS Top 20,verified,journal / rolling (no deadline sync)
+ra-l,RA-L,IEEE Robotics and Automation Letters,journal,engineering,annual_cfp,Rexive Curated Journals,curated,journal / rolling (no deadline sync)
+renewable-energy,Renewable Energy,Renewable Energy,journal,engineering,rolling,Rexive Non-CS Top 20,verified,journal / rolling (no deadline sync)
+trb,TRB,Transportation Research Board Annual Meeting,conference,engineering,annual_cfp,Rexive Non-CS Top 20,verified,conference not in CCF-deadlines API
+world-engineering-conference,World Engineering Conference,World Engineering Conference,conference,engineering,annual_cfp,Rexive Non-CS Top 20,verified,conference not in CCF-deadlines API

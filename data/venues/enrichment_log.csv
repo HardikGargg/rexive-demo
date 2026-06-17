@@ -1027,3 +1027,445 @@ eur-j-oper-res,domain_expand,venue_key,,eur-j-oper-res,added from domain=managem
 int-j-production-econ,domain_expand,venue_key,,int-j-production-econ,added from domain=management_logistics
 supply-chain-mgmt-int-j,domain_expand,venue_key,,supply-chain-mgmt-int-j,added from domain=management_logistics
 tristan,domain_expand,venue_key,,tristan,added from domain=management_logistics
+aaai,ccf_deadlines,website,,https://aaai.org/conference/aaai/aaai-27/,ccf sub=AI
+aaai,ccf_deadlines,dblp_key,,conf/aaai,ccf sub=AI
+aamas,ccf_deadlines,website,,https://cyprusconferences.org/aamas2026,ccf sub=AI
+aamas,ccf_deadlines,dblp_key,,conf/ifaamas,ccf sub=AI
+accv,ccf_deadlines,website,,https://accv2026.org/,ccf sub=AI
+accv,ccf_deadlines,dblp_key,,conf/accv,ccf sub=AI
+acl,ccf_deadlines,website,,https://2026.aclweb.org/,ccf sub=AI
+acl,ccf_deadlines,dblp_key,,conf/acl,ccf sub=AI
+bmvc,ccf_deadlines,website,,https://bmvc2026.bmva.org/,ccf sub=AI
+bmvc,ccf_deadlines,dblp_key,,conf/bmvc,ccf sub=AI
+coling,ccf_deadlines,website,,https://coling2025.org/,ccf sub=AI
+coling,ccf_deadlines,dblp_key,,conf/coling,ccf sub=AI
+colt,ccf_deadlines,website,,https://learningtheory.org/colt2026/,ccf sub=AI
+colt,ccf_deadlines,dblp_key,,conf/colt,ccf sub=AI
+conll,ccf_deadlines,website,,https://www.conll.org/,ccf sub=AI
+conll,ccf_deadlines,dblp_key,,conf/conll,ccf sub=AI
+cvpr,ccf_deadlines,website,,https://cvpr.thecvf.com/Conferences/2026,ccf sub=AI
+cvpr,ccf_deadlines,dblp_key,,conf/cvpr,ccf sub=AI
+eacl,ccf_deadlines,website,,https://2027.eacl.org/,ccf sub=AI
+eacl,ccf_deadlines,dblp_key,,conf/eacl,ccf sub=AI
+ecai,ccf_deadlines,website,,https://ecai2025.org/deadlines/,ccf sub=AI
+ecai,ccf_deadlines,dblp_key,,conf/ecai,ccf sub=AI
+eccv,ccf_deadlines,website,,https://eccv.ecva.net/,ccf sub=AI
+eccv,ccf_deadlines,dblp_key,,conf/eccv,ccf sub=AI
+emnlp,ccf_deadlines,website,,https://2026.emnlp.org/,ccf sub=AI
+emnlp,ccf_deadlines,dblp_key,,conf/emnlp,ccf sub=AI
+gecco,ccf_deadlines,website,,https://gecco-2026.sigevo.org/HomePage,ccf sub=AI
+gecco,ccf_deadlines,dblp_key,,conf/gecco,ccf sub=AI
+icann,ccf_deadlines,website,,https://e-nns.org/icann2026/,ccf sub=AI
+icann,ccf_deadlines,dblp_key,,conf/icann,ccf sub=AI
+icaps,ccf_deadlines,website,,https://icaps26.icaps-conference.org/,ccf sub=AI
+icaps,ccf_deadlines,dblp_key,,conf/icaps,ccf sub=AI
+iccv,ccf_deadlines,website,,https://iccv.thecvf.com/Conferences/2025,ccf sub=AI
+iccv,ccf_deadlines,dblp_key,,conf/iccv,ccf sub=AI
+icdar,ccf_deadlines,website,,https://icdar2026.org/,ccf sub=AI
+icdar,ccf_deadlines,dblp_key,,conf/icdar,ccf sub=AI
+icml,ccf_deadlines,website,,https://icml.cc/Conferences/2026,ccf sub=AI
+icml,ccf_deadlines,dblp_key,,conf/icml,ccf sub=AI
+iconip,ccf_deadlines,website,,https://www.iconip2026.org/,ccf sub=AI
+iconip,ccf_deadlines,dblp_key,,conf/iconip,ccf sub=AI
+icpr,ccf_deadlines,website,,https://icpr2026.org/,ccf sub=AI
+icpr,ccf_deadlines,dblp_key,,conf/icpr,ccf sub=AI
+icra,ccf_deadlines,website,,https://2026.ieee-icra.org/,ccf sub=AI
+icra,ccf_deadlines,dblp_key,,conf/icra,ccf sub=AI
+ictai,ccf_deadlines,website,,https://ictai.computer.org/2026/,ccf sub=AI
+ictai,ccf_deadlines,dblp_key,,conf/ictai,ccf sub=AI
+ijcai,ccf_deadlines,website,,https://2026.ijcai.org/,ccf sub=AI
+ijcai,ccf_deadlines,dblp_key,,conf/ijcai,ccf sub=AI
+ijcnlp,ccf_deadlines,website,,https://2026.aaclnet.org/,ccf sub=AI
+ijcnlp,ccf_deadlines,dblp_key,,conf/ijcnlp,ccf sub=AI
+ijcnn,ccf_deadlines,website,,https://attend.ieee.org/wcci-2026/,ccf sub=AI
+ijcnn,ccf_deadlines,dblp_key,,conf/ijcnn,ccf sub=AI
+iros,ccf_deadlines,website,,https://2026.ieee-iros.org/,ccf sub=AI
+iros,ccf_deadlines,dblp_key,,conf/iros,ccf sub=AI
+kr,ccf_deadlines,website,,https://kr.org/KR2026/,ccf sub=AI
+kr,ccf_deadlines,dblp_key,,conf/kr,ccf sub=AI
+naacl,ccf_deadlines,website,,https://2025.naacl.org/,ccf sub=AI
+naacl,ccf_deadlines,dblp_key,,conf/naacl,ccf sub=AI
+ppsn,ccf_deadlines,website,,https://ppsn2026.disi.unitn.it/,ccf sub=AI
+ppsn,ccf_deadlines,dblp_key,,conf/ppsn,ccf sub=AI
+pricai,ccf_deadlines,website,,https://2026.pricai.org/,ccf sub=AI
+pricai,ccf_deadlines,dblp_key,,conf/pricai,ccf sub=AI
+rss,ccf_deadlines,website,,https://roboticsconference.org,ccf sub=AI
+rss,ccf_deadlines,dblp_key,,conf/rss,ccf sub=AI
+uai,ccf_deadlines,website,,https://www.auai.org/uai2026/,ccf sub=AI
+uai,ccf_deadlines,dblp_key,,conf/uai,ccf sub=AI
+wacv,ccf_deadlines,website,,https://wacv.thecvf.com/,ccf sub=AI
+wacv,ccf_deadlines,dblp_key,,conf/wacv,ccf sub=AI
+cccg,ccf_deadlines,website,,https://sites.google.com/view/cccg-2026/home,ccf sub=CG
+cccg,ccf_deadlines,dblp_key,,conf/cccg,ccf sub=CG
+cgi,ccf_deadlines,website,,https://www.cgs-network.org/cgi26/,ccf sub=CG
+cgi,ccf_deadlines,dblp_key,,conf/cgi,ccf sub=CG
+dcc,ccf_deadlines,website,,https://datacompressionconference.org/,ccf sub=CG
+dcc,ccf_deadlines,dblp_key,,conf/dcc,ccf sub=CG
+gmp,ccf_deadlines,website,,https://gmp2026.kma.zcu.cz/,ccf sub=CG
+gmp,ccf_deadlines,dblp_key,,conf/gmp,ccf sub=CG
+icassp,ccf_deadlines,website,,https://2027.ieeeicassp.org/,ccf sub=CG
+icassp,ccf_deadlines,dblp_key,,conf/icassp,ccf sub=CG
+icip,ccf_deadlines,website,,https://2026.ieeeicip.org/,ccf sub=CG
+icip,ccf_deadlines,dblp_key,,conf/icip,ccf sub=CG
+icme,ccf_deadlines,website,,https://2026.ieeeicme.org/,ccf sub=CG
+icme,ccf_deadlines,dblp_key,,conf/icme,ccf sub=CG
+ismar,ccf_deadlines,website,,https://www.ieeeismar.net/2026/,ccf sub=CG
+ismar,ccf_deadlines,dblp_key,,conf/ismar,ccf sub=CG
+acmmm,ccf_deadlines,website,,https://2026.acmmm.org/,ccf sub=CG
+acmmm,ccf_deadlines,dblp_key,,conf/mm,ccf sub=CG
+mmm,ccf_deadlines,website,,https://www.mmm2027.net/,ccf sub=CG
+mmm,ccf_deadlines,dblp_key,,conf/mmm,ccf sub=CG
+pg,ccf_deadlines,website,,https://pacificgraphics2026.github.io/,ccf sub=CG
+pg,ccf_deadlines,dblp_key,,conf/pg,ccf sub=CG
+sca,ccf_deadlines,website,,https://computeranimation.org/,ccf sub=CG
+sca,ccf_deadlines,dblp_key,,conf/sca,ccf sub=CG
+cade,ccf_deadlines,website,,https://www.dhbw-stuttgart.de/cade-30/,ccf sub=CT
+cade,ccf_deadlines,dblp_key,,conf/cade,ccf sub=CT
+cav,ccf_deadlines,website,,https://conferences.i-cav.org/2026/,ccf sub=CT
+cav,ccf_deadlines,dblp_key,,conf/cav,ccf sub=CT
+cocoon,ccf_deadlines,website,,https://event.ntu.edu.sg/cocoon2026,ccf sub=CT
+cocoon,ccf_deadlines,dblp_key,,conf/cocoon,ccf sub=CT
+concur,ccf_deadlines,website,,https://confest-2026.github.io/concur/,ccf sub=CT
+concur,ccf_deadlines,dblp_key,,conf/concur,ccf sub=CT
+focs,ccf_deadlines,website,,https://sanjeevkhanna.org/FOCS2026_CFP.html,ccf sub=CT
+focs,ccf_deadlines,dblp_key,,conf/focs,ccf sub=CT
+icalp,ccf_deadlines,website,,https://icalppodcspaa2026.cs.rhul.ac.uk/,ccf sub=CT
+icalp,ccf_deadlines,dblp_key,,conf/icalp,ccf sub=CT
+ijcar,ccf_deadlines,website,,https://www.floc26.org/ijcar,ccf sub=CT
+ijcar,ccf_deadlines,dblp_key,,conf/ijcar,ccf sub=CT
+isaac,ccf_deadlines,website,,https://www.algo-door.com/isaac2026/index.html,ccf sub=CT
+isaac,ccf_deadlines,dblp_key,,conf/isaac,ccf sub=CT
+lics,ccf_deadlines,website,,https://lics.siglog.org/lics26/,ccf sub=CT
+lics,ccf_deadlines,dblp_key,,conf/lics,ccf sub=CT
+sat,ccf_deadlines,website,,https://satisfiability.org/SAT26/,ccf sub=CT
+sat,ccf_deadlines,dblp_key,,conf/sat,ccf sub=CT
+soda,ccf_deadlines,website,,https://www.siam.org/conferences-events/siam-conferences/soda27/,ccf sub=CT
+soda,ccf_deadlines,dblp_key,,conf/soda,ccf sub=CT
+stoc,ccf_deadlines,website,,https://acm-stoc.org/stoc2026/,ccf sub=CT
+stoc,ccf_deadlines,dblp_key,,conf/stoc,ccf sub=CT
+cidr,ccf_deadlines,website,,https://www.cidrdb.org/cidr2027/,ccf sub=DB
+cidr,ccf_deadlines,dblp_key,,conf/cidr,ccf sub=DB
+cikm,ccf_deadlines,website,,https://cikm2026.diag.uniroma1.it/,ccf sub=DB
+cikm,ccf_deadlines,dblp_key,,conf/cikm,ccf sub=DB
+dasfaa,ccf_deadlines,website,,https://dasfaa2026.github.io/,ccf sub=DB
+dasfaa,ccf_deadlines,dblp_key,,conf/dasfaa,ccf sub=DB
+ecir,ccf_deadlines,website,,https://ecir2026.eu/,ccf sub=DB
+ecir,ccf_deadlines,dblp_key,,conf/ecir,ccf sub=DB
+edbt,ccf_deadlines,website,,https://edbticdt2027.github.io/,ccf sub=DB
+edbt,ccf_deadlines,dblp_key,,conf/edbt,ccf sub=DB
+eusipco,ccf_deadlines,website,,https://eusipco2026.org/,ccf sub=DB
+eusipco,ccf_deadlines,dblp_key,,conf/eusipcolyon,ccf sub=DB
+icde,ccf_deadlines,website,,https://icde2027.github.io/,ccf sub=DB
+icde,ccf_deadlines,dblp_key,,conf/icde,ccf sub=DB
+icdm,ccf_deadlines,website,,http://icdm2026.neu.edu.cn/,ccf sub=DB
+icdm,ccf_deadlines,dblp_key,,conf/icdm,ccf sub=DB
+icdt,ccf_deadlines,website,,https://edbticdt2027.github.io/,ccf sub=DB
+icdt,ccf_deadlines,dblp_key,,conf/icdt,ccf sub=DB
+iswc,ccf_deadlines,website,,https://iswc2026.semanticweb.org/,ccf sub=DB
+iswc,ccf_deadlines,dblp_key,,conf/semweb,ccf sub=DB
+pakdd,ccf_deadlines,website,,https://www.pakdd2026.org/,ccf sub=DB
+pakdd,ccf_deadlines,dblp_key,,conf/pakdd,ccf sub=DB
+sdm,ccf_deadlines,website,,https://www.siam.org/conferences-events/siam-conferences/sdm25,ccf sub=DB
+sdm,ccf_deadlines,dblp_key,,conf/sdm,ccf sub=DB
+sigir,ccf_deadlines,website,,https://sigir2026.org/en-AU,ccf sub=DB
+sigir,ccf_deadlines,dblp_key,,conf/sigir,ccf sub=DB
+sigkdd,ccf_deadlines,website,,https://kdd2026.kdd.org/,ccf sub=DB
+sigkdd,ccf_deadlines,dblp_key,,conf/kdd,ccf sub=DB
+sigmod,ccf_deadlines,website,,https://2027.sigmod.org/,ccf sub=DB
+sigmod,ccf_deadlines,dblp_key,,conf/sigmod,ccf sub=DB
+vldb,ccf_deadlines,website,,https://www.vldb.org/2027/,ccf sub=DB
+vldb,ccf_deadlines,dblp_key,,conf/vldb,ccf sub=DB
+asap,ccf_deadlines,website,,https://2026.asap-conf.org/,ccf sub=DS
+asap,ccf_deadlines,dblp_key,,conf/asap,ccf sub=DS
+asplos,ccf_deadlines,website,,https://www.asplos-conference.org/asplos2027/cfp/,ccf sub=DS
+asplos,ccf_deadlines,dblp_key,,conf/asplos,ccf sub=DS
+ccgrid,ccf_deadlines,website,,https://www.ccgrid2026.org/,ccf sub=DS
+ccgrid,ccf_deadlines,dblp_key,,conf/ccgrid,ccf sub=DS
+cluster,ccf_deadlines,website,,https://clustercomp.org/2026,ccf sub=DS
+cluster,ccf_deadlines,dblp_key,,conf/cluster,ccf sub=DS
+dac,ccf_deadlines,website,,https://dac.com/2026/call-for-contributions,ccf sub=DS
+dac,ccf_deadlines,dblp_key,,conf/dac,ccf sub=DS
+date,ccf_deadlines,website,,https://www.date-conference.com/date-2027-call-papers,ccf sub=DS
+date,ccf_deadlines,dblp_key,,conf/date,ccf sub=DS
+eurosys,ccf_deadlines,website,,https://2027.eurosys.org/,ccf sub=DS
+eurosys,ccf_deadlines,dblp_key,,conf/eurosys,ccf sub=DS
+fccm,ccf_deadlines,website,,https://www.fccm.org/,ccf sub=DS
+fccm,ccf_deadlines,dblp_key,,conf/fccm,ccf sub=DS
+hpca,ccf_deadlines,website,,https://conf.researchr.org/home/hpca-2027,ccf sub=DS
+hpca,ccf_deadlines,dblp_key,,conf/hpca,ccf sub=DS
+hpdc,ccf_deadlines,website,,https://hpdc.sci.utah.edu/2026/,ccf sub=DS
+hpdc,ccf_deadlines,dblp_key,,conf/hpdc,ccf sub=DS
+ica3pp,ccf_deadlines,website,,https://hpcn.exeter.ac.uk/ica3pp2026/,ccf sub=DS
+ica3pp,ccf_deadlines,dblp_key,,conf/ica3pp,ccf sub=DS
+iccad,ccf_deadlines,website,,https://iccad.com/2026,ccf sub=DS
+iccad,ccf_deadlines,dblp_key,,conf/iccad,ccf sub=DS
+icdcs,ccf_deadlines,website,,http://icdcs2026.icdcs.org/,ccf sub=DS
+icdcs,ccf_deadlines,dblp_key,,conf/icdcs,ccf sub=DS
+icpads,ccf_deadlines,website,,http://ieee-icpads.org.cn/,ccf sub=DS
+icpads,ccf_deadlines,dblp_key,,conf/icpads,ccf sub=DS
+ics,ccf_deadlines,website,,https://dipsa-qub.github.io/ICS2026-webpage/,ccf sub=DS
+ics,ccf_deadlines,dblp_key,,conf/ics,ccf sub=DS
+ipdps,ccf_deadlines,website,,https://www.ipdps.org/,ccf sub=DS
+ipdps,ccf_deadlines,dblp_key,,conf/ipps,ccf sub=DS
+isca,ccf_deadlines,website,,https://iscaconf.org/isca2026/,ccf sub=DS
+isca,ccf_deadlines,dblp_key,,conf/isca,ccf sub=DS
+itc,ccf_deadlines,website,,https://www.itctestweek.org/,ccf sub=DS
+itc,ccf_deadlines,dblp_key,,conf/itc,ccf sub=DS
+micro,ccf_deadlines,website,,https://microarch.org/micro59/,ccf sub=DS
+micro,ccf_deadlines,dblp_key,,conf/micro,ccf sub=DS
+pact,ccf_deadlines,website,,https://pact2025.github.io/,ccf sub=DS
+pact,ccf_deadlines,dblp_key,,conf/pact,ccf sub=DS
+pdcat,ccf_deadlines,website,,https://www.pd-cat.org/,ccf sub=DS
+pdcat,ccf_deadlines,dblp_key,,conf/pdcat,ccf sub=DS
+performance,ccf_deadlines,website,,https://performance2026.github.io/call/,ccf sub=DS
+performance,ccf_deadlines,dblp_key,,conf/performance,ccf sub=DS
+podc,ccf_deadlines,website,,https://www.podc.org/podc2024,ccf sub=DS
+podc,ccf_deadlines,dblp_key,,conf/podc,ccf sub=DS
+ppopp,ccf_deadlines,website,,https://ppopp26.sigplan.org/,ccf sub=DS
+ppopp,ccf_deadlines,dblp_key,,conf/ppopp,ccf sub=DS
+rtas,ccf_deadlines,website,,https://2026.rtas.org/,ccf sub=DS
+rtas,ccf_deadlines,dblp_key,,conf/rtas,ccf sub=DS
+sec,ccf_deadlines,website,,https://acm-ieee-sec.org/2026/,ccf sub=DS
+sec,ccf_deadlines,dblp_key,,conf/ieeesec,ccf sub=DS
+sigmetrics,ccf_deadlines,website,,https://www.sigmetrics.org/sigmetrics2027/,ccf sub=DS
+sigmetrics,ccf_deadlines,dblp_key,,conf/sigmetrics,ccf sub=DS
+spaa,ccf_deadlines,website,,https://spaa.acm.org/,ccf sub=DS
+spaa,ccf_deadlines,dblp_key,,conf/spaa,ccf sub=DS
+vee,ccf_deadlines,website,,https://conf.researchr.org/home/vee-2022,ccf sub=DS
+vee,ccf_deadlines,dblp_key,,conf/vee,ccf sub=DS
+chi,ccf_deadlines,website,,https://chi2027.acm.org/,ccf sub=HI
+chi,ccf_deadlines,dblp_key,,conf/chi,ccf sub=HI
+cscw,ccf_deadlines,website,,https://cscw.acm.org/2026/,ccf sub=HI
+cscw,ccf_deadlines,dblp_key,,conf/cscw,ccf sub=HI
+dis,ccf_deadlines,website,,https://dis.acm.org/2026/,ccf sub=HI
+dis,ccf_deadlines,dblp_key,,conf/ACMdis,ccf sub=HI
+ecscw,ccf_deadlines,website,,https://ecscw.eusset.eu/2026,ccf sub=HI
+ecscw,ccf_deadlines,dblp_key,,conf/ecscw,ccf sub=HI
+group,ccf_deadlines,website,,https://group.acm.org/conferences/group27/,ccf sub=HI
+group,ccf_deadlines,dblp_key,,conf/group,ccf sub=HI
+iui,ccf_deadlines,website,,https://iui.hosting.acm.org/2027/,ccf sub=HI
+iui,ccf_deadlines,dblp_key,,conf/iui,ccf sub=HI
+percom,ccf_deadlines,website,,https://percom.org/,ccf sub=HI
+percom,ccf_deadlines,dblp_key,,conf/percom,ccf sub=HI
+uist,ccf_deadlines,website,,https://uist.acm.org/2026/,ccf sub=HI
+uist,ccf_deadlines,dblp_key,,conf/uist,ccf sub=HI
+apbc,ccf_deadlines,website,,https://www.apbc2026.com/home,ccf sub=MX
+apbc,ccf_deadlines,dblp_key,,conf/apbc,ccf sub=MX
+cogsci,ccf_deadlines,website,,https://cognitivesciencesociety.org/cogsci-2026/,ccf sub=MX
+cogsci,ccf_deadlines,dblp_key,,conf/cogsci,ccf sub=MX
+emsoft,ccf_deadlines,website,,https://esweek.org/emsoft/,ccf sub=MX
+emsoft,ccf_deadlines,dblp_key,,conf/emsoft,ccf sub=MX
+rtss,ccf_deadlines,website,,http://2026.rtss.org/,ccf sub=MX
+rtss,ccf_deadlines,dblp_key,,conf/rtss,ccf sub=MX
+sigcse,ccf_deadlines,website,,https://2027.sigcse-ts.acm.org/,ccf sub=MX
+sigcse,ccf_deadlines,dblp_key,,conf/sigcse,ccf sub=MX
+smc,ccf_deadlines,website,,https://www.ieeesmc2026.org/,ccf sub=MX
+smc,ccf_deadlines,dblp_key,,conf/smc,ccf sub=MX
+www,ccf_deadlines,website,,https://www2027.thewebconf.org/,ccf sub=MX
+www,ccf_deadlines,dblp_key,,conf/www,ccf sub=MX
+forte,ccf_deadlines,website,,https://www.discotec.org/2026/forte,ccf sub=NW
+forte,ccf_deadlines,dblp_key,,conf/forte,ccf sub=NW
+globecom,ccf_deadlines,website,,https://globecom2026.ieee-globecom.org/,ccf sub=NW
+globecom,ccf_deadlines,dblp_key,,conf/globecom,ccf sub=NW
+hotnets,ccf_deadlines,website,,https://conferences.sigcomm.org/hotnets/2026/,ccf sub=NW
+hotnets,ccf_deadlines,dblp_key,,conf/hotnets,ccf sub=NW
+icc,ccf_deadlines,website,,https://icc2026.ieee-icc.org,ccf sub=NW
+icc,ccf_deadlines,dblp_key,,conf/icc,ccf sub=NW
+icnp,ccf_deadlines,website,,https://icnp26.cs.ucr.edu/,ccf sub=NW
+icnp,ccf_deadlines,dblp_key,,conf/icnp,ccf sub=NW
+imc,ccf_deadlines,website,,https://conferences.sigcomm.org/imc/2026/,ccf sub=NW
+imc,ccf_deadlines,dblp_key,,conf/imc,ccf sub=NW
+infocom,ccf_deadlines,website,,https://infocom2026.ieee-infocom.org/,ccf sub=NW
+infocom,ccf_deadlines,dblp_key,,conf/infocom,ccf sub=NW
+ipsn,ccf_deadlines,website,,https://ipsn.acm.org/2022/,ccf sub=NW
+ipsn,ccf_deadlines,dblp_key,,conf/ipsn,ccf sub=NW
+iscc,ccf_deadlines,website,,https://ieee-iscc.computer.org/2026/,ccf sub=NW
+iscc,ccf_deadlines,dblp_key,,conf/iscc,ccf sub=NW
+iwqos,ccf_deadlines,website,,https://iwqos2026.ieee-iwqos.org/,ccf sub=NW
+iwqos,ccf_deadlines,dblp_key,,conf/iwqos,ccf sub=NW
+lcn,ccf_deadlines,website,,https://www.ieeelcn.org/,ccf sub=NW
+lcn,ccf_deadlines,dblp_key,,conf/lcn,ccf sub=NW
+mobicom,ccf_deadlines,website,,https://sigmobile.org/mobicom/2026/,ccf sub=NW
+mobicom,ccf_deadlines,dblp_key,,conf/mobicom,ccf sub=NW
+mobihoc,ccf_deadlines,website,,https://www.sigmobile.org/mobihoc/2026/,ccf sub=NW
+mobihoc,ccf_deadlines,dblp_key,,conf/mobihoc,ccf sub=NW
+mobisys,ccf_deadlines,website,,https://www.sigmobile.org/mobisys/2026/,ccf sub=NW
+mobisys,ccf_deadlines,dblp_key,,conf/mobisys,ccf sub=NW
+mswim,ccf_deadlines,website,,https://mswimconf.com/2026/,ccf sub=NW
+mswim,ccf_deadlines,dblp_key,,conf/mswim,ccf sub=NW
+nossdav,ccf_deadlines,website,,https://nossdav.org/2026/,ccf sub=NW
+nossdav,ccf_deadlines,dblp_key,,conf/nossdav,ccf sub=NW
+nsdi,ccf_deadlines,website,,https://www.usenix.org/conference/nsdi27,ccf sub=NW
+nsdi,ccf_deadlines,dblp_key,,conf/nsdi,ccf sub=NW
+secon,ccf_deadlines,website,,https://secon2026.ieee-secon.org/important-dates,ccf sub=NW
+secon,ccf_deadlines,dblp_key,,conf/secon,ccf sub=NW
+sensys,ccf_deadlines,website,,https://sensys.acm.org/2027/,ccf sub=NW
+sensys,ccf_deadlines,dblp_key,,conf/sensys,ccf sub=NW
+sigcomm,ccf_deadlines,website,,https://conferences.sigcomm.org/sigcomm/2026/,ccf sub=NW
+sigcomm,ccf_deadlines,dblp_key,,conf/sigcomm,ccf sub=NW
+wcnc,ccf_deadlines,website,,https://wcnc2027.ieee-wcnc.org/,ccf sub=NW
+wcnc,ccf_deadlines,dblp_key,,conf/wcnc,ccf sub=NW
+wowmom,ccf_deadlines,website,,https://www.cs.unibo.it/wowmom2026/,ccf sub=NW
+wowmom,ccf_deadlines,dblp_key,,conf/wowmom,ccf sub=NW
+acisp,ccf_deadlines,website,,https://acisp-conference.github.io/acisp2026/index.html,ccf sub=SC
+acisp,ccf_deadlines,dblp_key,,conf/acisp,ccf sub=SC
+acsac,ccf_deadlines,website,,https://www.acsac.org/,ccf sub=SC
+acsac,ccf_deadlines,dblp_key,,conf/acsac,ccf sub=SC
+asiacrypt,ccf_deadlines,website,,https://asiacrypt.iacr.org/2026/,ccf sub=SC
+asiacrypt,ccf_deadlines,dblp_key,,conf/asiacrypt,ccf sub=SC
+ccs,ccf_deadlines,website,,https://www.sigsac.org/ccs/CCS2026/,ccf sub=SC
+ccs,ccf_deadlines,dblp_key,,conf/ccs,ccf sub=SC
+ches,ccf_deadlines,website,,https://ches.iacr.org/2027/,ccf sub=SC
+ches,ccf_deadlines,dblp_key,,conf/ches,ccf sub=SC
+crypto,ccf_deadlines,website,,https://crypto.iacr.org/2026/,ccf sub=SC
+crypto,ccf_deadlines,dblp_key,,conf/crypto,ccf sub=SC
+csfw,ccf_deadlines,website,,https://csf2026.ieee-security.org/,ccf sub=SC
+csfw,ccf_deadlines,dblp_key,,conf/csfw,ccf sub=SC
+dsn,ccf_deadlines,website,,https://dsn2026.github.io,ccf sub=SC
+dsn,ccf_deadlines,dblp_key,,conf/dsn,ccf sub=SC
+esorics,ccf_deadlines,website,,https://sites.google.com/di.uniroma1.it/esorics2026/home,ccf sub=SC
+esorics,ccf_deadlines,dblp_key,,conf/esorics,ccf sub=SC
+eurocrypt,ccf_deadlines,website,,https://eurocrypt.iacr.org/2026/,ccf sub=SC
+eurocrypt,ccf_deadlines,dblp_key,,conf/eurocrypt,ccf sub=SC
+fse,ccf_deadlines,website,,https://fse.iacr.org/2026/,ccf sub=SC
+fse,ccf_deadlines,dblp_key,,conf/fse,ccf sub=SC
+ndss,ccf_deadlines,website,,https://www.ndss-symposium.org/ndss2027/,ccf sub=SC
+ndss,ccf_deadlines,dblp_key,,conf/ndss,ccf sub=SC
+noms,ccf_deadlines,website,,https://noms2026.ieee-noms.org/,ccf sub=SC
+noms,ccf_deadlines,dblp_key,,conf/noms,ccf sub=SC
+pam,ccf_deadlines,website,,https://pam2026.at/,ccf sub=SC
+pam,ccf_deadlines,dblp_key,,conf/pam,ccf sub=SC
+pkc,ccf_deadlines,website,,https://pkc.iacr.org/2026/,ccf sub=SC
+pkc,ccf_deadlines,dblp_key,,conf/pkc,ccf sub=SC
+raid,ccf_deadlines,website,,https://raid2026.org,ccf sub=SC
+raid,ccf_deadlines,dblp_key,,conf/raid,ccf sub=SC
+sac,ccf_deadlines,website,,https://sacworkshop.org/SAC26/,ccf sub=SC
+sac,ccf_deadlines,dblp_key,,conf/sacrypt,ccf sub=SC
+securecomm,ccf_deadlines,website,,https://securecomm.eai-conferences.org/2026/,ccf sub=SC
+securecomm,ccf_deadlines,dblp_key,,conf/securecomm,ccf sub=SC
+s-p,ccf_deadlines,website,,https://sp2027.ieee-security.org/index.html,ccf sub=SC
+s-p,ccf_deadlines,dblp_key,,conf/sp,ccf sub=SC
+srds,ccf_deadlines,website,,https://srds-conference.org/,ccf sub=SC
+srds,ccf_deadlines,dblp_key,,conf/srds,ccf sub=SC
+aplas,ccf_deadlines,website,,https://conf.researchr.org/home/aplas-2025,ccf sub=SE
+aplas,ccf_deadlines,dblp_key,,conf/aplas,ccf sub=SE
+apsec,ccf_deadlines,website,,https://conf.researchr.org/home/apsec-2025,ccf sub=SE
+apsec,ccf_deadlines,dblp_key,,conf/apsec,ccf sub=SE
+ase,ccf_deadlines,website,,https://conf.researchr.org/home/ase-2026,ccf sub=SE
+ase,ccf_deadlines,dblp_key,,conf/kbse,ccf sub=SE
+atva,ccf_deadlines,website,,https://conf.researchr.org/home/atva-2025,ccf sub=SE
+atva,ccf_deadlines,dblp_key,,conf/atva,ccf sub=SE
+caise,ccf_deadlines,website,,https://caise26.polimi.it/,ccf sub=SE
+caise,ccf_deadlines,dblp_key,,conf/caise,ccf sub=SE
+compsac,ccf_deadlines,website,,https://ieeecompsac.computer.org/2026/,ccf sub=SE
+compsac,ccf_deadlines,dblp_key,,conf/compsac,ccf sub=SE
+cp,ccf_deadlines,website,,https://cp2026.a4cp.org/,ccf sub=SE
+cp,ccf_deadlines,dblp_key,,conf/cp,ccf sub=SE
+ease,ccf_deadlines,website,,https://conf.researchr.org/home/ease-2026,ccf sub=SE
+ease,ccf_deadlines,dblp_key,,conf/ease,ccf sub=SE
+ecoop,ccf_deadlines,website,,https://2025.ecoop.org/,ccf sub=SE
+ecoop,ccf_deadlines,dblp_key,,conf/ecoop,ccf sub=SE
+esem,ccf_deadlines,website,,https://conf.researchr.org/home/eseiw-2026,ccf sub=SE
+esem,ccf_deadlines,dblp_key,,conf/esem,ccf sub=SE
+hotos,ccf_deadlines,website,,https://sigops.org/s/conferences/hotos/2025/,ccf sub=SE
+hotos,ccf_deadlines,dblp_key,,conf/hotos,ccf sub=SE
+iceccs,ccf_deadlines,website,,https://formal-analysis.com/iceccs/2026/,ccf sub=SE
+iceccs,ccf_deadlines,dblp_key,,conf/iceccs,ccf sub=SE
+icfp,ccf_deadlines,website,,https://icfp26.sigplan.org/,ccf sub=SE
+icfp,ccf_deadlines,dblp_key,,conf/icfp,ccf sub=SE
+icse,ccf_deadlines,website,,https://conf.researchr.org/home/icse-2027,ccf sub=SE
+icse,ccf_deadlines,dblp_key,,conf/icse,ccf sub=SE
+icsoc,ccf_deadlines,website,,https://icsoc2025.hit.edu.cn/main.htm,ccf sub=SE
+icsoc,ccf_deadlines,dblp_key,,conf/icsoc,ccf sub=SE
+icws,ccf_deadlines,website,,https://services.conferences.computer.org/2026/icws-2026/,ccf sub=SE
+icws,ccf_deadlines,dblp_key,,conf/icws,ccf sub=SE
+issre,ccf_deadlines,website,,https://cyprusconferences.org/issre2026/,ccf sub=SE
+issre,ccf_deadlines,dblp_key,,conf/issre,ccf sub=SE
+issta,ccf_deadlines,website,,https://conf.researchr.org/home/issta-2026,ccf sub=SE
+issta,ccf_deadlines,dblp_key,,conf/issta,ccf sub=SE
+lctes,ccf_deadlines,website,,https://pldi24.sigplan.org/home/LCTES-2024,ccf sub=SE
+lctes,ccf_deadlines,dblp_key,,conf/lctrts,ccf sub=SE
+middleware,ccf_deadlines,website,,https://middleware-conf.github.io/2022/,ccf sub=SE
+middleware,ccf_deadlines,dblp_key,,conf/middleware,ccf sub=SE
+models,ccf_deadlines,website,,https://conf.researchr.org/home/models-2022,ccf sub=SE
+models,ccf_deadlines,dblp_key,,conf/models,ccf sub=SE
+oopsla,ccf_deadlines,website,,https://conf.researchr.org/track/splash-2026/oopsla-2026,ccf sub=SE
+oopsla,ccf_deadlines,dblp_key,,conf/oopsla,ccf sub=SE
+osdi,ccf_deadlines,website,,https://www.usenix.org/conference/osdi26,ccf sub=SE
+osdi,ccf_deadlines,dblp_key,,conf/osdi,ccf sub=SE
+pldi,ccf_deadlines,website,,https://pldi26.sigplan.org/,ccf sub=SE
+pldi,ccf_deadlines,dblp_key,,conf/pldi,ccf sub=SE
+popl,ccf_deadlines,website,,https://popl27.sigplan.org/,ccf sub=SE
+popl,ccf_deadlines,dblp_key,,conf/popl,ccf sub=SE
+re,ccf_deadlines,website,,https://conf.researchr.org/home/RE-2026,ccf sub=SE
+re,ccf_deadlines,dblp_key,,conf/re,ccf sub=SE
+refsq,ccf_deadlines,website,,https://2027.refsq.org/,ccf sub=SE
+refsq,ccf_deadlines,dblp_key,,conf/refsq,ccf sub=SE
+sas,ccf_deadlines,website,,https://2025.splashcon.org/home/sas-2025,ccf sub=SE
+sas,ccf_deadlines,dblp_key,,conf/sas,ccf sub=SE
+seke,ccf_deadlines,website,,https://ksiresearch.org/seke/seke26.html,ccf sub=SE
+seke,ccf_deadlines,dblp_key,,conf/seke,ccf sub=SE
+sosp,ccf_deadlines,website,,https://sigops.org/s/conferences/sosp/2026/index.html,ccf sub=SE
+sosp,ccf_deadlines,dblp_key,,conf/sosp,ccf sub=SE
+vmcai,ccf_deadlines,website,,https://conf.researchr.org/home/VMCAI-2026,ccf sub=SE
+vmcai,ccf_deadlines,dblp_key,,conf/vmcai,ccf sub=SE
+aij,openalex,openalex_id,,S196139623,openalex match: Artificial Intelligence
+aij,openalex,issn,,0004-3702,openalex match: Artificial Intelligence
+algorithmica,openalex,openalex_id,,S89324355,openalex match: Algorithmica
+algorithmica,openalex,issn,,0178-4617,openalex match: Algorithmica
+cl,openalex,openalex_id,,S155526855,openalex match: Computational Linguistics
+cl,openalex,issn,,0891-2017,openalex match: Computational Linguistics
+energy-environ-sci,openalex,openalex_id,,S117082959,openalex match: Energy & Environmental Science
+energy-environ-sci,openalex,issn,,1754-5692,openalex match: Energy & Environmental Science
+ieee-tie,openalex,openalex_id,,S58031724,openalex match: IEEE Transactions on Industrial Electronics
+ieee-tie,openalex,issn,,0278-0046,openalex match: IEEE Transactions on Industrial Electronics
+ieee-tmtt,openalex,openalex_id,,S198879913,openalex match: IEEE Transactions on Microwave Theory and Techniques
+ieee-tmtt,openalex,issn,,0018-9480,openalex match: IEEE Transactions on Microwave Theory and Techniques
+ijcv,openalex,openalex_id,,S25538012,openalex match: International Journal of Computer Vision
+ijcv,openalex,issn,,0920-5691,openalex match: International Journal of Computer Vision
+jacm,openalex,openalex_id,,S118992489,openalex match: Journal of the ACM
+jacm,openalex,issn,,0004-5411,openalex match: Journal of the ACM
+jmlr,openalex,openalex_id,,S118988714,openalex match: Journal of Machine Learning Research
+jmlr,openalex,issn,,1532-4435,openalex match: Journal of Machine Learning Research
+mlj,openalex,openalex_id,,S62148650,openalex match: Machine Learning
+mlj,openalex,issn,,0885-6125,openalex match: Machine Learning
+nature-electronics,openalex,openalex_id,,S4210239724,openalex match: Nature Electronics
+nature-electronics,openalex,issn,,2520-1131,openalex match: Nature Electronics
+nature-mi,openalex,openalex_id,,S2912241403,openalex match: Nature Machine Intelligence
+nature-mi,openalex,issn,,2522-5839,openalex match: Nature Machine Intelligence
+sicomp,openalex,openalex_id,,S153560523,openalex match: SIAM Journal on Computing
+sicomp,openalex,issn,,0097-5397,openalex match: SIAM Journal on Computing
+tacl,openalex,openalex_id,,S2729999759,openalex match: Transactions of the Association for Computational Linguistics
+tacl,openalex,issn,,2307-387X,openalex match: Transactions of the Association for Computational Linguistics
+tifs,openalex,openalex_id,,S61310614,openalex match: IEEE Transactions on Information Forensics and Security
+tifs,openalex,issn,,1556-6013,openalex match: IEEE Transactions on Information Forensics and Security
+tkde,openalex,openalex_id,,S30698027,openalex match: IEEE Transactions on Knowledge and Data Engineering
+tkde,openalex,issn,,1041-4347,openalex match: IEEE Transactions on Knowledge and Data Engineering
+tnnls,openalex,openalex_id,,S4210175523,openalex match: IEEE Transactions on Neural Networks and Learning Systems
+tnnls,openalex,issn,,2162-237X,openalex match: IEEE Transactions on Neural Networks and Learning Systems
+toc,openalex,openalex_id,,S157670870,openalex match: IEEE Transactions on Computers
+toc,openalex,issn,,0018-9340,openalex match: IEEE Transactions on Computers
+tochi,openalex,openalex_id,,S89276529,openalex match: ACM Transactions on Computer-Human Interaction
+tochi,openalex,issn,,1073-0516,openalex match: ACM Transactions on Computer-Human Interaction
+tods,openalex,openalex_id,,S90119964,openalex match: ACM Transactions on Database Systems
+tods,openalex,issn,,0362-5915,openalex match: ACM Transactions on Database Systems
+tog,openalex,openalex_id,,S185367456,openalex match: ACM Transactions on Graphics
+tog,openalex,issn,,0730-0301,openalex match: ACM Transactions on Graphics
+tois,openalex,openalex_id,,S4394735545,openalex match: ACM Transactions on Information Systems
+tois,openalex,issn,,1046-8188,openalex match: ACM Transactions on Information Systems
+ton,openalex,openalex_id,,S62238642,openalex match: IEEE/ACM Transactions on Networking
+ton,openalex,issn,,1063-6692,openalex match: IEEE/ACM Transactions on Networking
+toplas,openalex,openalex_id,,S41449414,openalex match: ACM Transactions on Programming Languages and Systems
+toplas,openalex,issn,,0164-0925,openalex match: ACM Transactions on Programming Languages and Systems
+tops,openalex,openalex_id,,S4210174050,openalex match: ACM Transactions on Privacy and Security
+tops,openalex,issn,,2471-2566,openalex match: ACM Transactions on Privacy and Security
+tosem,openalex,openalex_id,,S142627899,openalex match: ACM Transactions on Software Engineering and Methodology
+tosem,openalex,issn,,1049-331X,openalex match: ACM Transactions on Software Engineering and Methodology
+tpami,openalex,openalex_id,,S199944782,openalex match: IEEE Transactions on Pattern Analysis and Machine Intelligence
+tpami,openalex,issn,,0162-8828,openalex match: IEEE Transactions on Pattern Analysis and Machine Intelligence
+tse,openalex,openalex_id,,S8351582,openalex match: IEEE Transactions on Software Engineering
+tse,openalex,issn,,0098-5589,openalex match: IEEE Transactions on Software Engineering
+tvcg,openalex,openalex_id,,S84775595,openalex match: IEEE Transactions on Visualization and Computer Graphics
+tvcg,openalex,issn,,1077-2626,openalex match: IEEE Transactions on Visualization and Computer Graphics
+vldbj,openalex,openalex_id,,S78926909,openalex match: The VLDB Journal
+vldbj,openalex,issn,,0949-877X,openalex match: The VLDB Journal

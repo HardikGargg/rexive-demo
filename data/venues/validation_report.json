@@ -1,43 +1,31 @@
 {
-  "total_rows": 1714,
+  "total_rows": 353,
   "errors": [],
   "error_count": 0,
   "warnings": [],
   "warning_count": 0,
   "stats": {
     "by_domain": {
-      "computer_science": 1057,
-      "business_economics": 73,
-      "medicine": 70,
-      "physical_sciences": 58,
-      "environmental_earth": 50,
-      "law": 48,
-      "life_sciences": 48,
-      "social_sciences": 48,
-      "education": 47,
-      "management_logistics": 47,
-      "humanities_arts": 45,
-      "engineering": 42,
-      "agriculture_food": 41,
-      "multidisciplinary": 40
+      "computer_science": 349,
+      "engineering": 4
     },
     "by_type": {
-      "journal": 369,
-      "conference": 1345
+      "conference": 323,
+      "journal": 30
     },
     "by_source_quality": {
-      "verified": 473,
-      "curated": 327,
-      "indexed": 914
+      "curated": 155,
+      "indexed": 194,
+      "verified": 4
     },
-    "cs_share_pct": 61.7,
-    "cs_rows_with_url_or_dblp": 182,
-    "cs_url_coverage_pct": 17.2,
-    "journal_rows": 369,
-    "journals_with_issn_or_oa": 68,
-    "journal_id_coverage_pct": 18.4,
-    "alias_count": 1740,
-    "aliased_venue_keys": 1371
+    "cs_share_pct": 98.9,
+    "cs_rows_with_url_or_dblp": 157,
+    "cs_url_coverage_pct": 45.0,
+    "journal_rows": 30,
+    "journals_with_issn_or_oa": 0,
+    "journal_id_coverage_pct": 0.0,
+    "alias_count": 361,
+    "aliased_venue_keys": 240
   },
   "acceptance": {
     "placeholder_urls_in_catalog": 0,

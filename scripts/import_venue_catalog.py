@@ -124,8 +124,6 @@ def row_to_venue_payload(row: dict) -> dict:
         "country_scope":    (row.get("country_scope") or "").strip() or None,
         "submission_model": submission_model or None,
         "accepts_submissions_year_round": rolling,
-        "source":           (row.get("source") or "").strip() or None,
-        "source_quality":   (row.get("source_quality") or "").strip() or None,
         "notes":            (row.get("notes") or "").strip() or None,
         "catalog_imported_at": datetime.now(timezone.utc).isoformat(),
     }

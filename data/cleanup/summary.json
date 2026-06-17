@@ -1,0 +1,11 @@
+{
+  "timestamp": "2026-06-17T17:51:03.647419+00:00",
+  "entities": {
+    "fellowships": {
+      "keep": 162,
+      "delete": 1743,
+      "review": 0
+    }
+  },
+  "fellowship_follows_affected": 0
+}

@@ -1,0 +1,12 @@
+{
+  "timestamp": "2026-06-17T16:14:44.309934+00:00",
+  "dry_run": false,
+  "before": 794,
+  "after": 794,
+  "removed": 0,
+  "keep_by_reason": {
+    "api_trackable": 353,
+    "untracked_ranked": 441
+  },
+  "delete_by_reason": {}
+}

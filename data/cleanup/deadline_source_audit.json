@@ -1,0 +1,2689 @@
+{
+  "catalog_venues": 1099,
+  "venues_with_deadline_events": 240,
+  "venues_without_deadline_events": 859,
+  "api_only_count": 225,
+  "crawl_or_manual_only_count": 1,
+  "manual_import_no_source_row_count": 0,
+  "non_api_deadline_total": 1,
+  "mixed_api_and_crawl_count": 14,
+  "venue_deadline_sources_breakdown": {
+    "direct_website": 2,
+    "wikicfp": 13,
+    "ccf_deadlines": 241
+  },
+  "crawl_or_manual_only": [
+    {
+      "acronym": "UbiComp",
+      "venue_key": "ubicomp",
+      "type": "conference",
+      "domain": "computer_science",
+      "bucket": "crawl_only",
+      "sources": [
+        "wikicfp"
+      ],
+      "deadline_count": 1
+    }
+  ],
+  "manual_import_no_source_row": [],
+  "non_api_deadline_venues": [
+    {
+      "acronym": "UbiComp",
+      "venue_key": "ubicomp",
+      "type": "conference",
+      "domain": "computer_science",
+      "bucket": "crawl_only",
+      "sources": [
+        "wikicfp"
+      ],
+      "deadline_count": 1
+    }
+  ],
+  "api_only": [
+    {
+      "acronym": "AAAI",
+      "venue_key": "aaai",
+      "type": "conference",
+      "domain": "computer_science",
+      "bucket": "api_only",
+      "sources": [
+        "ccf_deadlines"
+      ],
+      "deadline_count": 2
+    },
+    {
+      "acronym": "AAMAS",
+      "venue_key": "aamas",
+      "type": "conference",
+      "domain": "computer_science",
+      "bucket": "api_only",
+      "sources": [
+        "ccf_deadlines"
+      ],
+      "deadline_count": 1
+    },
+    {
+      "acronym": "ACCV",
+      "venue_key": "accv",
+      "type": "conference",
+      "domain": "computer_science",
+      "bucket": "api_only",
+      "sources": [
+        "ccf_deadlines"
+      ],
+      "deadline_count": 1
+    },
+    {
+      "acronym": "ACL",
+      "venue_key": "acl",
+      "type": "conference",
+      "domain": "computer_science",
+      "bucket": "api_only",
+      "sources": [
+        "ccf_deadlines"
+      ],
+      "deadline_count": 1
+    },
+    {
+      "acronym": "ACML",
+      "venue_key": "acml",
+      "type": "conference",
+      "domain": "computer_science",
+      "bucket": "api_only",
+      "sources": [
+        "ccf_deadlines"
+      ],
+      "deadline_count": 1
+    },
+    {
+      "acronym": "ALT",
+      "venue_key": "alt",
+      "type": "conference",
+      "domain": "computer_science",
+      "bucket": "api_only",
+      "sources": [
+        "ccf_deadlines"
+      ],
+      "deadline_count": 1
+    },
+    {
+      "acronym": "IEEE CEC",
+      "venue_key": "ieee-cec",
+      "type": "conference",
+      "domain": "computer_science",
+      "bucket": "api_only",
+      "sources": [
+        "ccf_deadlines"
+      ],
+      "deadline_count": 1
+    },
+    {
+      "acronym": "CICAI",
+      "venue_key": "cicai",
+      "type": "conference",
+      "domain": "computer_science",
+      "bucket": "api_only",
+      "sources": [
+        "ccf_deadlines"
+      ],
+      "deadline_count": 1
+    },
+    {
+      "acronym": "COLM",
+      "venue_key": "colm",
+      "type": "conference",
+      "domain": "computer_science",
+      "bucket": "api_only",
+      "sources": [
+        "ccf_deadlines"
+      ],
+      "deadline_count": 1
+    },
+    {
+      "acronym": "CoNLL",
+      "venue_key": "conll",
+      "type": "conference",
+      "domain": "computer_science",
+      "bucket": "api_only",
+      "sources": [
+        "ccf_deadlines"
+      ],
+      "deadline_count": 1
+    },
+    {
+      "acronym": "CVPR",
+      "venue_key": "cvpr",
+      "type": "conference",
+      "domain": "computer_science",
+      "bucket": "api_only",
+      "sources": [
+        "ccf_deadlines"
+      ],
+      "deadline_count": 1
+    },
+    {
+      "acronym": "EACL",
+      "venue_key": "eacl",
+      "type": "conference",
+      "domain": "computer_science",
+      "bucket": "api_only",
+      "sources": [
+        "ccf_deadlines"
+      ],
+      "deadline_count": 2
+    },
+    {
+      "acronym": "ESANN",
+      "venue_key": "esann",
+      "type": "conference",
+      "domain": "computer_science",
+      "bucket": "api_only",
+      "sources": [
+        "ccf_deadlines"
+      ],
+      "deadline_count": 1
+    },
+    {
+      "acronym": "EUVIP",
+      "venue_key": "euvip",
+      "type": "conference",
+      "domain": "computer_science",
+      "bucket": "api_only",
+      "sources": [
+        "ccf_deadlines"
+      ],
+      "deadline_count": 1
+    },
+    {
+      "acronym": "FG",
+      "venue_key": "fg",
+      "type": "conference",
+      "domain": "computer_science",
+      "bucket": "api_only",
+      "sources": [
+        "ccf_deadlines"
+      ],
+      "deadline_count": 1
+    },
+    {
+      "acronym": "GECCO",
+      "venue_key": "gecco",
+      "type": "conference",
+      "domain": "computer_science",
+      "bucket": "api_only",
+      "sources": [
+        "ccf_deadlines"
+      ],
+      "deadline_count": 1
+    },
+    {
+      "acronym": "ICANN",
+      "venue_key": "icann",
+      "type": "conference",
+      "domain": "computer_science",
+      "bucket": "api_only",
+      "sources": [
+        "ccf_deadlines"
+      ],
+      "deadline_count": 1
+    },
+    {
+      "acronym": "ICAPS",
+      "venue_key": "icaps",
+      "type": "conference",
+      "domain": "computer_science",
+      "bucket": "api_only",
+      "sources": [
+        "ccf_deadlines"
+      ],
+      "deadline_count": 1
+    },
+    {
+      "acronym": "ICCBR",
+      "venue_key": "iccbr",
+      "type": "conference",
+      "domain": "computer_science",
+      "bucket": "api_only",
+      "sources": [
+        "ccf_deadlines"
+      ],
+      "deadline_count": 1
+    },
+    {
+      "acronym": "ICDAR",
+      "venue_key": "icdar",
+      "type": "conference",
+      "domain": "computer_science",
+      "bucket": "api_only",
+      "sources": [
+        "ccf_deadlines"
+      ],
+      "deadline_count": 1
+    },
+    {
+      "acronym": "ICLR",
+      "venue_key": "iclr",
+      "type": "conference",
+      "domain": "computer_science",
+      "bucket": "api_only",
+      "sources": [
+        "ccf_deadlines"
+      ],
+      "deadline_count": 1
+    },
+    {
+      "acronym": "ICML",
+      "venue_key": "icml",
+      "type": "conference",
+      "domain": "computer_science",
+      "bucket": "api_only",
+      "sources": [
+        "ccf_deadlines"
+      ],
+      "deadline_count": 1
+    },
+    {
+      "acronym": "ICONIP",
+      "venue_key": "iconip",
+      "type": "conference",
+      "domain": "computer_science",
+      "bucket": "api_only",
+      "sources": [
+        "ccf_deadlines"
+      ],
+      "deadline_count": 1
+    },
+    {
+      "acronym": "ICPR",
+      "venue_key": "icpr",
+      "type": "conference",
+      "domain": "computer_science",
+      "bucket": "api_only",
+      "sources": [
+        "ccf_deadlines"
+      ],
+      "deadline_count": 1
+    },
+    {
+      "acronym": "ICRA",
+      "venue_key": "icra",
+      "type": "conference",
+      "domain": "computer_science",
+      "bucket": "api_only",
+      "sources": [
+        "ccf_deadlines"
+      ],
+      "deadline_count": 1
+    },
+    {
+      "acronym": "ICTAI",
+      "venue_key": "ictai",
+      "type": "conference",
+      "domain": "computer_science",
+      "bucket": "api_only",
+      "sources": [
+        "ccf_deadlines"
+      ],
+      "deadline_count": 1
+    },
+    {
+      "acronym": "IJCAI",
+      "venue_key": "ijcai",
+      "type": "conference",
+      "domain": "computer_science",
+      "bucket": "api_only",
+      "sources": [
+        "ccf_deadlines"
+      ],
+      "deadline_count": 1
+    },
+    {
+      "acronym": "IJCB",
+      "venue_key": "ijcb",
+      "type": "conference",
+      "domain": "computer_science",
+      "bucket": "api_only",
+      "sources": [
+        "ccf_deadlines"
+      ],
+      "deadline_count": 1
+    },
+    {
+      "acronym": "IJCNLP",
+      "venue_key": "ijcnlp",
+      "type": "conference",
+      "domain": "computer_science",
+      "bucket": "api_only",
+      "sources": [
+        "ccf_deadlines"
+      ],
+      "deadline_count": 1
+    },
+    {
+      "acronym": "IJCNN",
+      "venue_key": "ijcnn",
+      "type": "conference",
+      "domain": "computer_science",
+      "bucket": "api_only",
+      "sources": [
+        "ccf_deadlines"
+      ],
+      "deadline_count": 1
+    },
+    {
+      "acronym": "IROS",
+      "venue_key": "iros",
+      "type": "conference",
+      "domain": "computer_science",
+      "bucket": "api_only",
+      "sources": [
+        "ccf_deadlines"
+      ],
+      "deadline_count": 1
+    },
+    {
+      "acronym": "KR",
+      "venue_key": "kr",
+      "type": "conference",
+      "domain": "computer_science",
+      "bucket": "api_only",
+      "sources": [
+        "ccf_deadlines"
+      ],
+      "deadline_count": 1
+    },
+    {
+      "acronym": "KSEM",
+      "venue_key": "ksem",
+      "type": "conference",
+      "domain": "computer_science",
+      "bucket": "api_only",
+      "sources": [
+        "ccf_deadlines"
+      ],
+      "deadline_count": 1
+    },
+    {
+      "acronym": "NLPCC",
+      "venue_key": "nlpcc",
+      "type": "conference",
+      "domain": "computer_science",
+      "bucket": "api_only",
+      "sources": [
+        "ccf_deadlines"
+      ],
+      "deadline_count": 1
+    },
+    {
+      "acronym": "PPSN",
+      "venue_key": "ppsn",
+      "type": "conference",
+      "domain": "computer_science",
+      "bucket": "api_only",
+      "sources": [
+        "ccf_deadlines"
+      ],
+      "deadline_count": 1
+    },
+    {
+      "acronym": "PRICAI",
+      "venue_key": "pricai",
+      "type": "conference",
+      "domain": "computer_science",
+      "bucket": "api_only",
+      "sources": [
+        "ccf_deadlines"
+      ],
+      "deadline_count": 1
+    },
+    {
+      "acronym": "ProbML",
+      "venue_key": "probml",
+      "type": "conference",
+      "domain": "computer_science",
+      "bucket": "api_only",
+      "sources": [
+        "ccf_deadlines"
+      ],
+      "deadline_count": 1
+    },
+    {
+      "acronym": "RSS",
+      "venue_key": "rss",
+      "type": "conference",
+      "domain": "computer_science",
+      "bucket": "api_only",
+      "sources": [
+        "ccf_deadlines"
+      ],
+      "deadline_count": 1
+    },
+    {
+      "acronym": "RuleML+RR",
+      "venue_key": "ruleml-rr",
+      "type": "conference",
+      "domain": "computer_science",
+      "bucket": "api_only",
+      "sources": [
+        "ccf_deadlines"
+      ],
+      "deadline_count": 1
+    },
+    {
+      "acronym": "WACV",
+      "venue_key": "wacv",
+      "type": "conference",
+      "domain": "computer_science",
+      "bucket": "api_only",
+      "sources": [
+        "ccf_deadlines"
+      ],
+      "deadline_count": 2
+    },
+    {
+      "acronym": "3DV",
+      "venue_key": "3dv",
+      "type": "conference",
+      "domain": "computer_science",
+      "bucket": "api_only",
+      "sources": [
+        "ccf_deadlines"
+      ],
+      "deadline_count": 1
+    },
+    {
+      "acronym": "PacificVis",
+      "venue_key": "pacificvis",
+      "type": "conference",
+      "domain": "computer_science",
+      "bucket": "api_only",
+      "sources": [
+        "ccf_deadlines"
+      ],
+      "deadline_count": 1
+    },
+    {
+      "acronym": "SGP",
+      "venue_key": "sgp",
+      "type": "conference",
+      "domain": "computer_science",
+      "bucket": "api_only",
+      "sources": [
+        "ccf_deadlines"
+      ],
+      "deadline_count": 1
+    },
+    {
+      "acronym": "DCC",
+      "venue_key": "dcc",
+      "type": "conference",
+      "domain": "computer_science",
+      "bucket": "api_only",
+      "sources": [
+        "ccf_deadlines"
+      ],
+      "deadline_count": 1
+    },
+    {
+      "acronym": "EGSR",
+      "venue_key": "egsr",
+      "type": "conference",
+      "domain": "computer_science",
+      "bucket": "api_only",
+      "sources": [
+        "ccf_deadlines"
+      ],
+      "deadline_count": 1
+    },
+    {
+      "acronym": "EuroVis",
+      "venue_key": "eurovis",
+      "type": "conference",
+      "domain": "computer_science",
+      "bucket": "api_only",
+      "sources": [
+        "ccf_deadlines"
+      ],
+      "deadline_count": 1
+    },
+    {
+      "acronym": "GMP",
+      "venue_key": "gmp",
+      "type": "conference",
+      "domain": "computer_science",
+      "bucket": "api_only",
+      "sources": [
+        "ccf_deadlines"
+      ],
+      "deadline_count": 1
+    },
+    {
+      "acronym": "ICASSP",
+      "venue_key": "icassp",
+      "type": "conference",
+      "domain": "computer_science",
+      "bucket": "api_only",
+      "sources": [
+        "ccf_deadlines"
+      ],
+      "deadline_count": 2
+    },
+    {
+      "acronym": "ICIP",
+      "venue_key": "icip",
+      "type": "conference",
+      "domain": "computer_science",
+      "bucket": "api_only",
+      "sources": [
+        "ccf_deadlines"
+      ],
+      "deadline_count": 1
+    },
+    {
+      "acronym": "ICME",
+      "venue_key": "icme",
+      "type": "conference",
+      "domain": "computer_science",
+      "bucket": "api_only",
+      "sources": [
+        "ccf_deadlines"
+      ],
+      "deadline_count": 1
+    },
+    {
+      "acronym": "ICMR",
+      "venue_key": "icmr",
+      "type": "conference",
+      "domain": "computer_science",
+      "bucket": "api_only",
+      "sources": [
+        "ccf_deadlines"
+      ],
+      "deadline_count": 1
+    },
+    {
+      "acronym": "Interspeech",
+      "venue_key": "interspeech",
+      "type": "conference",
+      "domain": "computer_science",
+      "bucket": "api_only",
+      "sources": [
+        "ccf_deadlines"
+      ],
+      "deadline_count": 1
+    },
+    {
+      "acronym": "ISMAR",
+      "venue_key": "ismar",
+      "type": "conference",
+      "domain": "computer_science",
+      "bucket": "api_only",
+      "sources": [
+        "ccf_deadlines"
+      ],
+      "deadline_count": 1
+    },
+    {
+      "acronym": "MMM",
+      "venue_key": "mmm",
+      "type": "conference",
+      "domain": "computer_science",
+      "bucket": "api_only",
+      "sources": [
+        "ccf_deadlines"
+      ],
+      "deadline_count": 2
+    },
+    {
+      "acronym": "NCMMSC",
+      "venue_key": "ncmmsc",
+      "type": "conference",
+      "domain": "computer_science",
+      "bucket": "api_only",
+      "sources": [
+        "ccf_deadlines"
+      ],
+      "deadline_count": 1
+    },
+    {
+      "acronym": "PG",
+      "venue_key": "pg",
+      "type": "conference",
+      "domain": "computer_science",
+      "bucket": "api_only",
+      "sources": [
+        "ccf_deadlines"
+      ],
+      "deadline_count": 1
+    },
+    {
+      "acronym": "PRCV",
+      "venue_key": "prcv",
+      "type": "conference",
+      "domain": "computer_science",
+      "bucket": "api_only",
+      "sources": [
+        "ccf_deadlines"
+      ],
+      "deadline_count": 1
+    },
+    {
+      "acronym": "SCA",
+      "venue_key": "sca",
+      "type": "conference",
+      "domain": "computer_science",
+      "bucket": "api_only",
+      "sources": [
+        "ccf_deadlines"
+      ],
+      "deadline_count": 1
+    },
+    {
+      "acronym": "ACM SIGGRAPH",
+      "venue_key": "acm-siggraph",
+      "type": "conference",
+      "domain": "computer_science",
+      "bucket": "api_only",
+      "sources": [
+        "ccf_deadlines"
+      ],
+      "deadline_count": 1
+    },
+    {
+      "acronym": "SIGGRAPH Asia",
+      "venue_key": "siggraph-asia",
+      "type": "conference",
+      "domain": "computer_science",
+      "bucket": "api_only",
+      "sources": [
+        "ccf_deadlines"
+      ],
+      "deadline_count": 1
+    },
+    {
+      "acronym": "SLT",
+      "venue_key": "slt",
+      "type": "conference",
+      "domain": "computer_science",
+      "bucket": "api_only",
+      "sources": [
+        "ccf_deadlines"
+      ],
+      "deadline_count": 1
+    },
+    {
+      "acronym": "IEEE VIS",
+      "venue_key": "ieee-vis",
+      "type": "conference",
+      "domain": "computer_science",
+      "bucket": "api_only",
+      "sources": [
+        "ccf_deadlines"
+      ],
+      "deadline_count": 1
+    },
+    {
+      "acronym": "IEEE VR",
+      "venue_key": "ieee-vr",
+      "type": "conference",
+      "domain": "computer_science",
+      "bucket": "api_only",
+      "sources": [
+        "ccf_deadlines"
+      ],
+      "deadline_count": 2
+    },
+    {
+      "acronym": "CONCUR",
+      "venue_key": "concur",
+      "type": "conference",
+      "domain": "computer_science",
+      "bucket": "api_only",
+      "sources": [
+        "ccf_deadlines"
+      ],
+      "deadline_count": 1
+    },
+    {
+      "acronym": "HSCC",
+      "venue_key": "hscc",
+      "type": "conference",
+      "domain": "computer_science",
+      "bucket": "api_only",
+      "sources": [
+        "ccf_deadlines"
+      ],
+      "deadline_count": 1
+    },
+    {
+      "acronym": "ICALP",
+      "venue_key": "icalp",
+      "type": "conference",
+      "domain": "computer_science",
+      "bucket": "api_only",
+      "sources": [
+        "ccf_deadlines"
+      ],
+      "deadline_count": 1
+    },
+    {
+      "acronym": "IJCAR",
+      "venue_key": "ijcar",
+      "type": "conference",
+      "domain": "computer_science",
+      "bucket": "api_only",
+      "sources": [
+        "ccf_deadlines"
+      ],
+      "deadline_count": 1
+    },
+    {
+      "acronym": "ISAAC",
+      "venue_key": "isaac",
+      "type": "conference",
+      "domain": "computer_science",
+      "bucket": "api_only",
+      "sources": [
+        "ccf_deadlines"
+      ],
+      "deadline_count": 1
+    },
+    {
+      "acronym": "ISIT",
+      "venue_key": "isit",
+      "type": "conference",
+      "domain": "computer_science",
+      "bucket": "api_only",
+      "sources": [
+        "ccf_deadlines"
+      ],
+      "deadline_count": 1
+    },
+    {
+      "acronym": "LICS",
+      "venue_key": "lics",
+      "type": "conference",
+      "domain": "computer_science",
+      "bucket": "api_only",
+      "sources": [
+        "ccf_deadlines"
+      ],
+      "deadline_count": 1
+    },
+    {
+      "acronym": "SAT",
+      "venue_key": "sat",
+      "type": "conference",
+      "domain": "computer_science",
+      "bucket": "api_only",
+      "sources": [
+        "ccf_deadlines"
+      ],
+      "deadline_count": 1
+    },
+    {
+      "acronym": "SOCG",
+      "venue_key": "socg",
+      "type": "conference",
+      "domain": "computer_science",
+      "bucket": "api_only",
+      "sources": [
+        "ccf_deadlines"
+      ],
+      "deadline_count": 1
+    },
+    {
+      "acronym": "STOC",
+      "venue_key": "stoc",
+      "type": "conference",
+      "domain": "computer_science",
+      "bucket": "api_only",
+      "sources": [
+        "ccf_deadlines"
+      ],
+      "deadline_count": 1
+    },
+    {
+      "acronym": "APWeb-WAIM",
+      "venue_key": "apweb-waim",
+      "type": "conference",
+      "domain": "computer_science",
+      "bucket": "api_only",
+      "sources": [
+        "ccf_deadlines"
+      ],
+      "deadline_count": 1
+    },
+    {
+      "acronym": "ECIR",
+      "venue_key": "ecir",
+      "type": "conference",
+      "domain": "computer_science",
+      "bucket": "api_only",
+      "sources": [
+        "ccf_deadlines"
+      ],
+      "deadline_count": 1
+    },
+    {
+      "acronym": "ICDE",
+      "venue_key": "icde",
+      "type": "conference",
+      "domain": "computer_science",
+      "bucket": "api_only",
+      "sources": [
+        "ccf_deadlines"
+      ],
+      "deadline_count": 2
+    },
+    {
+      "acronym": "ICDM",
+      "venue_key": "icdm",
+      "type": "conference",
+      "domain": "computer_science",
+      "bucket": "api_only",
+      "sources": [
+        "ccf_deadlines"
+      ],
+      "deadline_count": 1
+    },
+    {
+      "acronym": "ICDT",
+      "venue_key": "icdt",
+      "type": "conference",
+      "domain": "computer_science",
+      "bucket": "api_only",
+      "sources": [
+        "ccf_deadlines"
+      ],
+      "deadline_count": 2
+    },
+    {
+      "acronym": "ISWC",
+      "venue_key": "iswc",
+      "type": "conference",
+      "domain": "computer_science",
+      "bucket": "api_only",
+      "sources": [
+        "ccf_deadlines"
+      ],
+      "deadline_count": 1
+    },
+    {
+      "acronym": "PAKDD",
+      "venue_key": "pakdd",
+      "type": "conference",
+      "domain": "computer_science",
+      "bucket": "api_only",
+      "sources": [
+        "ccf_deadlines"
+      ],
+      "deadline_count": 1
+    },
+    {
+      "acronym": "RecSys",
+      "venue_key": "recsys",
+      "type": "conference",
+      "domain": "computer_science",
+      "bucket": "api_only",
+      "sources": [
+        "ccf_deadlines"
+      ],
+      "deadline_count": 1
+    },
+    {
+      "acronym": "SIGKDD",
+      "venue_key": "sigkdd",
+      "type": "conference",
+      "domain": "computer_science",
+      "bucket": "api_only",
+      "sources": [
+        "ccf_deadlines"
+      ],
+      "deadline_count": 1
+    },
+    {
+      "acronym": "SIGMOD",
+      "venue_key": "sigmod",
+      "type": "conference",
+      "domain": "computer_science",
+      "bucket": "api_only",
+      "sources": [
+        "ccf_deadlines"
+      ],
+      "deadline_count": 2
+    },
+    {
+      "acronym": "WISA",
+      "venue_key": "wisa",
+      "type": "conference",
+      "domain": "computer_science",
+      "bucket": "api_only",
+      "sources": [
+        "ccf_deadlines"
+      ],
+      "deadline_count": 1
+    },
+    {
+      "acronym": "WSDM",
+      "venue_key": "wsdm",
+      "type": "conference",
+      "domain": "computer_science",
+      "bucket": "api_only",
+      "sources": [
+        "ccf_deadlines"
+      ],
+      "deadline_count": 2
+    },
+    {
+      "acronym": "GLSVLSI",
+      "venue_key": "glsvlsi",
+      "type": "conference",
+      "domain": "computer_science",
+      "bucket": "api_only",
+      "sources": [
+        "ccf_deadlines"
+      ],
+      "deadline_count": 1
+    },
+    {
+      "acronym": "APPT",
+      "venue_key": "appt",
+      "type": "conference",
+      "domain": "computer_science",
+      "bucket": "api_only",
+      "sources": [
+        "ccf_deadlines"
+      ],
+      "deadline_count": 1
+    },
+    {
+      "acronym": "APSys",
+      "venue_key": "apsys",
+      "type": "conference",
+      "domain": "computer_science",
+      "bucket": "api_only",
+      "sources": [
+        "ccf_deadlines"
+      ],
+      "deadline_count": 1
+    },
+    {
+      "acronym": "ASPLOS",
+      "venue_key": "asplos",
+      "type": "conference",
+      "domain": "computer_science",
+      "bucket": "api_only",
+      "sources": [
+        "ccf_deadlines"
+      ],
+      "deadline_count": 2
+    },
+    {
+      "acronym": "SIGOPS ATC",
+      "venue_key": "sigops-atc",
+      "type": "conference",
+      "domain": "computer_science",
+      "bucket": "api_only",
+      "sources": [
+        "ccf_deadlines"
+      ],
+      "deadline_count": 1
+    },
+    {
+      "acronym": "CCGRID",
+      "venue_key": "ccgrid",
+      "type": "conference",
+      "domain": "computer_science",
+      "bucket": "api_only",
+      "sources": [
+        "ccf_deadlines"
+      ],
+      "deadline_count": 1
+    },
+    {
+      "acronym": "CF",
+      "venue_key": "cf",
+      "type": "conference",
+      "domain": "computer_science",
+      "bucket": "api_only",
+      "sources": [
+        "ccf_deadlines"
+      ],
+      "deadline_count": 1
+    },
+    {
+      "acronym": "IEEE/ACM CGO",
+      "venue_key": "ieee-acm-cgo",
+      "type": "conference",
+      "domain": "computer_science",
+      "bucket": "api_only",
+      "sources": [
+        "ccf_deadlines"
+      ],
+      "deadline_count": 2
+    },
+    {
+      "acronym": "DATE",
+      "venue_key": "date",
+      "type": "conference",
+      "domain": "computer_science",
+      "bucket": "api_only",
+      "sources": [
+        "ccf_deadlines"
+      ],
+      "deadline_count": 2
+    },
+    {
+      "acronym": "Euro-Par",
+      "venue_key": "euro-par",
+      "type": "conference",
+      "domain": "computer_science",
+      "bucket": "api_only",
+      "sources": [
+        "ccf_deadlines"
+      ],
+      "deadline_count": 1
+    },
+    {
+      "acronym": "EuroSys",
+      "venue_key": "eurosys",
+      "type": "conference",
+      "domain": "computer_science",
+      "bucket": "api_only",
+      "sources": [
+        "ccf_deadlines"
+      ],
+      "deadline_count": 2
+    },
+    {
+      "acronym": "FAST",
+      "venue_key": "fast",
+      "type": "conference",
+      "domain": "computer_science",
+      "bucket": "api_only",
+      "sources": [
+        "ccf_deadlines"
+      ],
+      "deadline_count": 2
+    },
+    {
+      "acronym": "FPGA",
+      "venue_key": "fpga",
+      "type": "conference",
+      "domain": "computer_science",
+      "bucket": "api_only",
+      "sources": [
+        "ccf_deadlines"
+      ],
+      "deadline_count": 1
+    },
+    {
+      "acronym": "FPT",
+      "venue_key": "fpt",
+      "type": "conference",
+      "domain": "computer_science",
+      "bucket": "api_only",
+      "sources": [
+        "ccf_deadlines"
+      ],
+      "deadline_count": 1
+    },
+    {
+      "acronym": "Hot Chips",
+      "venue_key": "hot-chips",
+      "type": "conference",
+      "domain": "computer_science",
+      "bucket": "api_only",
+      "sources": [
+        "ccf_deadlines"
+      ],
+      "deadline_count": 1
+    },
+    {
+      "acronym": "HotStorage",
+      "venue_key": "hotstorage",
+      "type": "conference",
+      "domain": "computer_science",
+      "bucket": "api_only",
+      "sources": [
+        "ccf_deadlines"
+      ],
+      "deadline_count": 1
+    },
+    {
+      "acronym": "HPDC",
+      "venue_key": "hpdc",
+      "type": "conference",
+      "domain": "computer_science",
+      "bucket": "api_only",
+      "sources": [
+        "ccf_deadlines"
+      ],
+      "deadline_count": 1
+    },
+    {
+      "acronym": "ICCD",
+      "venue_key": "iccd",
+      "type": "conference",
+      "domain": "computer_science",
+      "bucket": "api_only",
+      "sources": [
+        "ccf_deadlines"
+      ],
+      "deadline_count": 1
+    },
+    {
+      "acronym": "ICDCS",
+      "venue_key": "icdcs",
+      "type": "conference",
+      "domain": "computer_science",
+      "bucket": "api_only",
+      "sources": [
+        "ccf_deadlines"
+      ],
+      "deadline_count": 1
+    },
+    {
+      "acronym": "ICPP",
+      "venue_key": "icpp",
+      "type": "conference",
+      "domain": "computer_science",
+      "bucket": "api_only",
+      "sources": [
+        "ccf_deadlines"
+      ],
+      "deadline_count": 1
+    },
+    {
+      "acronym": "ICS",
+      "venue_key": "ics",
+      "type": "conference",
+      "domain": "computer_science",
+      "bucket": "api_only",
+      "sources": [
+        "ccf_deadlines"
+      ],
+      "deadline_count": 1
+    },
+    {
+      "acronym": "IISWC",
+      "venue_key": "iiswc",
+      "type": "conference",
+      "domain": "computer_science",
+      "bucket": "api_only",
+      "sources": [
+        "ccf_deadlines"
+      ],
+      "deadline_count": 1
+    },
+    {
+      "acronym": "IPDPS",
+      "venue_key": "ipdps",
+      "type": "conference",
+      "domain": "computer_science",
+      "bucket": "api_only",
+      "sources": [
+        "ccf_deadlines"
+      ],
+      "deadline_count": 1
+    },
+    {
+      "acronym": "ISCA",
+      "venue_key": "isca",
+      "type": "conference",
+      "domain": "computer_science",
+      "bucket": "api_only",
+      "sources": [
+        "ccf_deadlines"
+      ],
+      "deadline_count": 1
+    },
+    {
+      "acronym": "ISCAS",
+      "venue_key": "iscas",
+      "type": "conference",
+      "domain": "computer_science",
+      "bucket": "api_only",
+      "sources": [
+        "ccf_deadlines"
+      ],
+      "deadline_count": 1
+    },
+    {
+      "acronym": "ITC-Asia",
+      "venue_key": "itc-asia",
+      "type": "conference",
+      "domain": "computer_science",
+      "bucket": "api_only",
+      "sources": [
+        "ccf_deadlines"
+      ],
+      "deadline_count": 1
+    },
+    {
+      "acronym": "ITC",
+      "venue_key": "itc",
+      "type": "conference",
+      "domain": "computer_science",
+      "bucket": "api_only",
+      "sources": [
+        "ccf_deadlines"
+      ],
+      "deadline_count": 1
+    },
+    {
+      "acronym": "JCC",
+      "venue_key": "jcc",
+      "type": "conference",
+      "domain": "computer_science",
+      "bucket": "api_only",
+      "sources": [
+        "ccf_deadlines"
+      ],
+      "deadline_count": 1
+    },
+    {
+      "acronym": "PPoPP",
+      "venue_key": "ppopp",
+      "type": "conference",
+      "domain": "computer_science",
+      "bucket": "api_only",
+      "sources": [
+        "ccf_deadlines"
+      ],
+      "deadline_count": 1
+    },
+    {
+      "acronym": "RTAS",
+      "venue_key": "rtas",
+      "type": "conference",
+      "domain": "computer_science",
+      "bucket": "api_only",
+      "sources": [
+        "ccf_deadlines"
+      ],
+      "deadline_count": 1
+    },
+    {
+      "acronym": "SC",
+      "venue_key": "sc",
+      "type": "conference",
+      "domain": "computer_science",
+      "bucket": "api_only",
+      "sources": [
+        "ccf_deadlines"
+      ],
+      "deadline_count": 1
+    },
+    {
+      "acronym": "SEC",
+      "venue_key": "sec",
+      "type": "conference",
+      "domain": "computer_science",
+      "bucket": "api_only",
+      "sources": [
+        "ccf_deadlines"
+      ],
+      "deadline_count": 1
+    },
+    {
+      "acronym": "SIGMETRICS",
+      "venue_key": "sigmetrics",
+      "type": "conference",
+      "domain": "computer_science",
+      "bucket": "api_only",
+      "sources": [
+        "ccf_deadlines"
+      ],
+      "deadline_count": 2
+    },
+    {
+      "acronym": "SoCC",
+      "venue_key": "socc",
+      "type": "conference",
+      "domain": "computer_science",
+      "bucket": "api_only",
+      "sources": [
+        "ccf_deadlines"
+      ],
+      "deadline_count": 1
+    },
+    {
+      "acronym": "SPAA",
+      "venue_key": "spaa",
+      "type": "conference",
+      "domain": "computer_science",
+      "bucket": "api_only",
+      "sources": [
+        "ccf_deadlines"
+      ],
+      "deadline_count": 1
+    },
+    {
+      "acronym": "CSCW",
+      "venue_key": "cscw",
+      "type": "conference",
+      "domain": "computer_science",
+      "bucket": "api_only",
+      "sources": [
+        "ccf_deadlines"
+      ],
+      "deadline_count": 1
+    },
+    {
+      "acronym": "ECSCW",
+      "venue_key": "ecscw",
+      "type": "conference",
+      "domain": "computer_science",
+      "bucket": "api_only",
+      "sources": [
+        "ccf_deadlines"
+      ],
+      "deadline_count": 1
+    },
+    {
+      "acronym": "Group",
+      "venue_key": "group",
+      "type": "conference",
+      "domain": "computer_science",
+      "bucket": "api_only",
+      "sources": [
+        "ccf_deadlines"
+      ],
+      "deadline_count": 1
+    },
+    {
+      "acronym": "ICMI",
+      "venue_key": "icmi",
+      "type": "conference",
+      "domain": "computer_science",
+      "bucket": "api_only",
+      "sources": [
+        "ccf_deadlines"
+      ],
+      "deadline_count": 1
+    },
+    {
+      "acronym": "ICWSM",
+      "venue_key": "icwsm",
+      "type": "conference",
+      "domain": "computer_science",
+      "bucket": "api_only",
+      "sources": [
+        "ccf_deadlines"
+      ],
+      "deadline_count": 1
+    },
+    {
+      "acronym": "ISS",
+      "venue_key": "iss",
+      "type": "conference",
+      "domain": "computer_science",
+      "bucket": "api_only",
+      "sources": [
+        "ccf_deadlines"
+      ],
+      "deadline_count": 1
+    },
+    {
+      "acronym": "IUI",
+      "venue_key": "iui",
+      "type": "conference",
+      "domain": "computer_science",
+      "bucket": "api_only",
+      "sources": [
+        "ccf_deadlines"
+      ],
+      "deadline_count": 2
+    },
+    {
+      "acronym": "PERCOM",
+      "venue_key": "percom",
+      "type": "conference",
+      "domain": "computer_science",
+      "bucket": "api_only",
+      "sources": [
+        "ccf_deadlines"
+      ],
+      "deadline_count": 1
+    },
+    {
+      "acronym": "UbiComp/ISWC",
+      "venue_key": "ubicomp-iswc",
+      "type": "conference",
+      "domain": "computer_science",
+      "bucket": "api_only",
+      "sources": [
+        "ccf_deadlines"
+      ],
+      "deadline_count": 1
+    },
+    {
+      "acronym": "UIST",
+      "venue_key": "uist",
+      "type": "conference",
+      "domain": "computer_science",
+      "bucket": "api_only",
+      "sources": [
+        "ccf_deadlines"
+      ],
+      "deadline_count": 1
+    },
+    {
+      "acronym": "AFT",
+      "venue_key": "aft",
+      "type": "conference",
+      "domain": "computer_science",
+      "bucket": "api_only",
+      "sources": [
+        "ccf_deadlines"
+      ],
+      "deadline_count": 1
+    },
+    {
+      "acronym": "Big Data",
+      "venue_key": "big-data",
+      "type": "conference",
+      "domain": "computer_science",
+      "bucket": "api_only",
+      "sources": [
+        "ccf_deadlines"
+      ],
+      "deadline_count": 1
+    },
+    {
+      "acronym": "Cloud",
+      "venue_key": "cloud",
+      "type": "conference",
+      "domain": "computer_science",
+      "bucket": "api_only",
+      "sources": [
+        "ccf_deadlines"
+      ],
+      "deadline_count": 1
+    },
+    {
+      "acronym": "CogSci",
+      "venue_key": "cogsci",
+      "type": "conference",
+      "domain": "computer_science",
+      "bucket": "api_only",
+      "sources": [
+        "ccf_deadlines"
+      ],
+      "deadline_count": 1
+    },
+    {
+      "acronym": "ICIC",
+      "venue_key": "icic",
+      "type": "conference",
+      "domain": "computer_science",
+      "bucket": "api_only",
+      "sources": [
+        "ccf_deadlines"
+      ],
+      "deadline_count": 1
+    },
+    {
+      "acronym": "MICCAI",
+      "venue_key": "miccai",
+      "type": "conference",
+      "domain": "computer_science",
+      "bucket": "api_only",
+      "sources": [
+        "ccf_deadlines"
+      ],
+      "deadline_count": 1
+    },
+    {
+      "acronym": "MLSys",
+      "venue_key": "mlsys",
+      "type": "conference",
+      "domain": "computer_science",
+      "bucket": "api_only",
+      "sources": [
+        "ccf_deadlines"
+      ],
+      "deadline_count": 1
+    },
+    {
+      "acronym": "RTSS",
+      "venue_key": "rtss",
+      "type": "conference",
+      "domain": "computer_science",
+      "bucket": "api_only",
+      "sources": [
+        "ccf_deadlines"
+      ],
+      "deadline_count": 1
+    },
+    {
+      "acronym": "SIGSPATIAL",
+      "venue_key": "sigspatial",
+      "type": "conference",
+      "domain": "computer_science",
+      "bucket": "api_only",
+      "sources": [
+        "ccf_deadlines"
+      ],
+      "deadline_count": 1
+    },
+    {
+      "acronym": "SMC",
+      "venue_key": "smc",
+      "type": "conference",
+      "domain": "computer_science",
+      "bucket": "api_only",
+      "sources": [
+        "ccf_deadlines"
+      ],
+      "deadline_count": 1
+    },
+    {
+      "acronym": "WINE",
+      "venue_key": "wine",
+      "type": "conference",
+      "domain": "computer_science",
+      "bucket": "api_only",
+      "sources": [
+        "ccf_deadlines"
+      ],
+      "deadline_count": 1
+    },
+    {
+      "acronym": "WWW",
+      "venue_key": "www",
+      "type": "conference",
+      "domain": "computer_science",
+      "bucket": "api_only",
+      "sources": [
+        "ccf_deadlines"
+      ],
+      "deadline_count": 1
+    },
+    {
+      "acronym": "APNet",
+      "venue_key": "apnet",
+      "type": "conference",
+      "domain": "computer_science",
+      "bucket": "api_only",
+      "sources": [
+        "ccf_deadlines"
+      ],
+      "deadline_count": 1
+    },
+    {
+      "acronym": "FORTE",
+      "venue_key": "forte",
+      "type": "conference",
+      "domain": "computer_science",
+      "bucket": "api_only",
+      "sources": [
+        "ccf_deadlines"
+      ],
+      "deadline_count": 1
+    },
+    {
+      "acronym": "GLOBECOM",
+      "venue_key": "globecom",
+      "type": "conference",
+      "domain": "computer_science",
+      "bucket": "api_only",
+      "sources": [
+        "ccf_deadlines"
+      ],
+      "deadline_count": 1
+    },
+    {
+      "acronym": "HOTNETS",
+      "venue_key": "hotnets",
+      "type": "conference",
+      "domain": "computer_science",
+      "bucket": "api_only",
+      "sources": [
+        "ccf_deadlines"
+      ],
+      "deadline_count": 1
+    },
+    {
+      "acronym": "ICC",
+      "venue_key": "icc",
+      "type": "conference",
+      "domain": "computer_science",
+      "bucket": "api_only",
+      "sources": [
+        "ccf_deadlines"
+      ],
+      "deadline_count": 1
+    },
+    {
+      "acronym": "ICCCN",
+      "venue_key": "icccn",
+      "type": "conference",
+      "domain": "computer_science",
+      "bucket": "api_only",
+      "sources": [
+        "ccf_deadlines"
+      ],
+      "deadline_count": 1
+    },
+    {
+      "acronym": "ICNP",
+      "venue_key": "icnp",
+      "type": "conference",
+      "domain": "computer_science",
+      "bucket": "api_only",
+      "sources": [
+        "ccf_deadlines"
+      ],
+      "deadline_count": 1
+    },
+    {
+      "acronym": "IMC",
+      "venue_key": "imc",
+      "type": "conference",
+      "domain": "computer_science",
+      "bucket": "api_only",
+      "sources": [
+        "ccf_deadlines"
+      ],
+      "deadline_count": 1
+    },
+    {
+      "acronym": "INFOCOM",
+      "venue_key": "infocom",
+      "type": "conference",
+      "domain": "computer_science",
+      "bucket": "api_only",
+      "sources": [
+        "ccf_deadlines"
+      ],
+      "deadline_count": 1
+    },
+    {
+      "acronym": "ISCC",
+      "venue_key": "iscc",
+      "type": "conference",
+      "domain": "computer_science",
+      "bucket": "api_only",
+      "sources": [
+        "ccf_deadlines"
+      ],
+      "deadline_count": 1
+    },
+    {
+      "acronym": "IWQoS",
+      "venue_key": "iwqos",
+      "type": "conference",
+      "domain": "computer_science",
+      "bucket": "api_only",
+      "sources": [
+        "ccf_deadlines"
+      ],
+      "deadline_count": 1
+    },
+    {
+      "acronym": "LCN",
+      "venue_key": "lcn",
+      "type": "conference",
+      "domain": "computer_science",
+      "bucket": "api_only",
+      "sources": [
+        "ccf_deadlines"
+      ],
+      "deadline_count": 1
+    },
+    {
+      "acronym": "MMSys",
+      "venue_key": "mmsys",
+      "type": "conference",
+      "domain": "computer_science",
+      "bucket": "api_only",
+      "sources": [
+        "ccf_deadlines"
+      ],
+      "deadline_count": 2
+    },
+    {
+      "acronym": "MOBICOM",
+      "venue_key": "mobicom",
+      "type": "conference",
+      "domain": "computer_science",
+      "bucket": "api_only",
+      "sources": [
+        "ccf_deadlines"
+      ],
+      "deadline_count": 1
+    },
+    {
+      "acronym": "MOBIHOC",
+      "venue_key": "mobihoc",
+      "type": "conference",
+      "domain": "computer_science",
+      "bucket": "api_only",
+      "sources": [
+        "ccf_deadlines"
+      ],
+      "deadline_count": 1
+    },
+    {
+      "acronym": "Mobisys",
+      "venue_key": "mobisys",
+      "type": "conference",
+      "domain": "computer_science",
+      "bucket": "api_only",
+      "sources": [
+        "ccf_deadlines"
+      ],
+      "deadline_count": 1
+    },
+    {
+      "acronym": "MSN",
+      "venue_key": "msn",
+      "type": "conference",
+      "domain": "computer_science",
+      "bucket": "api_only",
+      "sources": [
+        "ccf_deadlines"
+      ],
+      "deadline_count": 1
+    },
+    {
+      "acronym": "MSWIM",
+      "venue_key": "mswim",
+      "type": "conference",
+      "domain": "computer_science",
+      "bucket": "api_only",
+      "sources": [
+        "ccf_deadlines"
+      ],
+      "deadline_count": 1
+    },
+    {
+      "acronym": "Networking",
+      "venue_key": "networking",
+      "type": "conference",
+      "domain": "computer_science",
+      "bucket": "api_only",
+      "sources": [
+        "ccf_deadlines"
+      ],
+      "deadline_count": 1
+    },
+    {
+      "acronym": "NOSSDAV",
+      "venue_key": "nossdav",
+      "type": "conference",
+      "domain": "computer_science",
+      "bucket": "api_only",
+      "sources": [
+        "ccf_deadlines"
+      ],
+      "deadline_count": 1
+    },
+    {
+      "acronym": "NSDI",
+      "venue_key": "nsdi",
+      "type": "conference",
+      "domain": "computer_science",
+      "bucket": "api_only",
+      "sources": [
+        "ccf_deadlines"
+      ],
+      "deadline_count": 2
+    },
+    {
+      "acronym": "SECON",
+      "venue_key": "secon",
+      "type": "conference",
+      "domain": "computer_science",
+      "bucket": "api_only",
+      "sources": [
+        "ccf_deadlines"
+      ],
+      "deadline_count": 1
+    },
+    {
+      "acronym": "SENSYS",
+      "venue_key": "sensys",
+      "type": "conference",
+      "domain": "computer_science",
+      "bucket": "api_only",
+      "sources": [
+        "ccf_deadlines"
+      ],
+      "deadline_count": 1
+    },
+    {
+      "acronym": "SIGCOMM",
+      "venue_key": "sigcomm",
+      "type": "conference",
+      "domain": "computer_science",
+      "bucket": "api_only",
+      "sources": [
+        "ccf_deadlines"
+      ],
+      "deadline_count": 1
+    },
+    {
+      "acronym": "WASA",
+      "venue_key": "wasa",
+      "type": "conference",
+      "domain": "computer_science",
+      "bucket": "api_only",
+      "sources": [
+        "ccf_deadlines"
+      ],
+      "deadline_count": 1
+    },
+    {
+      "acronym": "WCNC",
+      "venue_key": "wcnc",
+      "type": "conference",
+      "domain": "computer_science",
+      "bucket": "api_only",
+      "sources": [
+        "ccf_deadlines"
+      ],
+      "deadline_count": 2
+    },
+    {
+      "acronym": "WiCON",
+      "venue_key": "wicon",
+      "type": "conference",
+      "domain": "computer_science",
+      "bucket": "api_only",
+      "sources": [
+        "ccf_deadlines"
+      ],
+      "deadline_count": 1
+    },
+    {
+      "acronym": "WoWMoM",
+      "venue_key": "wowmom",
+      "type": "conference",
+      "domain": "computer_science",
+      "bucket": "api_only",
+      "sources": [
+        "ccf_deadlines"
+      ],
+      "deadline_count": 1
+    },
+    {
+      "acronym": "ACISP",
+      "venue_key": "acisp",
+      "type": "conference",
+      "domain": "computer_science",
+      "bucket": "api_only",
+      "sources": [
+        "ccf_deadlines"
+      ],
+      "deadline_count": 1
+    },
+    {
+      "acronym": "ACNS",
+      "venue_key": "acns",
+      "type": "conference",
+      "domain": "computer_science",
+      "bucket": "api_only",
+      "sources": [
+        "ccf_deadlines"
+      ],
+      "deadline_count": 1
+    },
+    {
+      "acronym": "ACSAC",
+      "venue_key": "acsac",
+      "type": "conference",
+      "domain": "computer_science",
+      "bucket": "api_only",
+      "sources": [
+        "ccf_deadlines"
+      ],
+      "deadline_count": 1
+    },
+    {
+      "acronym": "BlockSys",
+      "venue_key": "blocksys",
+      "type": "conference",
+      "domain": "computer_science",
+      "bucket": "api_only",
+      "sources": [
+        "ccf_deadlines"
+      ],
+      "deadline_count": 1
+    },
+    {
+      "acronym": "DIMVA",
+      "venue_key": "dimva",
+      "type": "conference",
+      "domain": "computer_science",
+      "bucket": "api_only",
+      "sources": [
+        "ccf_deadlines"
+      ],
+      "deadline_count": 1
+    },
+    {
+      "acronym": "DSN",
+      "venue_key": "dsn",
+      "type": "conference",
+      "domain": "computer_science",
+      "bucket": "api_only",
+      "sources": [
+        "ccf_deadlines"
+      ],
+      "deadline_count": 1
+    },
+    {
+      "acronym": "ESORICS",
+      "venue_key": "esorics",
+      "type": "conference",
+      "domain": "computer_science",
+      "bucket": "api_only",
+      "sources": [
+        "ccf_deadlines"
+      ],
+      "deadline_count": 1
+    },
+    {
+      "acronym": "EuroS&P",
+      "venue_key": "euros-p",
+      "type": "conference",
+      "domain": "computer_science",
+      "bucket": "api_only",
+      "sources": [
+        "ccf_deadlines"
+      ],
+      "deadline_count": 1
+    },
+    {
+      "acronym": "FC",
+      "venue_key": "fc",
+      "type": "conference",
+      "domain": "computer_science",
+      "bucket": "api_only",
+      "sources": [
+        "ccf_deadlines"
+      ],
+      "deadline_count": 1
+    },
+    {
+      "acronym": "FSE",
+      "venue_key": "fse",
+      "type": "conference",
+      "domain": "computer_science",
+      "bucket": "api_only",
+      "sources": [
+        "ccf_deadlines"
+      ],
+      "deadline_count": 2
+    },
+    {
+      "acronym": "ICDF2C",
+      "venue_key": "icdf2c",
+      "type": "conference",
+      "domain": "computer_science",
+      "bucket": "api_only",
+      "sources": [
+        "ccf_deadlines"
+      ],
+      "deadline_count": 1
+    },
+    {
+      "acronym": "ICICS",
+      "venue_key": "icics",
+      "type": "conference",
+      "domain": "computer_science",
+      "bucket": "api_only",
+      "sources": [
+        "ccf_deadlines"
+      ],
+      "deadline_count": 1
+    },
+    {
+      "acronym": "IFIP WG 11.9",
+      "venue_key": "ifip-wg-11-9",
+      "type": "conference",
+      "domain": "computer_science",
+      "bucket": "api_only",
+      "sources": [
+        "ccf_deadlines"
+      ],
+      "deadline_count": 1
+    },
+    {
+      "acronym": "IH&MMSec",
+      "venue_key": "ih-mmsec",
+      "type": "conference",
+      "domain": "computer_science",
+      "bucket": "api_only",
+      "sources": [
+        "ccf_deadlines"
+      ],
+      "deadline_count": 1
+    },
+    {
+      "acronym": "INSCRYPT",
+      "venue_key": "inscrypt",
+      "type": "conference",
+      "domain": "computer_science",
+      "bucket": "api_only",
+      "sources": [
+        "ccf_deadlines"
+      ],
+      "deadline_count": 1
+    },
+    {
+      "acronym": "NOMS",
+      "venue_key": "noms",
+      "type": "conference",
+      "domain": "computer_science",
+      "bucket": "api_only",
+      "sources": [
+        "ccf_deadlines"
+      ],
+      "deadline_count": 1
+    },
+    {
+      "acronym": "NSPW",
+      "venue_key": "nspw",
+      "type": "conference",
+      "domain": "computer_science",
+      "bucket": "api_only",
+      "sources": [
+        "ccf_deadlines"
+      ],
+      "deadline_count": 1
+    },
+    {
+      "acronym": "PAM",
+      "venue_key": "pam",
+      "type": "conference",
+      "domain": "computer_science",
+      "bucket": "api_only",
+      "sources": [
+        "ccf_deadlines"
+      ],
+      "deadline_count": 1
+    },
+    {
+      "acronym": "PETS",
+      "venue_key": "pets",
+      "type": "conference",
+      "domain": "computer_science",
+      "bucket": "api_only",
+      "sources": [
+        "ccf_deadlines"
+      ],
+      "deadline_count": 2
+    },
+    {
+      "acronym": "PKC",
+      "venue_key": "pkc",
+      "type": "conference",
+      "domain": "computer_science",
+      "bucket": "api_only",
+      "sources": [
+        "ccf_deadlines"
+      ],
+      "deadline_count": 1
+    },
+    {
+      "acronym": "RAID",
+      "venue_key": "raid",
+      "type": "conference",
+      "domain": "computer_science",
+      "bucket": "api_only",
+      "sources": [
+        "ccf_deadlines"
+      ],
+      "deadline_count": 1
+    },
+    {
+      "acronym": "SAC",
+      "venue_key": "sac",
+      "type": "conference",
+      "domain": "computer_science",
+      "bucket": "api_only",
+      "sources": [
+        "ccf_deadlines"
+      ],
+      "deadline_count": 1
+    },
+    {
+      "acronym": "SACMAT",
+      "venue_key": "sacmat",
+      "type": "conference",
+      "domain": "computer_science",
+      "bucket": "api_only",
+      "sources": [
+        "ccf_deadlines"
+      ],
+      "deadline_count": 1
+    },
+    {
+      "acronym": "SATML",
+      "venue_key": "satml",
+      "type": "conference",
+      "domain": "computer_science",
+      "bucket": "api_only",
+      "sources": [
+        "ccf_deadlines"
+      ],
+      "deadline_count": 1
+    },
+    {
+      "acronym": "SecureComm",
+      "venue_key": "securecomm",
+      "type": "conference",
+      "domain": "computer_science",
+      "bucket": "api_only",
+      "sources": [
+        "ccf_deadlines"
+      ],
+      "deadline_count": 1
+    },
+    {
+      "acronym": "SOUPS",
+      "venue_key": "soups",
+      "type": "conference",
+      "domain": "computer_science",
+      "bucket": "api_only",
+      "sources": [
+        "ccf_deadlines"
+      ],
+      "deadline_count": 1
+    },
+    {
+      "acronym": "IEEE S&P",
+      "venue_key": "ieee-s-p",
+      "type": "conference",
+      "domain": "computer_science",
+      "bucket": "api_only",
+      "sources": [
+        "ccf_deadlines"
+      ],
+      "deadline_count": 2
+    },
+    {
+      "acronym": "SRDS",
+      "venue_key": "srds",
+      "type": "conference",
+      "domain": "computer_science",
+      "bucket": "api_only",
+      "sources": [
+        "ccf_deadlines"
+      ],
+      "deadline_count": 1
+    },
+    {
+      "acronym": "USENIX Security",
+      "venue_key": "usenix-security",
+      "type": "conference",
+      "domain": "computer_science",
+      "bucket": "api_only",
+      "sources": [
+        "ccf_deadlines"
+      ],
+      "deadline_count": 2
+    },
+    {
+      "acronym": "WiSec",
+      "venue_key": "wisec",
+      "type": "conference",
+      "domain": "computer_science",
+      "bucket": "api_only",
+      "sources": [
+        "ccf_deadlines"
+      ],
+      "deadline_count": 1
+    },
+    {
+      "acronym": "FM",
+      "venue_key": "fm",
+      "type": "conference",
+      "domain": "computer_science",
+      "bucket": "api_only",
+      "sources": [
+        "ccf_deadlines"
+      ],
+      "deadline_count": 1
+    },
+    {
+      "acronym": "ICECCS",
+      "venue_key": "iceccs",
+      "type": "conference",
+      "domain": "computer_science",
+      "bucket": "api_only",
+      "sources": [
+        "ccf_deadlines"
+      ],
+      "deadline_count": 1
+    },
+    {
+      "acronym": "ICFP",
+      "venue_key": "icfp",
+      "type": "conference",
+      "domain": "computer_science",
+      "bucket": "api_only",
+      "sources": [
+        "ccf_deadlines"
+      ],
+      "deadline_count": 1
+    },
+    {
+      "acronym": "ICPC",
+      "venue_key": "icpc",
+      "type": "conference",
+      "domain": "computer_science",
+      "bucket": "api_only",
+      "sources": [
+        "ccf_deadlines"
+      ],
+      "deadline_count": 1
+    },
+    {
+      "acronym": "ICSE",
+      "venue_key": "icse",
+      "type": "conference",
+      "domain": "computer_science",
+      "bucket": "api_only",
+      "sources": [
+        "ccf_deadlines"
+      ],
+      "deadline_count": 2
+    },
+    {
+      "acronym": "ICSME",
+      "venue_key": "icsme",
+      "type": "conference",
+      "domain": "computer_science",
+      "bucket": "api_only",
+      "sources": [
+        "ccf_deadlines"
+      ],
+      "deadline_count": 1
+    },
+    {
+      "acronym": "ICST",
+      "venue_key": "icst",
+      "type": "conference",
+      "domain": "computer_science",
+      "bucket": "api_only",
+      "sources": [
+        "ccf_deadlines"
+      ],
+      "deadline_count": 1
+    },
+    {
+      "acronym": "ICWS",
+      "venue_key": "icws",
+      "type": "conference",
+      "domain": "computer_science",
+      "bucket": "api_only",
+      "sources": [
+        "ccf_deadlines"
+      ],
+      "deadline_count": 1
+    },
+    {
+      "acronym": "Internetware",
+      "venue_key": "internetware",
+      "type": "conference",
+      "domain": "computer_science",
+      "bucket": "api_only",
+      "sources": [
+        "ccf_deadlines"
+      ],
+      "deadline_count": 1
+    },
+    {
+      "acronym": "ISPASS",
+      "venue_key": "ispass",
+      "type": "conference",
+      "domain": "computer_science",
+      "bucket": "api_only",
+      "sources": [
+        "ccf_deadlines"
+      ],
+      "deadline_count": 1
+    },
+    {
+      "acronym": "ISSRE",
+      "venue_key": "issre",
+      "type": "conference",
+      "domain": "computer_science",
+      "bucket": "api_only",
+      "sources": [
+        "ccf_deadlines"
+      ],
+      "deadline_count": 1
+    },
+    {
+      "acronym": "ISSTA",
+      "venue_key": "issta",
+      "type": "conference",
+      "domain": "computer_science",
+      "bucket": "api_only",
+      "sources": [
+        "ccf_deadlines"
+      ],
+      "deadline_count": 1
+    },
+    {
+      "acronym": "MSR",
+      "venue_key": "msr",
+      "type": "conference",
+      "domain": "computer_science",
+      "bucket": "api_only",
+      "sources": [
+        "ccf_deadlines"
+      ],
+      "deadline_count": 1
+    },
+    {
+      "acronym": "OOPSLA",
+      "venue_key": "oopsla",
+      "type": "conference",
+      "domain": "computer_science",
+      "bucket": "api_only",
+      "sources": [
+        "ccf_deadlines"
+      ],
+      "deadline_count": 1
+    },
+    {
+      "acronym": "OSDI",
+      "venue_key": "osdi",
+      "type": "conference",
+      "domain": "computer_science",
+      "bucket": "api_only",
+      "sources": [
+        "ccf_deadlines"
+      ],
+      "deadline_count": 1
+    },
+    {
+      "acronym": "PLDI",
+      "venue_key": "pldi",
+      "type": "conference",
+      "domain": "computer_science",
+      "bucket": "api_only",
+      "sources": [
+        "ccf_deadlines"
+      ],
+      "deadline_count": 1
+    },
+    {
+      "acronym": "POPL",
+      "venue_key": "popl",
+      "type": "conference",
+      "domain": "computer_science",
+      "bucket": "api_only",
+      "sources": [
+        "ccf_deadlines"
+      ],
+      "deadline_count": 2
+    },
+    {
+      "acronym": "RE",
+      "venue_key": "re",
+      "type": "conference",
+      "domain": "computer_science",
+      "bucket": "api_only",
+      "sources": [
+        "ccf_deadlines"
+      ],
+      "deadline_count": 1
+    },
+    {
+      "acronym": "REFSQ",
+      "venue_key": "refsq",
+      "type": "conference",
+      "domain": "computer_science",
+      "bucket": "api_only",
+      "sources": [
+        "ccf_deadlines"
+      ],
+      "deadline_count": 2
+    },
+    {
+      "acronym": "RV",
+      "venue_key": "rv",
+      "type": "conference",
+      "domain": "computer_science",
+      "bucket": "api_only",
+      "sources": [
+        "ccf_deadlines"
+      ],
+      "deadline_count": 1
+    },
+    {
+      "acronym": "SANER",
+      "venue_key": "saner",
+      "type": "conference",
+      "domain": "computer_science",
+      "bucket": "api_only",
+      "sources": [
+        "ccf_deadlines"
+      ],
+      "deadline_count": 2
+    },
+    {
+      "acronym": "SCAM",
+      "venue_key": "scam",
+      "type": "conference",
+      "domain": "computer_science",
+      "bucket": "api_only",
+      "sources": [
+        "ccf_deadlines"
+      ],
+      "deadline_count": 1
+    },
+    {
+      "acronym": "SEKE",
+      "venue_key": "seke",
+      "type": "conference",
+      "domain": "computer_science",
+      "bucket": "api_only",
+      "sources": [
+        "ccf_deadlines"
+      ],
+      "deadline_count": 1
+    },
+    {
+      "acronym": "SOSP",
+      "venue_key": "sosp",
+      "type": "conference",
+      "domain": "computer_science",
+      "bucket": "api_only",
+      "sources": [
+        "ccf_deadlines"
+      ],
+      "deadline_count": 1
+    },
+    {
+      "acronym": "VMCAI",
+      "venue_key": "vmcai",
+      "type": "conference",
+      "domain": "computer_science",
+      "bucket": "api_only",
+      "sources": [
+        "ccf_deadlines"
+      ],
+      "deadline_count": 1
+    }
+  ],
+  "mixed": [
+    {
+      "acronym": "ISC",
+      "venue_key": "isc",
+      "type": "conference",
+      "domain": "computer_science",
+      "bucket": "api_and_crawl",
+      "sources": [
+        "ccf_deadlines",
+        "wikicfp"
+      ],
+      "deadline_count": 2
+    },
+    {
+      "acronym": "COLT",
+      "venue_key": "colt",
+      "type": "conference",
+      "domain": "computer_science",
+      "bucket": "api_and_crawl",
+      "sources": [
+        "ccf_deadlines",
+        "wikicfp"
+      ],
+      "deadline_count": 1
+    },
+    {
+      "acronym": "ECCV",
+      "venue_key": "eccv",
+      "type": "conference",
+      "domain": "computer_science",
+      "bucket": "api_and_crawl",
+      "sources": [
+        "ccf_deadlines",
+        "wikicfp"
+      ],
+      "deadline_count": 1
+    },
+    {
+      "acronym": "EMNLP",
+      "venue_key": "emnlp",
+      "type": "conference",
+      "domain": "computer_science",
+      "bucket": "api_and_crawl",
+      "sources": [
+        "ccf_deadlines",
+        "wikicfp"
+      ],
+      "deadline_count": 1
+    },
+    {
+      "acronym": "NeurIPS",
+      "venue_key": "neurips",
+      "type": "conference",
+      "domain": "computer_science",
+      "bucket": "api_and_crawl",
+      "sources": [
+        "ccf_deadlines",
+        "wikicfp"
+      ],
+      "deadline_count": 1
+    },
+    {
+      "acronym": "UAI",
+      "venue_key": "uai",
+      "type": "conference",
+      "domain": "computer_science",
+      "bucket": "api_and_crawl",
+      "sources": [
+        "ccf_deadlines",
+        "wikicfp"
+      ],
+      "deadline_count": 1
+    },
+    {
+      "acronym": "SODA",
+      "venue_key": "soda",
+      "type": "conference",
+      "domain": "computer_science",
+      "bucket": "api_and_crawl",
+      "sources": [
+        "ccf_deadlines",
+        "wikicfp"
+      ],
+      "deadline_count": 2
+    },
+    {
+      "acronym": "ECML-PKDD",
+      "venue_key": "ecml-pkdd",
+      "type": "conference",
+      "domain": "computer_science",
+      "bucket": "api_and_crawl",
+      "sources": [
+        "ccf_deadlines",
+        "direct_website"
+      ],
+      "deadline_count": 1
+    },
+    {
+      "acronym": "SIGIR",
+      "venue_key": "sigir",
+      "type": "conference",
+      "domain": "computer_science",
+      "bucket": "api_and_crawl",
+      "sources": [
+        "ccf_deadlines",
+        "wikicfp"
+      ],
+      "deadline_count": 1
+    },
+    {
+      "acronym": "VLDB",
+      "venue_key": "vldb",
+      "type": "conference",
+      "domain": "computer_science",
+      "bucket": "api_and_crawl",
+      "sources": [
+        "ccf_deadlines",
+        "wikicfp"
+      ],
+      "deadline_count": 2
+    },
+    {
+      "acronym": "HPCA",
+      "venue_key": "hpca",
+      "type": "conference",
+      "domain": "computer_science",
+      "bucket": "api_and_crawl",
+      "sources": [
+        "ccf_deadlines",
+        "wikicfp"
+      ],
+      "deadline_count": 2
+    },
+    {
+      "acronym": "ICCAD",
+      "venue_key": "iccad",
+      "type": "conference",
+      "domain": "computer_science",
+      "bucket": "api_and_crawl",
+      "sources": [
+        "ccf_deadlines",
+        "wikicfp"
+      ],
+      "deadline_count": 1
+    },
+    {
+      "acronym": "MICRO",
+      "venue_key": "micro",
+      "type": "conference",
+      "domain": "computer_science",
+      "bucket": "api_and_crawl",
+      "sources": [
+        "ccf_deadlines",
+        "wikicfp"
+      ],
+      "deadline_count": 1
+    },
+    {
+      "acronym": "NDSS",
+      "venue_key": "ndss",
+      "type": "conference",
+      "domain": "computer_science",
+      "bucket": "api_and_crawl",
+      "sources": [
+        "ccf_deadlines",
+        "direct_website"
+      ],
+      "deadline_count": 2
+    }
+  ]
+}

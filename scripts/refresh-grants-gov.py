@@ -8,6 +8,7 @@ Grants.gov API: https://www.grants.gov/grantsws/rest/opportunities/search/
 """
 
 import os
+import re
 import time
 import uuid
 from datetime import datetime
@@ -30,6 +31,21 @@ FELLOWSHIP_KEYWORDS = [
     "fellowship", "graduate fellowship", "postdoctoral", "research award",
     "doctoral", "early career", "young investigator",
 ]
+
+# CS/ECE scope filter — only ingest grants with at least one of these signals
+CS_ECE_KEEP_RE = re.compile(
+    r"computer science|computing|software|artificial intelligence|machine learning"
+    r"|data science|cybersecurity|information technology|electrical engineering"
+    r"|electronics|\bece\b|computer engineering|\bieee\b|nsf cise|nsf eccs"
+    r"|cise|eccs",
+    re.IGNORECASE,
+)
+
+NON_CS_REJECT_RE = re.compile(
+    r"medicine|clinical|oncology|biology|genomics|agriculture|\blaw\b"
+    r"|humanities|economics|finance|sociology|psychology",
+    re.IGNORECASE,
+)
 
 
 def search_grants(keyword: str, start: int = 0, rows: int = 100) -> list:
@@ -72,6 +88,7 @@ def grants_to_record(hit: dict) -> dict:
         "id":              f"grants_gov_{opp_id}",
         "name":            name,
         "category":        "Grant",
+        "domain":          "computer_science",
         "funder":          funder,
         "country":         "US",
         "description":     desc,
@@ -85,6 +102,17 @@ def grants_to_record(hit: dict) -> dict:
     }
 
 
+def is_cs_ece_grant(record: dict) -> bool:
+    """Return True only if the grant has a CS/ECE signal."""
+    text = f"{record.get('name', '')} {record.get('description', '')} {record.get('funder', '')}"
+    if CS_ECE_KEEP_RE.search(text):
+        return True
+    if NON_CS_REJECT_RE.search(text):
+        return False
+    # No clear signal — exclude by default (grants.gov is mostly non-CS)
+    return False
+
+
 def main():
     all_hits = []
     for kw in FELLOWSHIP_KEYWORDS:
@@ -93,16 +121,22 @@ def main():
         all_hits.extend(hits)
         time.sleep(0.5)
 
-    # Deduplicate by id
+    # Deduplicate by id and filter to CS/ECE scope
     seen    = set()
     records = []
+    skipped = 0
     for hit in all_hits:
         h_id = hit.get("id")
         if h_id and h_id not in seen:
             seen.add(h_id)
-            records.append(grants_to_record(hit))
+            record = grants_to_record(hit)
+            if is_cs_ece_grant(record):
+                records.append(record)
+            else:
+                skipped += 1
 
-    print(f"\nUpserting {len(records)} unique grants…")
+    print(f"\nCS/ECE grants: {len(records)} (skipped {skipped} non-CS/ECE)")
+    print(f"Upserting {len(records)} unique grants…")
     batch_size = 20
     for i in range(0, len(records), batch_size):
         batch = records[i:i + batch_size]

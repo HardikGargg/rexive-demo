@@ -1,4 +1,14 @@
-"""One-off generator for scripts/data/global_field_venues.csv"""
+"""One-off generator for scripts/data/global_field_venues.csv
+
+DEPRECATED: Rexive scope is CS/ECE only. This script generates non-CS venues
+and must not be run. The output file (scripts/data/global_field_venues.csv) has
+been pruned to CS/ECE-only rows by prune_non_cs_ece.py.
+"""
+import sys
+print("ERROR: generate_global_field_venues.py is deprecated. Rexive scope is CS/ECE only.")
+sys.exit(1)
+
+# --- archived code below (do not execute) ---
 
 from __future__ import annotations
 

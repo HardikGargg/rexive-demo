@@ -1,1528 +1,303 @@
 venue_key,alias,normalized_alias
-3dv,3DV,3DV
-aaa,AAA,AAA
-aaaaecc,AAAAECC,AAAAECC
 aaai,AAAI Conference on Artificial Intelligence,AAAICONFERENCEONARTIFICIALINTELLIGENCE
 aaai,AAAI-24,AAAI24
 aaai,AAAI,AAAI
-aaas,AAAS,AAAS
-aacr,AACR,AACR
-aag,AAG,AAG
-aaic,AAIC,AAIC
-aaim,AAIM,AAIM
-aals,Association American Law Schools,ASSOCIATIONAMERICANLAWSCHOOLS
-aals,AALS,AALS
 aamas,AAMAS,AAMAS
-aan,AAN,AAN
-academy-of-management,Academy of Management,ACADEMYOFMANAGEMENT
-acal,ACAL,ACAL
-acc,ACC,ACC
 accv,ACCV,ACCV
-ace,ACE,ACE
-ach,ACH,ACH
-acis,ACIS,ACIS
 acisp,ACISP,ACISP
-acivs,ACIVS,ACIVS
 acl,Association for Computational Linguistics,ASSOCIATIONFORCOMPUTATIONALLINGUISTICS
 acl,ACL,ACL
-acla,ACLA,ACLA
-acm,ACM,ACM
-acm-ht,ACM-HT,ACMHT
 acm-siggraph,ACM SIGGRAPH,ACMSIGGRAPH
-acm-siggraph-asia,ACM SIGGRAPH ASIA,ACMSIGGRAPHASIA
 acml,ACML,ACML
 acmmm,ACMMM,ACMMM
 acns,ACNS,ACNS
-acosm,ACOSM,ACOSM
-acr-convergence,ACR Convergence,ACRCONVERGENCE
-acra,ACRA,ACRA
-acs,ACS,ACS
-acs-meeting,ACS Meeting,ACSMEETING
-acs-nano,ACS Nano,ACSNANO
-acs-national-meeting,ACS National Meeting,ACSNATIONALMEETING
 acsac,ACSAC,ACSAC
-acsc,ACSC,ACSC
-acsd,ACSD,ACSD
-acta-math,Acta Math,ACTAMATH
-ada,ADA,ADA
-ada-sessions,ADA Sessions,ADASESSIONS
-adbis,ADBIS,ADBIS
-adc,ADC,ADC
-adcom,AdCom,ADCOM
-adcs,ADCS,ADCS
-adhoc-now,ADHOC-NOW,ADHOCNOW
-adma,ADMA,ADMA
-adti,ADTI,ADTI
-adv-materials,Adv Materials,ADVMATERIALS
-aect,AECT,AECT
-aej-applied,AEJ Applied,AEJAPPLIED
-aen,AEN,AEN
-aer,American Economic Review,AMERICANECONOMICREVIEW
-aer,AER,AER
-aera,American Educational Research Association,AMERICANEDUCATIONALRESEARCHASSOCIATION
-aera,AERA,AERA
-aerj,AERJ,AERJ
-afa,AFA,AFA
 aft,AFT,AFT
-agricultural-systems,Agricultural Systems,AGRICULTURALSYSTEMS
-agricultural-water-management,Agricultural Water Management,AGRICULTURALWATERMANAGEMENT
-agriculture-ecosystems-environment,Agriculture Ecosystems Environment,AGRICULTUREECOSYSTEMSENVIRONMENT
-agronomy-journal,Agronomy Journal,AGRONOMYJOURNAL
-agu-fall,AGU Fall,AGUFALL
-agu-fall-meeting,AGU Fall Meeting,AGUFALLMEETING
-agu-fall-meeting,American Geophysical Union,AMERICANGEOPHYSICALUNION
-ah,AH,AH
-aha,AHA,AHA
-aha-scientific-sessions,AHA Scientific Sessions,AHASCIENTIFICSESSIONS
-aha-sessions,AHA Sessions,AHASESSIONS
-ai,AI,AI
-ai-ia,AI*IA,AIIA
-aia,AIA,AIA
-aiaa-scitech,AIAA SciTech,AIAASCITECH
-aib,AIB,AIB
-aid,AID,AID
-aied,AIED,AIED
-aiim,AIIM,AIIM
 aij,AIJ,AIJ
-ail,AIL,AIL
-aime,AIME,AIME
-aiml,AiML,AIML
-aina,AINA,AINA
-ais,AIS,AIS
-ais-siged-iaim,AIS SIGED:IAIM,AISSIGEDIAIM
-aisat,AISAT,AISAT
-aisp,AISP,AISP
 aistats,Artificial Intelligence and Statistics,ARTIFICIALINTELLIGENCEANDSTATISTICS
 aistats,AISTATS,AISTATS
-ajs,AJS,AJS
-alenex,ALENEX,ALENEX
-alex,ALEX,ALEX
-alg,ALG,ALG
 algorithmica,Algorithmica,ALGORITHMICA
-alife,ALIFE,ALIFE
-alp,ALP,ALP
 alt,ALT,ALT
-altaw,ALTAW,ALTAW
-am-j-int-law,Am J Int Law,AMJINTLAW
-amai,AMAI,AMAI
-amast,AMAST,AMAST
-amcis,AMCIS,AMCIS
-american-anthropologist,American Anthropologist,AMERICANANTHROPOLOGIST
-american-educational-research-association,American Educational Research Association,AMERICANEDUCATIONALRESEARCHASSOCIATION
-american-educational-studies-association,American Educational Studies Association,AMERICANEDUCATIONALSTUDIESASSOCIATION
-american-historical-review,American Historical Review,AMERICANHISTORICALREVIEW
-american-journal-of-sociology,American Journal of Sociology,AMERICANJOURNALOFSOCIOLOGY
-american-philosophical-association,American Philosophical Association,AMERICANPHILOSOPHICALASSOCIATION
-american-political-science-review,American Political Science Review,AMERICANPOLITICALSCIENCEREVIEW
-american-society-for-microbiology,American Society for Microbiology,AMERICANSOCIETYFORMICROBIOLOGY
-american-sociological-review,American Sociological Review,AMERICANSOCIOLOGICALREVIEW
-amia,American Medical Informatics Association,AMERICANMEDICALINFORMATICSASSOCIATION
-amia,AMIA,AMIA
-amj,Academy Management Journal,ACADEMYMANAGEMENTJOURNAL
-amj,AMJ,AMJ
-amoc,AMOC,AMOC
-ams-annual,AMS Annual,AMSANNUAL
-analco,ANALCO,ANALCO
-angew-chem,Angew Chem,ANGEWCHEM
-angewandte-chemie,Angewandte Chemie,ANGEWANDTECHEMIE
-animal-feed-science,Animal Feed Science,ANIMALFEEDSCIENCE
-ann-intern-med,Ann Intern Med,ANNINTERNMED
-annals-math,Annals Math,ANNALSMATH
-annals-of-internal-medicine,Annals of Internal Medicine,ANNALSOFINTERNALMEDICINE
-annals-of-mathematics,Annals of Mathematics,ANNALSOFMATHEMATICS
-annes,ANNES,ANNES
-annie,ANNIE,ANNIE
-annual-review-of-psychology,Annual Review of Psychology,ANNUALREVIEWOFPSYCHOLOGY
-annual-reviews,Annual Reviews,ANNUALREVIEWS
-ants,ANTS,ANTS
-anziis,ANZIIS,ANZIIS
-aofa,AofA,AOFA
-aoir,AOIR,AOIR
-aois,AOIS,AOIS
-aom,AOM,AOM
-aosd,AOSD,AOSD
-aose,AOSE,AOSE
-apa,American Psychological Association,AMERICANPSYCHOLOGICALASSOCIATION
-apa,APA,APA
-apami,APAMI,APAMI
 apbc,APBC,APBC
-apcc,APCC,APCC
-apchi,APCHI,APCHI
-apcomin,APCOMin,APCOMIN
-apics,APICS,APICS
 aplas,APLAS,APLAS
-apnet,APNet,APNET
-apnoms,APNOMS,APNOMS
-apors,APORS,APORS
-appia-gulp-prode,APPIA/GULP/PRODE,APPIAGULPPRODE
-appl-phys-lett,Appl Phys Lett,APPLPHYSLETT
-applied-energy,Applied Energy,APPLIEDENERGY
-approx,APPROX,APPROX
-appt,APPT,APPT
-aps-april,APS April,APSAPRIL
-aps-april-meeting,APS April Meeting,APSAPRILMEETING
-aps-march,APS March,APSMARCH
-aps-march-meeting,APS March Meeting,APSMARCHMEETING
-aps-march-meeting,American Physical Society March,AMERICANPHYSICALSOCIETYMARCH
-apsa,APSA,APSA
 apsec,APSEC,APSEC
-apsr,APSR,APSR
-apsys,APSys,APSYS
-apweb,APWEB,APWEB
-apweb-waim,APWeb-WAIM,APWEBWAIM
-aqsdt,AQSDT,AQSDT
-ara,ARA,ARA
-ares,ARES,ARES
-art-bulletin,Art Bulletin,ARTBULLETIN
-art-history,Art History,ARTHISTORY
-artdb,ARTDB,ARTDB
-arvlsi,ARVLSI,ARVLSI
-asa,American Sociological Association,AMERICANSOCIOLOGICALASSOCIATION
-asa,ASA,ASA
-asa-cssa-sssa,ASA CSSA SSSA,ASACSSASSSA
-asa-cssa-sssa,Tri-Society Meeting,TRISOCIETYMEETING
-asa-cssa-sssa,Agronomy Crop Soil,AGRONOMYCROPSOIL
-asadm,ASADM,ASADM
 asap,ASAP,ASAP
-asc,ASC,ASC
-ascb,ASCB,ASCB
-asce-structures,ASCE Structures,ASCESTRUCTURES
-asco,ASCO,ASCO
 ase,Automated Software Engineering,AUTOMATEDSOFTWAREENGINEERING
 ase,ASE,ASE
-asecs,ASECS,ASECS
-asee,ASEE,ASEE
-ash,ASH,ASH
-ashg,ASHG,ASHG
 asiaccs,AsiaCCS,ASIACCS
 asiacrypt,International Conference Theory Application Cryptology,INTERNATIONALCONFERENCETHEORYAPPLICATIONCRYPTOLOGY
 asiacrypt,ASIACRYPT,ASIACRYPT
-asian,ASIAN,ASIAN
-asil,ASIL,ASIL
-asis-t,ASIS&T,ASIST
-asm,ASM,ASM
-asme-imece,ASME IMECE,ASMEIMECE
-asp-dac,ASP-DAC,ASPDAC
 asplos,ASPLOS,ASPLOS
-asq,ASQ,ASQ
-asr,ASR,ASR
-ass,ASS,ASS
-assa,Allied Social Science Associations,ALLIEDSOCIALSCIENCEASSOCIATIONS
-assa,ASSA,ASSA
-assessment-in-education,Assessment in Education,ASSESSMENTINEDUCATION
 assets,ASSETS,ASSETS
-astr,ASTR,ASTR
-aswec,ASWEC,ASWEC
-atc,USENIX Annual Technical Conference,USENIXANNUALTECHNICALCONFERENCE
-atc,USENIX ATC,USENIXATC
-atc,ATC,ATC
-atmos-chem-phys,Atmos Chem Phys,ATMOSCHEMPHYS
-ats,ATS,ATS
 atva,ATVA,ATVA
-auic,AUIC,AUIC
-ausai,AusAI,AUSAI
-ausdm,AusDM,AUSDM
-auswit,AusWIT,AUSWIT
-automation-constr,Automation Constr,AUTOMATIONCONSTR
-avss,AVSS,AVSS
-awoca,AWOCA,AWOCA
-awre,AWRE,AWRE
-awti,AWTI,AWTI
-basys,BASYS,BASYS
-bc,BC,BC
-becc,BECC,BECC
-bibe,BIBE,BIBE
-bibm,BIBM,BIBM
-big-data,Big Data,BIGDATA
-biosystems-engineering,Biosystems Engineering,BIOSYSTEMSENGINEERING
-bis,BIS,BIS
-bjet,BJET,BJET
-blocksys,BlockSys,BLOCKSYS
-bmj,British Medical Journal,BRITISHMEDICALJOURNAL
-bmj,BMJ,BMJ
-bmj-open,BMJ Open,BMJOPEN
 bmvc,BMVC,BMVC
-bncod,BNCOD,BNCOD
-bpm,BPM,BPM
-bretton-woods,Bretton Woods,BRETTONWOODS
-british-journal-of-sociology,British Journal of Sociology,BRITISHJOURNALOFSOCIOLOGY
-broadnets,Broadnets,BROADNETS
-caa,CAA,CAA
-caadria,CAADRIA,CAADRIA
-caai,CAAI,CAAI
-caan,CAAN,CAAN
-cacsd,CACSD,CACSD
 cade,CADE,CADE
-caia,CAIA,CAIA
-caine,CAINE,CAINE
-caip,CAIP,CAIP
 caise,CaiSE,CAISE
-california-law-review,California Law Review,CALIFORNIALAWREVIEW
-canim,CANIM,CANIM
-casa,CASA,CASA
-cases,CASES,CASES
-cata,CATA,CATA
-cate,CATE,CATE
-cats,CATS,CATS
 cav,CAV,CAV
-cbse,CBSE,CBSE
-cc,CC,CC
-cca,CCA,CCA
-ccc,CCC,CCC
 cccg,CCCG,CCCG
 ccgrid,CCGRID,CCGRID
-ccrts,CCRTS,CCRTS
 ccs,ACM CCS,ACMCCS
 ccs,ACM Conference Computer Communications Security,ACMCONFERENCECOMPUTERCOMMUNICATIONSSECURITY
 ccs,CCS,CCS
-cctaf,CCTAF,CCTAF
-ccw,CCW,CCW
-cd,CD,CD
-cdb,CDB,CDB
-cdc,CDC,CDC
-ceas,CEAS,CEAS
-cec-eee,CEC/EEE,CECEEE
-cell,Cell (journal),CELLJOURNAL
-cell,Cell,CELL
-cell-reports,Cell Reports,CELLREPORTS
-cell-stem-cell,Cell Stem Cell,CELLSTEMCELL
-cf,CF,CF
-cga,CGA,CGA
 cgi,CGI,CGI
-cgo,CGO,CGO
-chem-rev,Chem Rev,CHEMREV
-chemical-science,Chemical Science,CHEMICALSCIENCE
 ches,CHES,CHES
-chest,Chest,CHEST
 chi,ACM CHI,ACMCHI
 chi,Conference Human Factors Computing Systems,CONFERENCEHUMANFACTORSCOMPUTINGSYSTEMS
 chi,CHI,CHI
-child-development,Child Development,CHILDDEVELOPMENT
-chpc,CHPC,CHPC
-ciaa,CIAA,CIAA
-ciac,CIAC,CIAC
-cibcb,CIBCB,CIBCB
 cicai,CICAI,CICAI
-cicling,CICLING,CICLING
 cidr,CIDR,CIDR
-cieaem,CIEAEM,CIEAEM
-cies,CIES,CIES
 cikm,Information Knowledge Management,INFORMATIONKNOWLEDGEMANAGEMENT
 cikm,CIKM,CIKM
-cimca,CIMCA,CIMCA
-circulation,Circulation,CIRCULATION
-cirsys,CIRSYS,CIRSYS
-cisst,CISST,CISST
-cistm,CISTM,CISTM
-citb,CITB,CITB
 cl,CL,CL
-climate-dynamics,Climate Dynamics,CLIMATEDYNAMICS
 cloud,Cloud,CLOUD
 cluster,CLUSTER,CLUSTER
-cocoa,COCOA,COCOA
 cocoon,COCOON,COCOON
-codas,CODAS,CODAS
-codaspy,CODASPY,CODASPY
-cognition,Cognition,COGNITION
-cognitive-science-society,Cognitive Science Society,COGNITIVESCIENCESOCIETY
 cogsci,CogSci,COGSCI
-cold-chain-logistics,Cold Chain Logistics,COLDCHAINLOGISTICS
-cold-spring-harbor,Cold Spring Harbor,COLDSPRINGHARBOR
 coling,COLING,COLING
-collaboratecom,CollaborateCom,COLLABORATECOM
-collecter,CollECTeR,COLLECTER
 colm,COLM,COLM
 colt,COLT,COLT
-columbia-law-review,Columbia Law Review,COLUMBIALAWREVIEW
-comad,COMAD,COMAD
-commonsense,COMMONSENSE,COMMONSENSE
-communications-math-phys,Communications Math Phys,COMMUNICATIONSMATHPHYS
-comparative-law-conference,Comparative Law Conference,COMPARATIVELAWCONFERENCE
-comparative-literature,Comparative Literature,COMPARATIVELITERATURE
-compare,Compare,COMPARE
-compdes,COMPDES,COMPDES
-complife,CompLife,COMPLIFE
-composites-sci-tech,Composites Sci Tech,COMPOSITESSCITECH
 compsac,COMPSAC,COMPSAC
-computers-education,Computers & Education,COMPUTERSEDUCATION
-comsware,COMSWARE,COMSWARE
 concur,CONCUR,CONCUR
 conext,CoNEXT,CONEXT
 conll,CoNLL,CONLL
-conpar,CONPAR,CONPAR
-conservation-biology,Conservation Biology,CONSERVATIONBIOLOGY
-coopis,CoopIS,COOPIS
-coordination,Coordination,COORDINATION
 corl,Conference on Robot Learning,CONFERENCEONROBOTLEARNING
 corl,CoRL,CORL
-cornell-law-review,Cornell Law Review,CORNELLLAWREVIEW
-cosn,CoSN,COSN
 cp,CP,CP
-cpaior,CPAIOR,CPAIOR
 cpal,CPAL,CPAL
-cpd,CPD,CPD
-cpm,CPM,CPM
-critical-inquiry,Critical Inquiry,CRITICALINQUIRY
-crop-science,Crop Science,CROPSCIENCE
-crypac,CryPAC,CRYPAC
 crypto,CRYPTO,CRYPTO
 crypto,International Cryptology Conference,INTERNATIONALCRYPTOLOGYCONFERENCE
-csb,CSB,CSB
-cscl,CSCL,CSCL
-cscloud,CSCloud,CSCLOUD
-cscmp-edge,CSCMP Edge,CSCMPEDGE
 cscw,Computer-Supported Cooperative Work Social Computing,COMPUTERSUPPORTEDCOOPERATIVEWORKSOCIALCOMPUTING
 cscw,CSCW,CSCW
-cscwd,CSCWD,CSCWD
-csee,CSEE,CSEE
 csfw,CSFW,CSFW
-cshl-meetings,CSHL Meetings,CSHLMEETINGS
-csicc,CSICC,CSICC
-csl,"CSL,",CSL
-cssac,CSSAC,CSSAC
 ct-rsa,CT-RSA,CTRSA
-ctac,CTAC,CTAC
-current-biology,Current Biology,CURRENTBIOLOGY
-cvm,CVM,CVM
 cvpr,Computer Vision and Pattern Recognition,COMPUTERVISIONANDPATTERNRECOGNITION
 cvpr,IEEE CVPR,IEEECVPR
 cvpr,CVPR,CVPR
-cxs,CxS,CXS
 dac,DAC,DAC
-dafx,DAFX,DAFX
 dai,DAI,DAI
-dais,DAIS,DAIS
-das,DAS,DAS
-dasd,DASD,DASD
 dasfaa,DASFAA,DASFAA
-daswis,DASWIS,DASWIS
 date,DATE,DATE
-dawak,DaWaK,DAWAK
-db-is,DB&IS,DBIS
-dbpl,DBPL,DBPL
 dcc,DCC,DCC
-dcoss,DCOSS,DCOSS
-dcw,Dcw,DCW
-ddw,DDW,DDW
-decision-sciences,Decision Sciences,DECISIONSCIENCES
-decision-sciences-institute,Decision Sciences Institute,DECISIONSCIENCESINSTITUTE
-developmental-cell,Developmental Cell,DEVELOPMENTALCELL
-developmental-psychology,Developmental Psychology,DEVELOPMENTALPSYCHOLOGY
-dexa,DEXA,DEXA
-dfrws,DFRWS,DFRWS
-dfrws-apac,DFRWS APAC,DFRWSAPAC
-diabetes-care,Diabetes Care,DIABETESCARE
-dicta,DICTA,DICTA
-dicta-ivcnz,DICTA/IVCNZ,DICTAIVCNZ
-digital-humanities,Digital Humanities,DIGITALHUMANITIES
-digra,DIGRA,DIGRA
 dimva,DIMVA,DIMVA
 dis,DIS,DIS
-disc,DISC,DISC
-discover-series,Discover series,DISCOVERSERIES
-disra,DISRA,DISRA
-ditw,DITW,DITW
-dlt,DLT,DLT
-dmdw,DMDW,DMDW
-dmkd,DMKD,DMKD
-dmtcs,DMTCS,DMTCS
-dna,DNA,DNA
-doceng,DocEng,DOCENG
-dolap,DOLAP,DOLAP
-dood,DOOD,DOOD
-ds-rt,DS-RT,DSRT
-dsaa,DSAA,DSAA
-dsi,DSI,DSI
-dslse,DSLSE,DSLSE
 dsn,DSN,DSN
-dsom,DSOM,DSOM
-dss,DSS,DSS
-dstkm,DSTKM,DSTKM
-dtve,DTVE,DTVE
-dux,DUX,DUX
-dvat,DVAT,DVAT
-dx,DX,DX
-dyspan,DYSPAN,DYSPAN
-e-science,e-science,ESCIENCE
-eaai,EAAI,EAAI
 eacl,EACL,EACL
-easd,EASD,EASD
 ease,EASE,EASE
-ec,EC,EC
 ecai,ECAI,ECAI
-ecaim,ECAIM,ECAIM
-ecal,ECAL,ECAL
-ecbs,ECBS,ECBS
-eccb,ECCB,ECCB
 eccv,European Conference on Computer Vision,EUROPEANCONFERENCEONCOMPUTERVISION
 eccv,ECCV,ECCV
-ecdl,ECDL,ECDL
-eceg,ECEG,ECEG
-ecer,ECER,ECER
-ecime,ECIME,ECIME
 ecir,ECIR,ECIR
-ecis,ECIS,ECIS
-ecml,ECML,ECML
 ecml-pkdd,ECML-PKDD,ECMLPKDD
-ecological-monographs,Ecological Monographs,ECOLOGICALMONOGRAPHS
-econometric-society,Econometric Society,ECONOMETRICSOCIETY
-econometrica,Econometrica,ECONOMETRICA
 ecoop,European Conference Object-Oriented Programming,EUROPEANCONFERENCEOBJECTORIENTEDPROGRAMMING
 ecoop,ECOOP,ECOOP
-ecpr,ECPR,ECPR
-ecrts,ECRTS,ECRTS
 ecscw,ECSCW,ECSCW
-ecweb,ECWeb,ECWEB
-ed-media,ED-MEDIA,EDMEDIA
 edbt,EDBT,EDBT
-edoc,EDOC,EDOC
-educational-evaluation-policy,Educational Evaluation Policy,EDUCATIONALEVALUATIONPOLICY
-educational-psychologist,Educational Psychologist,EDUCATIONALPSYCHOLOGIST
-educational-researcher,Educational Researcher,EDUCATIONALRESEARCHER
-educational-technology-research,Educational Technology Research,EDUCATIONALTECHNOLOGYRESEARCH
-educause,EDUCAUSE,EDUCAUSE
-eea-esem,EEA-ESEM,EEAESEM
-eee,EEE,EEE
-efa,EFA,EFA
-efis-efdbs,EFIS/EFDBS,EFISEFDBS
-eftf-ifcs,EFTF/IFCS,EFTFIFCS
-egc,EGC,EGC
-egsr,EGSR,EGSR
-egu,European Geosciences Union,EUROPEANGEOSCIENCESUNION
-egu,EGU,EGU
-eicar,EICAR,EICAR
-ejil,EJIL,EJIL
-ejor,EJOR,EJOR
-ekaw,EKAW,EKAW
-ekm,EKM,EKM
-elife,eLife,ELIFE
-emac,EMAC,EMAC
-embc,EMBC,EMBC
-embo-journal,EMBO Journal,EMBOJOURNAL
-embo-meeting,EMBO Meeting,EMBOMEETING
-emcis,EMCIS,EMCIS
-emmsad,EMMSAD,EMMSAD
-emnets,Emnets,EMNETS
 emnlp,Empirical Methods in Natural Language Processing,EMPIRICALMETHODSINNATURALLANGUAGEPROCESSING
 emnlp,EMNLP,EMNLP
 emsoft,EMSOFT,EMSOFT
 energy-environ-sci,Energy Environ Sci,ENERGYENVIRONSCI
-entomological-society,Entomological Society,ENTOMOLOGICALSOCIETY
-environ-sci-technol,Environ Sci Technol,ENVIRONSCITECHNOL
-ep,EP,EP
-epia,EPIA,EPIA
-epsl,EPSL,EPSL
-er,ER,ER
-ercim-csclpercim,ERCIM/CSCLPERCIM,ERCIMCSCLPERCIM
-ers,ERS,ERS
-esa,ESA,ESA
-esa-annual,ESA Annual,ESAANNUAL
 esann,ESANN,ESANN
-esc,ESC,ESC
-esc-congress,ESC Congress,ESCCONGRESS
-escape,ESCAPE,ESCAPE
-esea,ESEA,ESEA
-esec,ESEC,ESEC
 esem,ESEM,ESEM
-esm,ESM,ESM
-esmo,ESMO,ESMO
-esop,ESOP,ESOP
 esorics,ESORICS,ESORICS
-esqaru,ESQARU,ESQARU
-ess,ESS,ESS
-eswc,ESWC,ESWC
-etaps,ETAPS,ETAPS
-ethicomp,ETHICOMP,ETHICOMP
-ethics,Ethics,ETHICS
 ets,ETS,ETS
-euada,EuAda,EUADA
-eufit,EUFIT,EUFIT
-eular,EULAR,EULAR
-euro,EURO,EURO
 euro-par,Euro-Par,EUROPAR
-eurobot,EuroBot,EUROBOT
-eurocolt,EuroCOLT,EUROCOLT
 eurocrypt,EUROCRYPT,EUROCRYPT
-eurogp,EUROGP,EUROGP
-eurograph,EUROGRAPH,EUROGRAPH
 eurographics,Eurographics,EUROGRAPHICS
-euroma,EurOMA,EUROMA
-europdp,EuroPDP,EUROPDP
-european-heart-journal,European Heart Journal,EUROPEANHEARTJOURNAL
-european-law-institute,European Law Institute,EUROPEANLAWINSTITUTE
-european-materials-research-society,European Materials Research Society,EUROPEANMATERIALSRESEARCHSOCIETY
-european-meteorological-society,European Meteorological Society,EUROPEANMETEOROLOGICALSOCIETY
-european-sociological-association,European Sociological Association,EUROPEANSOCIOLOGICALASSOCIATION
-europvm-mpi,EuroPVM/MPI,EUROPVMMPI
-euros-p,EuroS&P,EUROSP
-euroscience-open-forum,EuroScience Open Forum,EUROSCIENCEOPENFORUM
-eurospeech,EuroSpeech,EUROSPEECH
-eurospi,EuroSPI,EUROSPI
 eurosys,European Conference Computer Systems,EUROPEANCONFERENCECOMPUTERSYSTEMS
 eurosys,EuroSys,EUROSYS
-eurotier,EuroTier,EUROTIER
 eurovis,EuroVis,EUROVIS
 eusipco,EUSIPCO,EUSIPCO
 euvip,EUVIP,EUVIP
-evolution-meeting,Evolution Meeting,EVOLUTIONMEETING
-ewcg,EWCG,EWCG
-ewlr,EWLR,EWLR
-ewsn,EWSN,EWSN
-falling-walls,Falling Walls,FALLINGWALLS
-faraday-discussions,Faraday Discussions,FARADAYDISCUSSIONS
-fase,FASE,FASE
-faseb-src,FASEB SRC,FASEBSRC
 fast,FAST,FAST
-fates,FATES,FATES
 fc,FC,FC
 fccm,FCCM,FCCM
-fckaml,FCKAML,FCKAML
-fct,FCT,FCT
-fem,FEM,FEM
-fewfdb,FEWFDB,FEWFDB
 fg,FG,FG
-fie,FIE,FIE
-field-crops-research,Field Crops Research,FIELDCROPSRESEARCH
-fincry,FINCRY,FINCRY
-fira,FIRA,FIRA
-flops,FLOPS,FLOPS
 fm,FM,FM
-fma,FMA,FMA
 fmcad,FMCAD,FMCAD
-fme,FME,FME
-fmics,FMICS,FMICS
-fmood,FMOOD,FMOOD
-fmp,FMP,FMP
-fmseds,FMSEDS,FMSEDS
 focs,Foundations Computer Science,FOUNDATIONSCOMPUTERSCIENCE
 focs,FOCS,FOCS
-fodo,FODO,FODO
-foga,FOGA,FOGA
-food-chemistry,Food Chemistry,FOODCHEMISTRY
-food-innovation-conference,Food Innovation Conference,FOODINNOVATIONCONFERENCE
-food-policy,Food Policy,FOODPOLICY
-food-research-international,Food Research International,FOODRESEARCHINTERNATIONAL
-fool,FOOL,FOOL
 forte,FORTE,FORTE
-fossacs,FOSSACS,FOSSACS
-fpga,FPGA,FPGA
-fpsac,FPSAC,FPSAC
-fpt,FPT,FPT
-fqas,FQAS,FQAS
-frontiers-of-science,Frontiers of Science,FRONTIERSOFSCIENCE
 fse,Foundations Software Engineering,FOUNDATIONSSOFTWAREENGINEERING
 fse,ESEC/FSE,ESECFSE
 fse,FSE,FSE
-fsencry,FSENCRY,FSENCRY
-fsr,FSR,FSR
-fst-tcs,FST&TCS,FSTTCS
-ftjp,FTJP,FTJP
-ftp,FTP,FTP
-ftrtft,FTRTFT,FTRTFT
-fun,FUN,FUN
-fusion,FUSION,FUSION
-fuzz-ieee,FUZZ-IEEE,FUZZIEEE
-gastroenterology,Gastroenterology,GASTROENTEROLOGY
-gd,GD,GD
 gecco,GECCO,GECCO
-genes-dev,Genes Dev,GENESDEV
-genome-research,Genome Research,GENOMERESEARCH
-geocomp,GeoComp,GEOCOMP
-geology,Geology,GEOLOGY
-georgetown-law-journal,Georgetown Law Journal,GEORGETOWNLAWJOURNAL
-global-change-biology,Global Change Biology,GLOBALCHANGEBIOLOGY
-global-ecology-biogeography,Global Ecology Biogeography,GLOBALECOLOGYBIOGEOGRAPHY
-global-environmental-change,Global Environmental Change,GLOBALENVIRONMENTALCHANGE
-global-food-security,Global Food Security,GLOBALFOODSECURITY
-global-forum-food-agriculture,Global Forum Food Agriculture,GLOBALFORUMFOODAGRICULTURE
-global-research-council,Global Research Council,GLOBALRESEARCHCOUNCIL
-global-young-scientists-summit,Global Young Scientists Summit,GLOBALYOUNGSCIENTISTSSUMMIT
 globecom,GLOBECOM,GLOBECOM
-glsvlsi,GLSVLSI,GLSVLSI
 gmp,GMP,GMP
-goldschmidt,Goldschmidt,GOLDSCHMIDT
-gor,GOR,GOR
-gordon-research-conferences,Gordon Research Conferences,GORDONRESEARCHCONFERENCES
-gpce,GPCE,GPCE
-grc,GRC,GRC
-grid,Grid,GRID
 group,Group,GROUP
-gut,Gut,GUT
-harvard-educational-review,Harvard Educational Review,HARVARDEDUCATIONALREVIEW
-harvard-law-review,Harvard Law Review,HARVARDLAWREVIEW
-hase,HASE,HASE
-haskell,HASKELL,HASKELL
-hci,HCI,HCI
-healthcom,HealthCom,HEALTHCOM
-heliyon,Heliyon,HELIYON
-hic,HIC,HIC
-hicss,HICSS,HICSS
-higher-education,Higher Education,HIGHEREDUCATION
-hipc,HiPC,HIPC
-hlpp,HLPP,HLPP
-hlt,HLT,HLT
-hot-chips,Hot Chips,HOTCHIPS
-hotchips-hcs,HOTCHIPS (HCS),HOTCHIPSHCS
 hotnets,HOTNETS,HOTNETS
 hotos,HotOS,HOTOS
-hotsec,HotSec,HOTSEC
-hotstorage,HotStorage,HOTSTORAGE
-hpc,HPC,HPC
 hpca,High Performance Computer Architecture,HIGHPERFORMANCECOMPUTERARCHITECTURE
 hpca,HPCA,HPCA
-hpcc,HPCC,HPCC
-hpcn,HPCN,HPCN
 hpdc,HPDC,HPDC
-hpsr,HPSR,HPSR
-hscc,HSCC,HSCC
-human-rights-conference,Human Rights Conference,HUMANRIGHTSCONFERENCE
-hypertext,Hypertext,HYPERTEXT
-i-span,I-SPAN,ISPAN
-i3dg,I3DG,I3DG
-iaai,IAAI,IAAI
-iadis-ac,IADIS AC,IADISAC
-iaea-conf,IAEA Conf,IAEACONF
-iaif,IAIF,IAIF
-iaim,IAIM,IAIM
-ias,IAS,IAS
-iat,IAT,IAT
-iawtic,IAWTIC,IAWTIC
-iba,IBA,IBA
-ibima,IBIMA,IBIMA
-ic,IC,IC
-ic-ai,IC-AI,ICAI
-ic-soft,IC-Soft,ICSOFT
-ic3n,IC3N,IC3N
-ica,ICA,ICA
 ica3pp,ICA3PP,ICA3PP
-icadl,ICADL,ICADL
-icail,ICAIL,ICAIL
 icalp,Colloquium Automata Languages Programming,COLLOQUIUMAUTOMATALANGUAGESPROGRAMMING
 icalp,ICALP,ICALP
-icalt,ICALT,ICALT
 icann,ICANN,ICANN
-icannga,ICANNGA,ICANNGA
-icaprdt,ICAPRDT,ICAPRDT
 icaps,ICAPS,ICAPS
-icarcv,ICARCV,ICARCV
 icassp,ICASSP,ICASSP
-icatpn,ICATPN,ICATPN
 icc,ICC,ICC
-icca,ICCA,ICCA
 iccad,ICCAD,ICCAD
-iccb,ICCB,ICCB
-iccbr,ICCBR,ICCBR
-iccbss,ICCBSS,ICCBSS
 icccn,ICCCN,ICCCN
-iccd,ICCD,ICCD
-icce,ICCE,ICCE
-icci,ICCI,ICCI
-iccima,ICCIMA,ICCIMA
-iccit,ICCIT,ICCIT
-iccl,ICCL,ICCL
-iccs,ICCS,ICCS
-iccsa,ICCSA,ICCSA
 iccv,International Conference on Computer Vision,INTERNATIONALCONFERENCEONCOMPUTERVISION
 iccv,IEEE ICCV,IEEEICCV
 iccv,ICCV,ICCV
 icdar,ICDAR,ICDAR
-icdcn,ICDCN,ICDCN
 icdcs,ICDCS,ICDCS
 icde,International Conference Data Engineering,INTERNATIONALCONFERENCEDATAENGINEERING
 icde,ICDE,ICDE
-icdf2c,ICDF2C,ICDF2C
 icdm,ICDM,ICDM
 icdt,ICDT,ICDT
-iceb,ICEB,ICEB
-icebe,ICEBE,ICEBE
-icec,ICEC,ICEC
 iceccs,ICECCS,ICECCS
-icecomm,ICEComm,ICECOMM
-icee,ICEE,ICEE
-iceimt,ICEIMT,ICEIMT
-iceis,ICEIS,ICEIS
-icer,ICER,ICER
-icfem,ICFEM,ICFEM
 icfp,ICFP,ICFP
-icg,ICG,ICG
-icga,ICGA,ICGA
-icgt,ICGT,ICGT
-iciap,ICIAP,ICIAP
-icic,ICIC,ICIC
-icics,ICICS,ICICS
-icicsec,ICICSec,ICICSEC
-icil,ICIL,ICIL
 icip,ICIP,ICIP
-icis,ICIS,ICIS
-icita,ICITA,ICITA
-iclp,ICLP,ICLP
 iclr,International Conference on Learning Representations,INTERNATIONALCONFERENCEONLEARNINGREPRESENTATIONS
 iclr,ICLR,ICLR
-icm,ICM,ICM
-icmas,ICMAS,ICMAS
 icme,ICME,ICME
 icmi,ICMI,ICMI
 icml,International Conference on Machine Learning,INTERNATIONALCONFERENCEONMACHINELEARNING
 icml,ICML,ICML
 icmr,ICMR,ICMR
-icms,ICMS,ICMS
-icmso,ICMSO,ICMSO
-icnn,ICNN,ICNN
 icnp,ICNP,ICNP
-icon,ICON,ICON
 iconip,ICONIP,ICONIP
-icota,ICOTA,ICOTA
 icpads,ICPADS,ICPADS
 icpc,ICPC,ICPC
 icpp,ICPP,ICPP
 icpr,ICPR,ICPR
 icra,ICRA,ICRA
 ics,ICS,ICS
-icsc,ICSC,ICSC
-icsc2,ICSC2,ICSC2
 icse,International Conference Software Engineering,INTERNATIONALCONFERENCESOFTWAREENGINEERING
 icse,ICSE,ICSE
-icsea,ICSEA,ICSEA
-icsec,ICSEC,ICSEC
-icsm,ICSM,ICSM
 icsme,ICSME,ICSME
 icsoc,ICSOC,ICSOC
-icsp,ICSP,ICSP
-icspc,ICSPC,ICSPC
-icsr,ICSR,ICSR
-icsric,ICSRIC,ICSRIC
-icssea,ICSSEA,ICSSEA
 icst,ICST,ICST
-ictac,ICTAC,ICTAC
 ictai,ICTAI,ICTAI
-ictl,ICTL,ICTL
-ictt,ICTT,ICTT
-icvrv,ICVRV,ICVRV
-icvs,ICVS,ICVS
 icws,ICWS,ICWS
-icwsm,ICWSM,ICWSM
-ida,IDA,IDA
-idc,IDC,IDC
-ideal,IDEAL,IDEAL
-ideas,IDEAS,IDEAS
-idfc,IDFC,IDFC
-idweek,IDWeek,IDWEEK
-ie,IE,IE
-ieaai,IEAAI,IEAAI
-ieee-access,IEEE Access,IEEEACCESS
 ieee-acm-cgo,IEEE/ACM CGO,IEEEACMCGO
-ieee-alife,IEEE-Alife,IEEEALIFE
-ieee-asme-tmech,IEEE ASME TMECH,IEEEASMETMECH
-ieee-cdc,IEEE CDC,IEEECDC
 ieee-cec,IEEE CEC,IEEECEC
-ieee-ecoc,IEEE ECOC,IEEEECOC
-ieee-embc,IEEE EMBC,IEEEEMBC
-ieee-globecom,IEEE Globecom,IEEEGLOBECOM
-ieee-icc,IEEE ICC,IEEEICC
-ieee-icra,IEEE ICRA,IEEEICRA
-ieee-iecon,IEEE IECON,IEEEIECON
-ieee-iedm,IEEE IEDM,IEEEIEDM
-ieee-iot-j,IEEE IoT J,IEEEIOTJ
-ieee-iros,IEEE IROS,IEEEIROS
-ieee-isscc,IEEE ISSCC,IEEEISSCC
-ieee-iv,IEEE-IV,IEEEIV
-ieee-mm,IEEE-MM,IEEEMM
-ieee-mtt-s,IEEE MTT-S,IEEEMTTS
-ieee-pes-gm,IEEE PES GM,IEEEPESGM
-ieee-pvsc,IEEE PVSC,IEEEPVSC
-ieee-rfid,IEEE RFID,IEEERFID
-ieee-s-p,IEEE S&P,IEEESP
-ieee-s-p,IEEE Symposium Security Privacy,IEEESYMPOSIUMSECURITYPRIVACY
-ieee-s-p,Oakland,OAKLAND
-ieee-sensors,IEEE Sensors,IEEESENSORS
-ieee-tac,IEEE TAC,IEEETAC
 ieee-tie,IEEE TIE,IEEETIE
 ieee-tmtt,IEEE TMTT,IEEETMTT
-ieee-tps,IEEE TPS,IEEETPS
-ieee-transducers,IEEE Transducers,IEEETRANSDUCERS
-ieee-tro,IEEE TRO,IEEETRO
-ieee-tsg,IEEE TSG,IEEETSG
-ieee-tvt,IEEE TVT,IEEETVT
 ieee-vis,IEEE VIS,IEEEVIS
 ieee-vr,IEEE VR,IEEEVR
-ieeetkde,IEEETKDE,IEEETKDE
-iemss,iEMSs,IEMSS
-ifac,IFAC,IFAC
-ifip-wg-11-3,IFIP_WG 11.3,IFIPWG113
-ifip-wg-11-9,IFIP WG 11.9,IFIPWG119
-ifm,IFM,IFM
-ifors,IFORS,IFORS
-ifsa,IFSA,IFSA
-ift,IFT,IFT
-igarss,IGARSS,IGARSS
-igem-jamboree,iGEM Jamboree,IGEMJAMBOREE
-ih-mmsec,IH&MMSec,IHMMSEC
-iicisa,IICISA,IICISA
-iics,IICS,IICS
-iiswc,IISWC,IISWC
-iiwas,IIWAS,IIWAS
 ijcai,International Joint Conference on Artificial Intelligence,INTERNATIONALJOINTCONFERENCEONARTIFICIALINTELLIGENCE
 ijcai,IJCAI,IJCAI
 ijcar,IJCAR,IJCAR
 ijcb,IJCB,IJCB
 ijcnlp,IJCNLP,IJCNLP
-ijcnlp2,IJCNLP2,IJCNLP2
 ijcnn,IJCNN,IJCNN
-ijcscl,IJCSCL,IJCSCL
 ijcv,IJCV,IJCV
-ijpdlm,IJPDLM,IJPDLM
-ijpe,IJPE,IJPE
-ijrr,IJRR,IJRR
-ila,ILA,ILA
-ilp,ILP,ILP
-ilps,ILPS,ILPS
-im,IM,IM
 imc,IMC,IMC
-imsa,IMSA,IMSA
-in,IN,IN
-inap,INAP,INAP
-inbs,INBS,INBS
-indocrypt,INDOCRYPT,INDOCRYPT
-inet,INET,INET
-infh,INFH,INFH
 infocom,IEEE INFOCOM,IEEEINFOCOM
 infocom,INFOCOM,INFOCOM
-information,INFORMATION,INFORMATION
-informs,INFORMS,INFORMS
-infovis,InfoVis,INFOVIS
-inscrypt,INSCRYPT,INSCRYPT
-insite,InSITE,INSITE
-interact,INTERACT,INTERACT
-interdisciplinary-social-sciences,Interdisciplinary Social Sciences,INTERDISCIPLINARYSOCIALSCIENCES
-international,INTERNATIONAL,INTERNATIONAL
-international-arbitration,International Arbitration,INTERNATIONALARBITRATION
-international-association-cross-cultural-psychology,International Association Cross-Cultural Psychology,INTERNATIONALASSOCIATIONCROSSCULTURALPSYCHOLOGY
-international-association-food-protection,International Association Food Protection,INTERNATIONALASSOCIATIONFOODPROTECTION
-international-association-for-great-lakes-research,International Association for Great Lakes Research,INTERNATIONALASSOCIATIONFORGREATLAKESRESEARCH
-international-association-hydrological-sciences,International Association Hydrological Sciences,INTERNATIONALASSOCIATIONHYDROLOGICALSCIENCES
-international-association-of-constitutional-law,International Association of Constitutional Law,INTERNATIONALASSOCIATIONOFCONSTITUTIONALLAW
-international-association-of-philosophy,International Association of Philosophy,INTERNATIONALASSOCIATIONOFPHILOSOPHY
-international-association-plant-breeders,International Association Plant Breeders,INTERNATIONALASSOCIATIONPLANTBREEDERS
-international-astronomical-union-ga,International Astronomical Union GA,INTERNATIONALASTRONOMICALUNIONGA
-international-baccalaureate,International Baccalaureate,INTERNATIONALBACCALAUREATE
-international-botanical-congress,International Botanical Congress,INTERNATIONALBOTANICALCONGRESS
-international-cartographic-conference,International Cartographic Conference,INTERNATIONALCARTOGRAPHICCONFERENCE
-international-conference-agricultural-biosystems,International Conference Agricultural Biosystems,INTERNATIONALCONFERENCEAGRICULTURALBIOSYSTEMS
-international-conference-information-systems,International Conference Information Systems,INTERNATIONALCONFERENCEINFORMATIONSYSTEMS
-international-conference-logistics-systems,International Conference Logistics Systems,INTERNATIONALCONFERENCELOGISTICSSYSTEMS
-international-conference-on-ecology,International Conference on Ecology,INTERNATIONALCONFERENCEONECOLOGY
-international-conference-on-education,International Conference on Education,INTERNATIONALCONFERENCEONEDUCATION
-international-conference-on-quantum-chemistry,International Conference on Quantum Chemistry,INTERNATIONALCONFERENCEONQUANTUMCHEMISTRY
-international-conference-on-stem-cell-research,International Conference on Stem Cell Research,INTERNATIONALCONFERENCEONSTEMCELLRESEARCH
-international-conference-operations-research,International Conference Operations Research,INTERNATIONALCONFERENCEOPERATIONSRESEARCH
-international-conference-physical-distribution,International Conference Physical Distribution,INTERNATIONALCONFERENCEPHYSICALDISTRIBUTION
-international-conference-science-technology,International Conference Science Technology,INTERNATIONALCONFERENCESCIENCETECHNOLOGY
-international-congress-on-catalysis,International Congress on Catalysis,INTERNATIONALCONGRESSONCATALYSIS
-international-congress-on-medieval-studies,International Congress on Medieval Studies,INTERNATIONALCONGRESSONMEDIEVALSTUDIES
-international-criminal-law,International Criminal Law,INTERNATIONALCRIMINALLAW
-international-crop-science,International Crop Science,INTERNATIONALCROPSCIENCE
-international-dairy-federation,International Dairy Federation,INTERNATIONALDAIRYFEDERATION
-international-desertification-conference,International Desertification Conference,INTERNATIONALDESERTIFICATIONCONFERENCE
-international-environmental-law,International Environmental Law,INTERNATIONALENVIRONMENTALLAW
-international-federation-for-theatre-research,International Federation for Theatre Research,INTERNATIONALFEDERATIONFORTHEATRERESEARCH
-international-federation-logistics,International Federation Logistics,INTERNATIONALFEDERATIONLOGISTICS
-international-federation-organic-agriculture,International Federation Organic Agriculture,INTERNATIONALFEDERATIONORGANICAGRICULTURE
-international-forestry-congress,International Forestry Congress,INTERNATIONALFORESTRYCONGRESS
-international-geographical-union,International Geographical Union,INTERNATIONALGEOGRAPHICALUNION
-international-geological-congress,International Geological Congress,INTERNATIONALGEOLOGICALCONGRESS
-international-journal-logistics-management,International Journal Logistics Management,INTERNATIONALJOURNALLOGISTICSMANAGEMENT
-international-journal-operations-production,International Journal Operations Production,INTERNATIONALJOURNALOPERATIONSPRODUCTION
-international-maritime-law,International Maritime Law,INTERNATIONALMARITIMELAW
-international-organization,International Organization,INTERNATIONALORGANIZATION
-international-particle-physics-conference,International Particle Physics Conference,INTERNATIONALPARTICLEPHYSICSCONFERENCE
-international-polar-year-events,International Polar Year Events,INTERNATIONALPOLARYEAREVENTS
-international-poultry-science,International Poultry Science,INTERNATIONALPOULTRYSCIENCE
-international-purchasing-supply,International Purchasing Supply,INTERNATIONALPURCHASINGSUPPLY
-international-rice-congress,International Rice Congress,INTERNATIONALRICECONGRESS
-international-science-council,International Science Council,INTERNATIONALSCIENCECOUNCIL
-international-seed-federation,International Seed Federation,INTERNATIONALSEEDFEDERATION
-international-shakespeare-association,International Shakespeare Association,INTERNATIONALSHAKESPEAREASSOCIATION
-international-soc,International Soc,INTERNATIONALSOC
-international-soil-science,International Soil Science,INTERNATIONALSOILSCIENCE
-international-symposium-on-combustion,International Symposium on Combustion,INTERNATIONALSYMPOSIUMONCOMBUSTION
-international-symposium-on-mathematical-programming,International Symposium on Mathematical Programming,INTERNATIONALSYMPOSIUMONMATHEMATICALPROGRAMMING
-international-tax-law,International Tax Law,INTERNATIONALTAXLAW
-international-union-biochemistry,International Union Biochemistry,INTERNATIONALUNIONBIOCHEMISTRY
-international-water-resources,International Water Resources,INTERNATIONALWATERRESOURCES
-internetware,Internetware,INTERNETWARE
-interspeech,Interspeech,INTERSPEECH
-intl-horticultural-congress,Intl Horticultural Congress,INTLHORTICULTURALCONGRESS
-inventiones,Inventiones,INVENTIONES
-ip-scholars,IP Scholars,IPSCHOLARS
-ipccc,IPCCC,IPCCC
-ipco,IPCO,IPCO
 ipdps,IPDPS,IPDPS
-ipmu,IPMU,IPMU
-ips,IPS,IPS
-ipsa,IPSA,IPSA
 ipsn,IPSN,IPSN
-ipythc,IPythC,IPYTHC
-iris,IRIS,IRIS
-irita,IRITA,IRITA
-irma,IRMA,IRMA
 iros,IROS,IROS
-isa,ISA,ISA
 isaac,ISAAC,ISAAC
-isas-sci,ISAS-SCI,ISASSCI
-isaviia,ISAVIIA,ISAVIIA
-isbi,IEEE Biomedical Imaging,IEEEBIOMEDICALIMAGING
-isbi,ISBI,ISBI
-isbra,ISBRA,ISBRA
-isc,ISC,ISC
 isca,International Symposium Computer Architecture,INTERNATIONALSYMPOSIUMCOMPUTERARCHITECTURE
 isca,ISCA,ISCA
-iscas,ISCAS,ISCAS
 iscc,ISCC,ISCC
-iscience,iScience,ISCIENCE
-iscis,ISCIS,ISCIS
-isd,ISD,ISD
-isdss,ISDSS,ISDSS
-iseat,ISEAT,ISEAT
-isecon,ISECON,ISECON
-isese,ISESE,ISESE
-isfst,ISFST,ISFST
-isic,ISIC,ISIC
-isimp,ISIMP,ISIMP
 isit,ISIT,ISIT
-isita,ISITA,ISITA
-isls,ISLS,ISLS
 ismar,ISMAR,ISMAR
-ismb,Intelligent Systems Molecular Biology,INTELLIGENTSYSTEMSMOLECULARBIOLOGY
-ismb,ISMB,ISMB
-ismm,ISMM,ISMM
-isorc,ISORC,ISORC
-ispa,ISPA,ISPA
 ispass,ISPASS,ISPASS
-isr,ISR,ISR
-iss,ISS,ISS
-issa,ISSA,ISSA
-issac,ISSAC,ISSAC
-isscc,ISSCC,ISSCC
-issdi,ISSDI,ISSDI
-issdq,ISSDQ,ISSDQ
-issr,ISSR,ISSR
 issre,ISSRE,ISSRE
-isss,ISSS,ISSS
 issta,Software Testing Analysis,SOFTWARETESTINGANALYSIS
 issta,ISSTA,ISSTA
-ista,ISTA,ISTA
-istcs,ISTCS,ISTCS
-isw,ISW,ISW
 iswc,ISWC,ISWC
 itc,ITC,ITC
-itc-asia,ITC-Asia,ITCASIA
-ithet,ITHET,ITHET
-iticse,ITiCSE,ITICSE
-itira,ITiRA,ITIRA
-itis,ITIS,ITIS
-its,ITS,ITS
-itw,ITW,ITW
 iui,IUI,IUI
-ivcnz,IVCNZ,IVCNZ
-iw-mmdbms,IW-MMDBMS,IWMMDBMS
-iwann,IWANN,IWANN
-iwc,IWC,IWC
-iwcase,IWCASE,IWCASE
-iwcc,IWCC,IWCC
-iwcmc,IWCMC,IWCMC
-iwdom,IWDOM,IWDOM
-iwpec,IWPEC,IWPEC
 iwqos,IWQoS,IWQOS
-j-agric-food-chem,J Agric Food Chem,JAGRICFOODCHEM
-j-cell-biol,J Cell Biol,JCELLBIOL
-j-chem-phys,J Chem Phys,JCHEMPHYS
-j-eng-mech,J Eng Mech,JENGMECH
-j-fluids-eng,J Fluids Eng,JFLUIDSENG
-j-geophys-res,J Geophys Res,JGEOPHYSRES
-jackson-hole,Jackson Hole,JACKSONHOLE
 jacm,JACM,JACM
-jacs,Journal American Chemical Society,JOURNALAMERICANCHEMICALSOCIETY
-jacs,J Am Chem Soc,JAMCHEMSOC
-jacs,JACS,JACS
-jama,Journal American Medical Association,JOURNALAMERICANMEDICALASSOCIATION
-jama,JAMA,JAMA
-jama-intern-med,JAMA Intern Med,JAMAINTERNMED
-jama-oncology,JAMA Oncology,JAMAONCOLOGY
-jams,JAMS,JAMS
-jar,JAR,JAR
-jcc,JCC,JCC
-jcdl,JCDL,JCDL
-jcis,JCIS,JCIS
-jco,JCO,JCO
-jcsc,JCSC,JCSC
-jecgi,JECGI,JECGI
-jelia,JELIA,JELIA
-jfe,JFE,JFE
-jfplc,JFPLC,JFPLC
-jhpc,JHPC,JHPC
-jicslp-iclp-ilps,JICSLP/ICLP/ILPS,JICSLPICLPILPS
-jmlc,JMLC,JMLC
 jmlr,JMLR,JMLR
-jmm,JMM,JMM
-journal-of-accounting-and-economics,Journal of Accounting and Economics,JOURNALOFACCOUNTINGANDECONOMICS
-journal-of-aesthetics,Journal of Aesthetics,JOURNALOFAESTHETICS
-journal-of-archaeological-science,Journal of Archaeological Science,JOURNALOFARCHAEOLOGICALSCIENCE
-journal-of-business-ethics,Journal of Business Ethics,JOURNALOFBUSINESSETHICS
-journal-of-business-logistics,Journal of Business Logistics,JOURNALOFBUSINESSLOGISTICS
-journal-of-conflict-resolution,Journal of Conflict Resolution,JOURNALOFCONFLICTRESOLUTION
-journal-of-dairy-science,Journal of Dairy Science,JOURNALOFDAIRYSCIENCE
-journal-of-ecology,Journal of Ecology,JOURNALOFECOLOGY
-journal-of-econometrics,Journal of Econometrics,JOURNALOFECONOMETRICS
-journal-of-educational-psychology,Journal of Educational Psychology,JOURNALOFEDUCATIONALPSYCHOLOGY
-journal-of-finance,Journal of Finance,JOURNALOFFINANCE
-journal-of-food-engineering,Journal of Food Engineering,JOURNALOFFOODENGINEERING
-journal-of-hydrology,Journal of Hydrology,JOURNALOFHYDROLOGY
-journal-of-law-and-economics,Journal of Law and Economics,JOURNALOFLAWANDECONOMICS
-journal-of-learning-sciences,Journal of Learning Sciences,JOURNALOFLEARNINGSCIENCES
-journal-of-legal-studies,Journal of Legal Studies,JOURNALOFLEGALSTUDIES
-journal-of-logistics-management,Journal of Logistics Management,JOURNALOFLOGISTICSMANAGEMENT
-journal-of-marketing,Journal of Marketing,JOURNALOFMARKETING
-journal-of-modern-literature,Journal of Modern Literature,JOURNALOFMODERNLITERATURE
-journal-of-operations-management,Journal of Operations Management,JOURNALOFOPERATIONSMANAGEMENT
-journal-of-personality,Journal of Personality,JOURNALOFPERSONALITY
-journal-of-philosophy,Journal of Philosophy,JOURNALOFPHILOSOPHY
-journal-of-political-economy,Journal of Political Economy,JOURNALOFPOLITICALECONOMY
-journal-of-purchasing-supply,Journal of Purchasing Supply,JOURNALOFPURCHASINGSUPPLY
-journal-of-roman-studies,Journal of Roman Studies,JOURNALOFROMANSTUDIES
-journal-of-supply-chain-management,Journal of Supply Chain Management,JOURNALOFSUPPLYCHAINMANAGEMENT
-journal-of-teacher-education,Journal of Teacher Education,JOURNALOFTEACHEREDUCATION
-journal-of-the-academy-marketing-science,Journal of the Academy Marketing Science,JOURNALOFTHEACADEMYMARKETINGSCIENCE
-jpe,JPE,JPE
-jpsp,JPSP,JPSP
-jurix,JURIX,JURIX
-k-cap,K-CAP,KCAP
-kaw,KAW,KAW
-kdd,ACM KDD,ACMKDD
-kdd,Knowledge Discovery Data Mining,KNOWLEDGEDISCOVERYDATAMINING
-kdd,SIGKDD,SIGKDD
-kdd,KDD,KDD
-kddmbd,KDDMBD,KDDMBD
-kdeew,KDEEW,KDEEW
-kdex,KDEX,KDEX
-kes,KES,KES
-keystone-symposia,Keystone Symposia,KEYSTONESYMPOSIA
-ki,KI,KI
-koli,Koli,KOLI
 kr,KR,KR
-krdb,KRDB,KRDB
-ksem,KSEM,KSEM
-l-l,L&L,LL
-lancet,The Lancet,THELANCET
-lancet,Lancet,LANCET
-lancet-neurology,Lancet Neurology,LANCETNEUROLOGY
-lancet-oncology,Lancet Oncology,LANCETONCOLOGY
-land-degradation-dev,Land Degradation Dev,LANDDEGRADATIONDEV
-language,Language,LANGUAGE
-lanman,LANMAN,LANMAN
-larc,LARC,LARC
-latin,LATIN,LATIN
-law-and-society-association,Law and Society Association,LAWANDSOCIETYASSOCIATION
-law-and-society-review,Law and Society Review,LAWANDSOCIETYREVIEW
-lawtech,LawTech,LAWTECH
-lccs,LCCS,LCCS
 lcn,LCN,LCN
 lctes,LCTES,LCTES
-ldta,LDTA,LDTA
-learning-and-instruction,Learning and Instruction,LEARNINGANDINSTRUCTION
-learning-scale,Learning @ Scale,LEARNINGSCALE
-legal-studies,Legal Studies,LEGALSTUDIES
-lenls,LENLS,LENLS
-lfcs,LFCS,LFCS
-li,LI,LI
 lics,Logic Computer Science,LOGICCOMPUTERSCIENCE
 lics,LICS,LICS
-lindau-nobel,Lindau Nobel,LINDAUNOBEL
-localgos,LOCALGOS,LOCALGOS
 log,LOG,LOG
-logistics-research,Logistics Research,LOGISTICSRESEARCH
-lopstr,LOPSTR,LOPSTR
-lpar,LPAR,LPAR
-lpma,LPMA,LPMA
-lpnmr,LPNMR,LPNMR
-lra,LRA,LRA
-lrec,LREC,LREC
-lsa,LSA,LSA
-m-som,M&SOM,MSOM
-m-som-conf,M&SOM Conf,MSOMCONF
-m2vip,M2VIP,M2VIP
-management-science,Management Science (journal),MANAGEMENTSCIENCEJOURNAL
-management-science,Management Science,MANAGEMENTSCIENCE
-marketing-science,Marketing Science,MARKETINGSCIENCE
-marketing-science-conf,Marketing Science Conf,MARKETINGSCIENCECONF
-mascots,MASCOTS,MASCOTS
-mass,MASS,MASS
-masspar,MassPar,MASSPAR
-mates,MATES,MATES
-mcu,MCU,MCU
-mdds,MDDS,MDDS
-mdm,MDM,MDM
-mdsria,MDSRIA,MDSRIA
-meat-science,Meat Science,MEATSCIENCE
-medieval-academy,Medieval Academy,MEDIEVALACADEMY
-medinfo,MEDINFO,MEDINFO
-mega,MEGA,MEGA
-metrics,METRICS,METRICS
-mews,MEWS,MEWS
-mfcs,MFCS,MFCS
-mic,MIC,MIC
 miccai,Medical Image Computing Computer Assisted Intervention,MEDICALIMAGECOMPUTINGCOMPUTERASSISTEDINTERVENTION
 miccai,MICCAI,MICCAI
-michigan-law-review,Michigan Law Review,MICHIGANLAWREVIEW
 micro,IEEE/ACM Microarchitecture,IEEEACMMICROARCHITECTURE
 micro,MICRO,MICRO
-microbiology-spectrum,Microbiology Spectrum,MICROBIOLOGYSPECTRUM
 middleware,Middleware,MIDDLEWARE
-mind,Mind,MIND
-mind-brain-education,Mind Brain Education,MINDBRAINEDUCATION
-mir,MIR,MIR
-mis-quarterly,MIS Quarterly,MISQUARTERLY
-mla,MLA,MLA
 mlj,MLJ,MLJ
-mlmi,MLMI,MLMI
-mlsys,MLSys,MLSYS
-mmasia,MMAsia,MMASIA
-mmcn,MMCN,MMCN
-mme,MME,MME
 mmm,MMM,MMM
-mmsp,MMSP,MMSP
 mmsys,MMSys,MMSYS
 mobicom,ACM MobiCom,ACMMOBICOM
 mobicom,Mobile Computing Networking,MOBILECOMPUTINGNETWORKING
 mobicom,MOBICOM,MOBICOM
-mobide,MobiDE,MOBIDE
 mobihoc,MOBIHOC,MOBIHOC
-mobilehci,MobileHCI,MOBILEHCI
-mobiquitous,Mobiquitous,MOBIQUITOUS
 mobisys,Mobisys,MOBISYS
 models,MODELS,MODELS
-modern-law-review,Modern Law Review,MODERNLAWREVIEW
-modsim,MODSIM,MODSIM
-modss,MODSS,MODSS
-mol-systems-biol,Mol Systems Biol,MOLSYSTEMSBIOL
-molecular-cell,Molecular Cell,MOLECULARCELL
-mpc,MPC,MPC
-mpcs,MPCS,MPCS
-mpool,MPOOL,MPOOL
-mppoi,MPPOI,MPPOI
-mpsa,MPSA,MPSA
-mrs-fall,MRS Fall,MRSFALL
-mrs-spring,MRS Spring,MRSSPRING
-ms,MS,MS
-msn,MSN,MSN
-mso,MSO,MSO
 msr,MSR,MSR
-mssp,MSSP,MSSP
-msst,MSST,MSST
 mswim,MSWIM,MSWIM
-mtns,MTNS,MTNS
-mvsp,MVSP,MVSP
 naacl,North American Chapter ACL,NORTHAMERICANCHAPTERACL
 naacl,North American ACL,NORTHAMERICANACL
 naacl,NAACL,NAACL
-nafips,NAFIPS,NAFIPS
-naiso,NAISO,NAISO
-nar,NAR,NAR
-national-reading-conference,National Reading Conference,NATIONALREADINGCONFERENCE
-nature,Nature journal,NATUREJOURNAL
-nature,Nature,NATURE
-nature-astronomy,Nature Astronomy,NATUREASTRONOMY
-nature-biotech,Nature Biotech,NATUREBIOTECH
-nature-chemistry,Nature Chemistry,NATURECHEMISTRY
-nature-climate-change,Nature Climate Change,NATURECLIMATECHANGE
-nature-communications,Nature Communications,NATURECOMMUNICATIONS
 nature-electronics,Nature Electronics,NATUREELECTRONICS
-nature-energy,Nature Energy,NATUREENERGY
-nature-genetics,Nature Genetics,NATUREGENETICS
-nature-geoscience,Nature Geoscience,NATUREGEOSCIENCE
-nature-human-behaviour,Nature Human Behaviour,NATUREHUMANBEHAVIOUR
-nature-materials,Nature Materials,NATUREMATERIALS
-nature-medicine,Nature Medicine,NATUREMEDICINE
-nature-medicine,Nat Med,NATMED
-nature-methods,Nature Methods,NATUREMETHODS
 nature-mi,Nature MI,NATUREMI
-nature-microbiology,Nature Microbiology,NATUREMICROBIOLOGY
-nature-physics,Nature Physics,NATUREPHYSICS
-nature-reviews-methods,Nature Reviews Methods,NATUREREVIEWSMETHODS
-nber,NBER,NBER
-nber-summer,NBER Summer,NBERSUMMER
-nca,NCA,NCA
-ncc,NCC,NCC
-nccis,NCCIS,NCCIS
-ncmmsc,NCMMSC,NCMMSC
-ncte,NCTE,NCTE
-nctm,NCTM,NCTM
-ndb,NDB,NDB
 ndss,Network Distributed System Security,NETWORKDISTRIBUTEDSYSTEMSECURITY
 ndss,NDSS,NDSS
-nejm,New England Journal of Medicine,NEWENGLANDJOURNALOFMEDICINE
-nejm,NEJM,NEJM
-nejm,N Engl J Med,NENGLJMED
-nemlap,NeMLaP,NEMLAP
-net-object-days,Net Object Days,NETOBJECTDAYS
-netstore,NetStore,NETSTORE
 networking,Networking,NETWORKING
-networking-200x,Networking 200X,NETWORKING200X
-netys,NETYS,NETYS
 neurips,NIPS,NIPS
 neurips,Neural Information Processing Systems,NEURALINFORMATIONPROCESSINGSYSTEMS
 neurips,NeurIPS 2024,NEURIPS2024
 neurips,NeurIPS,NEURIPS
-new-literary-history,New Literary History,NEWLITERARYHISTORY
-nfm,NFM,NFM
-ngdb,NGDB,NGDB
-nhic,NHIC,NHIC
-nips,NIPS,NIPS
-nldb,NLDB,NLDB
 nlpcc,NLPCC,NLPCC
-nnsp,NNSP,NNSP
-nobel-symposium,Nobel Symposium,NOBELSYMPOSIUM
 noms,NOMS,NOMS
-nordchi,NORDCHI,NORDCHI
 nossdav,NOSSDAV,NOSSDAV
-npdp,NPDP,NPDP
-npsc,NPSC,NPSC
-nrdm,NRDM,NRDM
 nsdi,Networked Systems Design and Implementation,NETWORKEDSYSTEMSDESIGNANDIMPLEMENTATION
 nsdi,NSDI,NSDI
-nspw,NSPW,NSPW
-nucleic-acids-research,Nucleic Acids Research,NUCLEICACIDSRESEARCH
-nufact,NuFACT,NUFACT
-nyu-law-review,NYU Law Review,NYULAWREVIEW
-oasis,OASIS,OASIS
-ocean-sciences,Ocean Sciences,OCEANSCIENCES
-odp,ODP,ODP
-oess-iocc-acoft,OESS/IOCC/ACOFT,OESSIOCCACOFT
-omega,Omega,OMEGA
-oodbs,OODBS,OODBS
-oois,OOIS,OOIS
 oopsla,OOPSLA,OOPSLA
-open-research-europe,Open Research Europe,OPENRESEARCHEUROPE
-open-science-conference,Open Science Conference,OPENSCIENCECONFERENCE
-openarch,OPENARCH,OPENARCH
-opodis,OPODIS,OPODIS
-organization-science,Organization Science,ORGANIZATIONSCIENCE
-orpa,ORPA,ORPA
 osdi,USENIX Symposium on Operating Systems Design,USENIXSYMPOSIUMONOPERATINGSYSTEMSDESIGN
 osdi,OSDI,OSDI
-ota,OTA,OTA
-oxford-art-journal,Oxford Art Journal,OXFORDARTJOURNAL
-oxford-j-legal-studies,Oxford J Legal Studies,OXFORDJLEGALSTUDIES
-ozchi,OZCHI,OZCHI
-p-i,P&I,PI
-p2p,P2P,P2P
-paam,PAAM,PAAM
-paces,PACES,PACES
 pacificvis,PacificVis,PACIFICVIS
-pacis,PACIS,PACIS
-paclic,PACLIC,PACLIC
-pacling,PACLING,PACLING
 pact,PACT,PACT
-padl,PADL,PADL
-pado,PADO,PADO
-pads,PADS,PADS
 pakdd,PAKDD,PAKDD
 pam,PAM,PAM
-pap-pact,PAP/PACT,PAPPACT
-parco,PARCO,PARCO
-paste,PASTE,PASTE
-patat,PATAT,PATAT
-pawec,PAWEC,PAWEC
-pcns,PCNS,PCNS
-pcs,PCS,PCS
-pcw,PCW,PCW
-pdc,PDC,PDC
 pdcat,PDCAT,PDCAT
-pdcn,PDCN,PDCN
-pdcs,PDCS,PDCS
-pdis,PDIS,PDIS
-pdp,PDP,PDP
-pdpta,PDPTA,PDPTA
-pec-con,PEC&CON,PECCON
-pepm,PEPM,PEPM
 percom,PERCOM,PERCOM
 performance,PERFORMANCE,PERFORMANCE
-pervasive,PERVASIVE,PERVASIVE
 pets,PETS,PETS
 pg,PG,PG
-philosophy-and-phenomenological-research,Philosophy and Phenomenological Research,PHILOSOPHYANDPHENOMENOLOGICALRESEARCH
-physdes,PHYSDES,PHYSDES
-physical-review-letters,Phys Rev Lett,PHYSREVLETT
-physical-review-letters,PRL,PRL
-physical-review-letters,Physical Review Letters,PHYSICALREVIEWLETTERS
-pimrc,PIMRC,PIMRC
-pittcon,Pittcon,PITTCON
-pkaw,PKAW,PKAW
 pkc,PKC,PKC
-pkdd,PKDD,PKDD
-planet-under-pressure,Planet under Pressure,PLANETUNDERPRESSURE
-plant-and-soil,Plant and Soil,PLANTANDSOIL
-plant-biology,Plant Biology,PLANTBIOLOGY
-plant-cell,Plant Cell,PLANTCELL
 pldi,Programming Language Design Implementation,PROGRAMMINGLANGUAGEDESIGNIMPLEMENTATION
 pldi,PLDI,PLDI
-plilp,PLILP,PLILP
-plos-biology,PLOS Biology,PLOSBIOLOGY
-plos-medicine,PLOS Medicine,PLOSMEDICINE
-plos-one,PLOS ONE,PLOSONE
-plos-one,Public Library Science ONE,PUBLICLIBRARYSCIENCEONE
-pmip,PMIP,PMIP
-pmla,PMLA,PMLA
-pnas,Proceedings National Academy Sciences,PROCEEDINGSNATIONALACADEMYSCIENCES
-pnas,PNAS,PNAS
 podc,PODC,PODC
 pods,Principles Database Systems,PRINCIPLESDATABASESYSTEMS
 pods,PODS,PODS
-political-analysis,Political Analysis,POLITICALANALYSIS
-poms,POMS,POMS
 popl,Principles Programming Languages,PRINCIPLESPROGRAMMINGLANGUAGES
 popl,POPL,POPL
-postharvest-biology,Postharvest Biology,POSTHARVESTBIOLOGY
-ppcis,PPCIS,PPCIS
-ppdp,PPDP,PPDP
-ppig,PPIG,PPIG
 ppopp,PPoPP,PPOPP
 ppsn,PPSN,PPSN
-prcv,PRCV,PRCV
 pricai,PRICAI,PRICAI
-prima,PRIMA,PRIMA
-privacy-law-scholars,Privacy Law Scholars,PRIVACYLAWSCHOLARS
-prl,PRL,PRL
-pro-ve,PRO-VE,PROVE
 probml,ProbML,PROBML
-proc-royal-society-b,Proc Royal Society B,PROCROYALSOCIETYB
-production-operations-management,Production Operations Management,PRODUCTIONOPERATIONSMANAGEMENT
-profes,PROFES,PROFES
-prog-mater-sci,Prog Mater Sci,PROGMATERSCI
-prosim,PROSim,PROSIM
-prx,PRX,PRX
-psb,PSB,PSB
-psi,PSI,PSI
-psor,PSOR,PSOR
-psychological-bulletin,Psychological Bulletin,PSYCHOLOGICALBULLETIN
-psychological-science,Psychological Science,PSYCHOLOGICALSCIENCE
-pt,PT,PT
-ptpc,PTPC,PTPC
-qje,Quarterly Journal Economics,QUARTERLYJOURNALECONOMICS
-qje,QJE,QJE
-qosa,QoSA,QOSA
-qrs,QRS,QRS
-qsic,QSIC,QSIC
-qsine,Qsine,QSINE
-qualit,QualIT,QUALIT
-quantcom,QuantCom,QUANTCOM
-quantum-information-processing,Quantum Information Processing,QUANTUMINFORMATIONPROCESSING
-ra-l,RA-L,RAL
-radiology,Radiology,RADIOLOGY
 raid,RAID,RAID
-random,RANDOM,RANDOM
 re,RE,RE
-recomb,Research Computational Molecular Biology,RESEARCHCOMPUTATIONALMOLECULARBIOLOGY
-recomb,RECOMB,RECOMB
 recsys,RecSys,RECSYS
 refsq,REFSQ,REFSQ
-remote-sensing-environment,Remote Sensing Environment,REMOTESENSINGENVIRONMENT
-renaissance-quarterly,Renaissance Quarterly,RENAISSANCEQUARTERLY
-renewable-energy,Renewable Energy,RENEWABLEENERGY
-res,RES,RES
-restud,RESTUD,RESTUD
-rev-mod-phys,Rev Mod Phys,REVMODPHYS
-review-of-educational-research,Review of Educational Research,REVIEWOFEDUCATIONALRESEARCH
-rff,RFF,RFF
-rfs,RFS,RFS
-rhetoric-society,Rhetoric Society,RHETORICSOCIETY
-ride,RIDE,RIDE
-rm,RM,RM
-robocup,RoboCup,ROBOCUP
-rovpia,ROVPIA,ROVPIA
-royal-society-open-science,Royal Society Open Science,ROYALSOCIETYOPENSCIENCE
-rs,RS,RS
-rsa,RSA,RSA
-rsna,RSNA,RSNA
 rss,RSS,RSS
-rst,RST,RST
-rta,RTA,RTA
 rtas,RTAS,RTAS
-rtcsa,RTCSA,RTCSA
-rtdb,RTDB,RTDB
 rtss,RTSS,RTSS
 ruleml-rr,RuleML+RR,RULEMLRR
 rv,RV,RV
 s-p,S&P,SP
-saa,SAA,SAA
 sac,SAC,SAC
-sacmat,SACMAT,SACMAT
-saet,SAET,SAET
-safecomp,SAFECOMP,SAFECOMP
-safeprocess,SAFEProcess,SAFEPROCESS
-saga,SAGA,SAGA
 saner,SANER,SANER
-sara,SARA,SARA
-sarc,SARC,SARC
 sas,SAS,SAS
 sat,SAT,SAT
-satml,SATML,SATML
-sbbd,SBBD,SBBD
-sbl,SBL,SBL
 sc,SC,SC
 sca,SCA,SCA
-scai,SCAI,SCAI
-scam,SCAM,SCAM
-scc,SCC,SCC
-scg,SCG,SCG
-science,Science journal,SCIENCEJOURNAL
-science,Science (AAAS),SCIENCEAAAS
-science,Science,SCIENCE
-science-advances,Science Advances,SCIENCEADVANCES
-science-agora,Science Agora,SCIENCEAGORA
-science-total-environment,Science Total Environment,SCIENCETOTALENVIRONMENT
-science-translational-medicine,Science Translational Medicine,SCIENCETRANSLATIONALMEDICINE
-scientific-reports,Scientific Reports,SCIENTIFICREPORTS
-scms,SCMS,SCMS
-scopes,SCOPES,SCOPES
-scraa,SCRAA,SCRAA
-scsc,SCSC,SCSC
-scw,SCW,SCW
 sdm,SDM,SDM
-sdsdi,SDSDI,SDSDI
-se,SE,SE
-sea,SEA,SEA
-seal,SEAL,SEAL
 sec,SEC,SEC
 secon,SECON,SECON
-secrypt,SECRYPT,SECRYPT
 securecomm,SecureComm,SECURECOMM
-security,SECURITY,SECURITY
-sed,SED,SED
-seep,SEEP,SEEP
-seet,SEET,SEET
-sefm,SEFM,SEFM
 seke,SEKE,SEKE
-selcryp,SELCRYP,SELCRYP
-sensor-networks,Sensor Networks,SENSORNETWORKS
 sensys,SENSYS,SENSYS
-seqapp,SEQAPP,SEQAPP
-setta,SETTA,SETTA
-sfn,SFN,SFN
-sfp,SFP,SFP
 sgp,SGP,SGP
-shakespeare-quarterly,Shakespeare Quarterly,SHAKESPEAREQUARTERLY
-siam-annual,SIAM Annual,SIAMANNUAL
-siam-annual-meeting,SIAM Annual Meeting,SIAMANNUALMEETING
 sicomp,SICOMP,SICOMP
-sigchi-nz,SIGCHI-NZ,SIGCHINZ
 sigcomm,ACM SIGCOMM,ACMSIGCOMM
 sigcomm,Special Interest Group Data Communication,SPECIALINTERESTGROUPDATACOMMUNICATION
 sigcomm,SIGCOMM,SIGCOMM
 sigcse,SIGCSE,SIGCSE
-siggraph,ACM SIGGRAPH,ACMSIGGRAPH
-siggraph,SIGGRAPH,SIGGRAPH
-siggraph-asia,ACM SIGGRAPH Asia,ACMSIGGRAPHASIA
-siggraph-asia,SIGGRAPH Asia,SIGGRAPHASIA
 sigir,ACM SIGIR,ACMSIGIR
 sigir,Special Interest Group Information Retrieval,SPECIALINTERESTGROUPINFORMATIONRETRIEVAL
 sigir,SIGIR,SIGIR
@@ -1532,95 +307,22 @@ sigmod,ACM SIGMOD,ACMSIGMOD
 sigmod,Special Interest Group Management Data,SPECIALINTERESTGROUPMANAGEMENTDATA
 sigmod,SIGMOD,SIGMOD
 sigops-atc,SIGOPS ATC,SIGOPSATC
-sigops-ew,SIGOPS-EW,SIGOPSEW
 sigspatial,SIGSPATIAL,SIGSPATIAL
-simtect,SimTecT,SIMTECT
-sint,SInT,SINT
-sip,SIP,SIP
-sirc,SIRC,SIRC
-sirocco,SIROCCO,SIROCCO
-sist,SIST,SIST
-site,SITE,SITE
-slsa,SLSA,SLSA
-slt,SLT,SLT
-smbe,SMBE,SMBE
 smc,SMC,SMC
-smi,SMI,SMI
-smj,SMJ,SMJ
-sms,SMS,SMS
-socc,SoCC,SOCC
 socg,SOCG,SOCG
-social-forces,Social Forces,SOCIALFORCES
-society-for-classical-studies,Society for Classical Studies,SOCIETYFORCLASSICALSTUDIES
-society-for-ethnomusicology,Society for Ethnomusicology,SOCIETYFORETHNOMUSICOLOGY
-society-for-neuroscience,Society for Neuroscience,SOCIETYFORNEUROSCIENCE
-society-for-research-in-child-development,Society for Research in Child Development,SOCIETYFORRESEARCHINCHILDDEVELOPMENT
 soda,Symposium Discrete Algorithms,SYMPOSIUMDISCRETEALGORITHMS
 soda,SODA,SODA
-softcomm,SOFTCOMM,SOFTCOMM
-soil-biology-biochemistry,Soil Biology Biochemistry,SOILBIOLOGYBIOCHEMISTRY
-soil-science-society,Soil Science Society,SOILSCIENCESOCIETY
-somet,SoMeT,SOMET
 sosp,Symposium on Operating Systems Principles,SYMPOSIUMONOPERATINGSYSTEMSPRINCIPLES
 sosp,SOSP,SOSP
 soups,SOUPS,SOUPS
 spaa,SPAA,SPAA
-space-law-conference,Space Law Conference,SPACELAWCONFERENCE
-spds,SPDS,SPDS
-spec,SPEC,SPEC
-speculum,Speculum,SPECULUM
-spice,SPICE,SPICE
-spicis,SPICIS,SPICIS
-spire,SPIRE,SPIRE
-spm,SPM,SPM
-spsp,SPSP,SPSP
-sqc,SQC,SQC
-sqm,SQM,SQM
-srcld,SRCLD,SRCLD
 srds,SRDS,SRDS
-sreis,SREIS,SREIS
-srig-et,SRIG-ET,SRIGET
-ssc,SSC,SSC
-ssdbm,SSDBM,SSDBM
 sse,SSE,SSE
-ssgrr,SSGRR,SSGRR
-sspr,SSPR,SSPR
-ssr,SSR,SSR
-sss,SSS,SSS
-sssr,SSSR,SSSR
-sst,SST,SST
-sstd,SSTD,SSTD
-stacs,STACS,STACS
-stanford-law-review,Stanford Law Review,STANFORDLAWREVIEW
-step,STEP,STEP
-stm,STM,STM
 stoc,Symposium Theory Computing,SYMPOSIUMTHEORYCOMPUTING
 stoc,STOC,STOC
-strategic-management-journal,Strategic Management Journal,STRATEGICMANAGEMENTJOURNAL
-strings-conference,Strings Conference,STRINGSCONFERENCE
-studies-in-higher-education,Studies in Higher Education,STUDIESINHIGHEREDUCATION
-super,SUPER,SUPER
-supply-chain-management-conf,Supply Chain Management Conf,SUPPLYCHAINMANAGEMENTCONF
-supply-chain-management-review,Supply Chain Management Review,SUPPLYCHAINMANAGEMENTREVIEW
-swat,SWAT,SWAT
-swdc,SWDC,SWDC
-systor,SYSTOR,SYSTOR
-tableaux,TABLEAUX,TABLEAUX
-tacas,TACAS,TACAS
 tacl,TACL,TACL
-tagc,TAGC,TAGC
-takma,TAKMA,TAKMA
-tark,TARK,TARK
-tase,TASE,TASE
 tcc,TCC,TCC
-te,TE,TE
-teaching-and-teacher-education,Teaching and Teacher Education,TEACHINGANDTEACHEREDUCATION
-tencon,TENCON,TENCON
-texas-law-review,Texas Law Review,TEXASLAWREVIEW
-theatre-journal,Theatre Journal,THEATREJOURNAL
-tidse,TIDSE,TIDSE
 tifs,TIFS,TIFS
-time,TIME,TIME
 tkde,TKDE,TKDE
 tnnls,TNNLS,TNNLS
 toc,ToC,TOC
@@ -1629,113 +331,32 @@ tods,TODS,TODS
 tog,TOG,TOG
 tois,TOIS,TOIS
 ton,ToN,TON
-tools,TOOLS,TOOLS
 toplas,TOPLAS,TOPLAS
 tops,TOPS,TOPS
 tosem,TOSEM,TOSEM
 tpami,TPAMI,TPAMI
-transport-reviews,Transport Reviews,TRANSPORTREVIEWS
-transportation-research-forum,Transportation Research Forum,TRANSPORTATIONRESEARCHFORUM
-transportation-science,Transportation Science,TRANSPORTATIONSCIENCE
-trb,TRB,TRB
-trec,TREC,TREC
-trends-cell-biol,Trends Cell Biol,TRENDSCELLBIOL
-trends-ecol-evol,Trends Ecol Evol,TRENDSECOLEVOL
-trends-food-sci-tech,Trends Food Sci Tech,TRENDSFOODSCITECH
-trends-genetics,Trends Genetics,TRENDSGENETICS
-tri-society,Tri-Society,TRISOCIETY
 trustcom,TrustCom,TRUSTCOM
 tse,TSE,TSE
 tvcg,TVCG,TVCG
-u-chicago-law-review,U Chicago Law Review,UCHICAGOLAWREVIEW
 uai,UAI,UAI
-ubicomp,UbiComp,UBICOMP
-ubicomp-iswc,UbiComp/ISWC,UBICOMPISWC
-ucea,UCEA,UCEA
 uic,UIC,UIC
 uist,User Interface Software Technology,USERINTERFACESOFTWARETECHNOLOGY
 uist,UIST,UIST
-ukais,UKAIS,UKAIS
-ukss,UKSS,UKSS
-um,UM,UM
-umc,UMC,UMC
-uml,UML,UML
-un-science-summit,UN Science Summit,UNSCIENCESUMMIT
-unesco-education,UNESCO Education,UNESCOEDUCATION
-usenix,USENIX,USENIX
 usenix-security,USENIX Security Symposium,USENIXSECURITYSYMPOSIUM
 usenix-security,USENIX Security,USENIXSECURITY
-usits,USITS,USITS
-vapp,VAPP,VAPP
-vcip,VCIP,VCIP
-vdb,VDB,VDB
-vdbs,VDbS,VDBS
-vdea,VDEA,VDEA
 vee,VEE,VEE
-viip,VIIP,VIIP
-vinci,VINCI,VINCI
-vip,VIP,VIP
-virginia-law-review,Virginia Law Review,VIRGINIALAWREVIEW
-vis,VIS,VIS
-visual,VISUAL,VISUAL
-vl-hcc,VL/HCC,VLHCC
 vldb,Very Large Data Bases,VERYLARGEDATABASES
 vldb,International Conference Very Large Databases,INTERNATIONALCONFERENCEVERYLARGEDATABASES
 vldb,VLDB,VLDB
 vldbj,VLDBJ,VLDBJ
-vlfm,VLFM,VLFM
-vlsi,VLSI,VLSI
 vmcai,VMCAI,VMCAI
-vtc,VTC,VTC
-wabi,WABI,WABI
 wacv,Winter Conference Applications Computer Vision,WINTERCONFERENCEAPPLICATIONSCOMPUTERVISION
 wacv,WACV,WACV
-wads,WADS,WADS
-wae,WAE,WAE
-wais,WAIS,WAIS
-wasa,WASA,WASA
-water-resources-research,Water Resources Research,WATERRESOURCESRESEARCH
-wces,WCES,WCES
-wcn,WCN,WCN
 wcnc,WCNC,WCNC
-wcnn,WCNN,WCNN
-wcre,WCRE,WCRE
-wcss,WCSS,WCSS
-wcw,WCW,WCW
-wdag,WDAG,WDAG
-wg,WG,WG
-wi,WI,WI
-wicon,WiCON,WICON
-wicsa,WICSA,WICSA
-wiley-interdisciplinary-reviews,Wiley Interdisciplinary Reviews,WILEYINTERDISCIPLINARYREVIEWS
-wine,WINE,WINE
-wiopt,WiOpt,WIOPT
-wisa,WISA,WISA
-wise,WISE,WISE
 wisec,WiSec,WISEC
-wollic,WoLLIC,WOLLIC
-words,WORDS,WORDS
-world-agrifood-innovation,World Agrifood Innovation,WORLDAGRIFOODINNOVATION
-world-biodiversity-forum,World Biodiversity Forum,WORLDBIODIVERSITYFORUM
-world-climate-research-programme,World Climate Research Programme,WORLDCLIMATERESEARCHPROGRAMME
-world-conference-research-infrastructures,World Conference Research Infrastructures,WORLDCONFERENCERESEARCHINFRASTRUCTURES
-world-congress-sociology-education,World Congress Sociology Education,WORLDCONGRESSSOCIOLOGYEDUCATION
-world-economic-forum,World Economic Forum,WORLDECONOMICFORUM
-world-engineering-conference,World Engineering Conference,WORLDENGINEERINGCONFERENCE
-world-food-congress,World Food Congress,WORLDFOODCONGRESS
-world-humanities-conference,World Humanities Conference,WORLDHUMANITIESCONFERENCE
-world-knowledge-forum,World Knowledge Forum,WORLDKNOWLEDGEFORUM
-world-logistics-summit,World Logistics Summit,WORLDLOGISTICSSUMMIT
-world-politics,World Politics,WORLDPOLITICS
-world-science-conference,World Science Conference,WORLDSCIENCECONFERENCE
-world-science-forum,World Science Forum,WORLDSCIENCEFORUM
 wowmom,WoWMoM,WOWMOM
-wphol,WPHOL,WPHOL
-wsc,WSC,WSC
 wsdm,Web Search Data Mining,WEBSEARCHDATAMINING
 wsdm,WSDM,WSDM
-wto-public-forum,WTO Public Forum,WTOPUBLICFORUM
 www,The Web Conference,THEWEBCONFERENCE
 www,World Wide Web Conference,WORLDWIDEWEBCONFERENCE
 www,WWW,WWW
-yale-law-journal,Yale Law Journal,YALELAWJOURNAL

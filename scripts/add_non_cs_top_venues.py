@@ -1,4 +1,14 @@
-"""Add top 20 conferences + top 20 journals per non-CS domain to conferences_database.csv."""
+"""Add top 20 conferences + top 20 journals per non-CS domain to conferences_database.csv.
+
+DEPRECATED: Rexive scope is CS/ECE only. This script must not be run.
+Run `python scripts/prune_non_cs_ece.py --dry-run` to audit the current catalog.
+"""
+import sys
+print("ERROR: add_non_cs_top_venues.py is deprecated. Rexive scope is CS/ECE only.")
+print("This script would introduce non-CS venues that prune_non_cs_ece.py removes.")
+sys.exit(1)
+
+# --- archived code below (do not execute) ---
 
 from __future__ import annotations
 

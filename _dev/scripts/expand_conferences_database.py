@@ -14,7 +14,8 @@ try:
 except ImportError:
     raise SystemExit("PyYAML required: pip install pyyaml")
 
-ROOT = Path(__file__).resolve().parents[1]
+from _paths import REPO_ROOT, DEV_ROOT
+ROOT = DEV_ROOT
 CSV_PATH = ROOT / "conferences_database.csv"
 GLOBAL_DATA_PATH = ROOT / "scripts" / "data" / "global_field_venues.csv"
 

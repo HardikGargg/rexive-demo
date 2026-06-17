@@ -16,12 +16,14 @@ import time
 import uuid
 from datetime import datetime
 from pathlib import Path
+
+from _paths import REPO_ROOT
 from dotenv import load_dotenv
 from sentence_transformers import SentenceTransformer
 from supabase import create_client
 
 load_dotenv()
-load_dotenv(Path(__file__).resolve().parent.parent / "server" / ".env")
+load_dotenv(REPO_ROOT / "server" / ".env")
 
 SUPABASE_URL = os.environ["SUPABASE_URL"]
 SUPABASE_KEY = os.environ["SUPABASE_SERVICE_KEY"]

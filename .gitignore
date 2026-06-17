@@ -85,9 +85,10 @@ desktop.ini
 .next/
 
 # =============================================================================
-# Local data dumps you don't want on GitHub
+# Local dev / ops (_dev/) — large or regenerated artifacts
 # =============================================================================
-# Uncomment if these CSVs get large or are regenerated:
-# conferences_database.csv
-# conferences_database.legacy.csv
-# data/
+_dev/scripts/.venv/
+_dev/archive-Resxive/
+# Uncomment if CSVs get large:
+# _dev/conferences_database.csv
+# _dev/conferences_database.legacy.csv

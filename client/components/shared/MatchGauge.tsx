@@ -42,8 +42,8 @@ export const MatchGauge: React.FC<MatchGaugeProps> = ({
         />
       </div>
       {showPercent && (
-        <span className={`text-[9px] font-bold tabular-nums ${config.text}`}>
-          {pct}%
+        <span className={`text-[9px] font-bold uppercase tracking-widest ${config.text}`}>
+          {tier}
         </span>
       )}
     </div>
@@ -65,7 +65,7 @@ export const MatchChip: React.FC<{ similarity: number }> = ({ similarity }) => {
       {tier === 'excellent' && (
         <span className="w-1.5 h-1.5 rounded-full bg-[#006a61] animate-pulse" />
       )}
-      {pct}% match
+      {tier} match
     </span>
   );
 };

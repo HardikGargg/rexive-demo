@@ -1,5 +1,5 @@
 import React, { useState, useEffect, useCallback } from 'react';
-import { useNavigate } from 'react-router-dom';
+import { useNavigate, Link } from 'react-router-dom';
 import { fetchFollowedVenues, toggleFollowVenue } from '../../services/venueService';
 import type { Venue } from '../../types';
 
@@ -52,7 +52,7 @@ const VenueRow: React.FC<{
 
   return (
     <div
-      className="group/row flex items-center justify-between gap-2 px-2 py-1.5 rounded-lg cursor-pointer hover:bg-slate-50 dark:hover:bg-neutral-800/50 transition-colors"
+      className="group/row flex items-center justify-between gap-2 px-2 py-1.5 rounded-lg cursor-pointer hover:bg-white/5 transition-colors"
       onClick={() => onVenueClick(venue.id)}
       onMouseEnter={() => setHovered(true)}
       onMouseLeave={() => setHovered(false)}
@@ -60,7 +60,7 @@ const VenueRow: React.FC<{
       <div className="flex items-center gap-2 min-w-0">
         <span className={`w-1.5 h-1.5 rounded-full flex-shrink-0 ${venue.type === 'conference' ? 'bg-violet-500' : 'bg-sky-500'}`} />
         <div className="flex items-center gap-1.5 min-w-0">
-          <span className="text-[12px] font-bold text-slate-700 dark:text-slate-300 truncate">{venue.acronym}</span>
+          <span className="text-[12px] font-bold text-slate-200 truncate">{venue.acronym}</span>
           {venue.has_new_papers && (
             <span className="text-[8px] font-black bg-violet-600 text-white px-1 py-0.5 rounded uppercase tracking-widest flex-shrink-0">NEW</span>
           )}
@@ -124,8 +124,9 @@ const ArchiveSection: React.FC<ArchiveSectionProps> = ({ dbUserId, onVenueClick 
     }
   };
 
-  const conferences = venues.filter(v => v.type === 'conference');
-  const journals    = venues.filter(v => v.type === 'journal');
+  const displayVenues = venues.slice(0, 3);
+  const conferences = displayVenues.filter(v => v.type === 'conference');
+  const journals    = displayVenues.filter(v => v.type === 'journal');
 
   if (!dbUserId) return null;
 
@@ -180,6 +181,13 @@ const ArchiveSection: React.FC<ArchiveSectionProps> = ({ dbUserId, onVenueClick 
                     <VenueRow key={v.id} venue={v} onVenueClick={onVenueClick} onUnfollow={handleUnfollow} />
                   ))}
                 </div>
+              </div>
+            )}
+            {venues.length > 3 && (
+              <div className="px-2 pt-2">
+                <Link to="/followed-venues" className="block text-center text-[10px] font-bold text-violet-500 hover:text-violet-700 bg-violet-50 dark:bg-violet-900/20 py-1.5 rounded-lg uppercase tracking-widest transition-colors">
+                  View All ({venues.length})
+                </Link>
               </div>
             )}
           </div>

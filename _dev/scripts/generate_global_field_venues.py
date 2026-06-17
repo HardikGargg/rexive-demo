@@ -15,7 +15,8 @@ from __future__ import annotations
 import csv
 from pathlib import Path
 
-ROOT = Path(__file__).resolve().parents[1]
+from _paths import REPO_ROOT, DEV_ROOT
+ROOT = DEV_ROOT
 OUT = ROOT / "scripts" / "data" / "global_field_venues.csv"
 
 # (acronym, title, link, category, rank, kind)

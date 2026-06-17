@@ -54,46 +54,8 @@ async def for_you(
     has_labels = user_id is not None and _user_has_labels(user_id)
 
     if not vector and not has_labels:
-        # Fall back to featured items if no profile vector and no labels
-        fellowships = (
-            _supabase.table("fellowships")
-            .select("id,name,category,funder,deadline,rolling_deadline,website,featured,domain")
-            .eq("featured", True)
-            .limit(8)
-            .execute()
-        )
-        venues = (
-            _supabase.table("venues")
-            .select("id,type,acronym,full_name,field,core_rank,website,domain")
-            .limit(8)
-            .execute()
-        )
-        items = []
-        for f in (fellowships.data or []):
-            items.append({
-                "item_type": "fellowship",
-                "item_id":   f["id"],
-                "title":     f["name"],
-                "subtitle":  f.get("funder", ""),
-                "similarity": 0.0,
-                "label_score": 0.0,
-                "deadline":  f.get("deadline"),
-                "url":       f.get("website", ""),
-                "meta":      {"category": f.get("category"), "domain": f.get("domain")},
-            })
-        for v in (venues.data or []):
-            items.append({
-                "item_type": f"venue_{v['type']}",
-                "item_id":   v["id"],
-                "title":     v["acronym"],
-                "subtitle":  v.get("full_name", ""),
-                "similarity": 0.0,
-                "label_score": 0.0,
-                "deadline":  None,
-                "url":       v.get("website", ""),
-                "meta":      {"tier": v.get("core_rank"), "field": v.get("field"), "domain": v.get("domain")},
-            })
-        return items
+        # Fall back to top-tier A* venues + featured fellowships
+        return _fallback_top_items()
 
     # Prefer hybrid ranking when user has taxonomy labels
     if has_labels:
@@ -121,7 +83,91 @@ async def for_you(
         except Exception:
             return []
 
-    return []
+    # Final fallback — return top-tier items even without a vector
+    return _fallback_top_items()
+
+
+def _enrich_venue_deadlines(venue_ids: list[str]) -> dict[str, str | None]:
+    """Look up the next upcoming deadline for a list of venue IDs."""
+    deadlines: dict[str, str | None] = {}
+    if not venue_ids:
+        return deadlines
+    try:
+        from datetime import date
+        today = date.today().isoformat()
+        events_res = (
+            _supabase.table("venue_events")
+            .select("venue_id,submission_deadline")
+            .in_("venue_id", venue_ids)
+            .gte("submission_deadline", today)
+            .order("submission_deadline")
+            .execute()
+        )
+        seen: set[str] = set()
+        for ev in (events_res.data or []):
+            vid = str(ev["venue_id"])
+            if vid not in seen:
+                deadlines[vid] = ev.get("submission_deadline")
+                seen.add(vid)
+    except Exception:
+        pass
+    return deadlines
+
+
+def _fallback_top_items() -> list[dict]:
+    """Return top-tier A*/A venues + featured fellowships when no personalisation is available."""
+    # Top-tier CS/ECE venues (A* first, then A)
+    venues = (
+        _supabase.table("venues")
+        .select("id,type,acronym,full_name,field,core_rank,website,domain")
+        .in_("core_rank", ["A*", "A"])
+        .in_("domain", ["cs", "ece"])
+        .limit(16)
+        .execute()
+    )
+    venue_rows = venues.data or []
+    # Sort A* before A
+    venue_rows.sort(key=lambda v: (0 if v.get("core_rank") == "A*" else 1))
+
+    venue_ids = [str(v["id"]) for v in venue_rows]
+    deadlines = _enrich_venue_deadlines(venue_ids)
+
+    # Featured fellowships
+    fellowships = (
+        _supabase.table("fellowships")
+        .select("id,name,category,funder,deadline,rolling_deadline,website,featured,domain")
+        .eq("featured", True)
+        .limit(10)
+        .execute()
+    )
+
+    items: list[dict] = []
+    for v in venue_rows:
+        vid = str(v["id"])
+        items.append({
+            "item_type": f"venue_{v['type']}",
+            "item_id":   vid,
+            "title":     v["acronym"],
+            "subtitle":  v.get("full_name", ""),
+            "similarity": 0.0,
+            "label_score": 0.0,
+            "deadline":  deadlines.get(vid),
+            "url":       v.get("website", ""),
+            "meta":      {"tier": v.get("core_rank"), "field": v.get("field"), "domain": v.get("domain")},
+        })
+    for f in (fellowships.data or []):
+        items.append({
+            "item_type": "fellowship",
+            "item_id":   f["id"],
+            "title":     f["name"],
+            "subtitle":  f.get("funder", ""),
+            "similarity": 0.0,
+            "label_score": 0.0,
+            "deadline":  f.get("deadline"),
+            "url":       f.get("website", ""),
+            "meta":      {"category": f.get("category"), "domain": f.get("domain")},
+        })
+    return items
 
 
 @router.get("/venues")
@@ -133,7 +179,29 @@ async def recommended_venues(
     """Return venues ranked by similarity to the user's research profile."""
     vector = _get_user_vector(firebase_uid)
     if not vector:
-        return []
+        # Return top CS/ECE A* venues as fallback
+        venues = (
+            _supabase.table("venues")
+            .select("id,type,acronym,full_name,field,core_rank,website")
+            .in_("core_rank", ["A*", "A"])
+            .in_("domain", ["cs", "ece"])
+            .limit(limit)
+            .execute()
+        )
+        venue_rows = venues.data or []
+        venue_rows.sort(key=lambda v: (0 if v.get("core_rank") == "A*" else 1))
+        venue_ids = [str(v["id"]) for v in venue_rows]
+        deadlines = _enrich_venue_deadlines(venue_ids)
+        return [{
+            "item_type": f"venue_{v.get('type', 'conference')}",
+            "item_id":   str(v["id"]),
+            "title":     v.get("acronym", ""),
+            "subtitle":  v.get("full_name", ""),
+            "similarity": 0.0,
+            "deadline":  deadlines.get(str(v["id"])),
+            "url":       v.get("website", ""),
+            "meta":      {"tier": v.get("core_rank"), "field": v.get("field")},
+        } for v in venue_rows]
 
     try:
         result = _supabase.rpc("match_venues", {
@@ -145,29 +213,8 @@ async def recommended_venues(
     except Exception:
         return []
 
-    # Enrich with next upcoming deadline
     venue_ids = [str(r["id"]) for r in rows]
-    deadlines: dict[str, str | None] = {}
-    if venue_ids:
-        try:
-            from datetime import date
-            today = date.today().isoformat()
-            events_res = (
-                _supabase.table("venue_events")
-                .select("venue_id,submission_deadline")
-                .in_("venue_id", venue_ids)
-                .gte("submission_deadline", today)
-                .order("submission_deadline")
-                .execute()
-            )
-            seen: set[str] = set()
-            for ev in (events_res.data or []):
-                vid = str(ev["venue_id"])
-                if vid not in seen:
-                    deadlines[vid] = ev.get("submission_deadline")
-                    seen.add(vid)
-        except Exception:
-            pass
+    deadlines = _enrich_venue_deadlines(venue_ids)
 
     items = []
     for r in rows:
@@ -195,7 +242,24 @@ async def recommended_fellowships(
     """Return fellowships ranked by similarity to the user's research profile."""
     vector = _get_user_vector(firebase_uid)
     if not vector:
-        return []
+        # Return featured fellowships as fallback
+        fellowships = (
+            _supabase.table("fellowships")
+            .select("id,name,category,funder,deadline,rolling_deadline,website,featured,domain")
+            .eq("featured", True)
+            .limit(limit)
+            .execute()
+        )
+        return [{
+            "item_type": "fellowship",
+            "item_id":   f["id"],
+            "title":     f["name"],
+            "subtitle":  f.get("funder", ""),
+            "similarity": 0.0,
+            "deadline":  f.get("deadline"),
+            "url":       f.get("website", ""),
+            "meta":      {"category": f.get("category"), "domain": f.get("domain")},
+        } for f in (fellowships.data or [])]
 
     try:
         result = _supabase.rpc("match_fellowships", {

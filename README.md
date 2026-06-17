@@ -1,6 +1,6 @@
 # Rexive
 
-**Research discovery platform** — personalized fellowships, grants, venues, and conferences based on your research profile.
+**Research discovery platform** — personalized fellowships, grants, venues, and conferences for **CS/ECE** researchers.
 
 ## Stack
 
@@ -18,39 +18,24 @@
 ## Quick Start
 
 > **Use a fresh Supabase project** — do not reuse the ResNet database.  
-> Full step-by-step: [`supabase/FRESH_DATABASE_SETUP.md`](supabase/FRESH_DATABASE_SETUP.md)
+> Full step-by-step: [`_dev/FRESH_DATABASE_SETUP.md`](_dev/FRESH_DATABASE_SETUP.md)  
+> Production rollout: [`_dev/docs/backend-production-readiness-plan.md`](_dev/docs/backend-production-readiness-plan.md)
 
-### 1. Supabase — new project + migrations
+### 1. Supabase — migrations
 
-1. Create a **new** project at [supabase.com/dashboard](https://supabase.com/dashboard)
-2. In the SQL editor, run each file in `supabase/migrations/` **in order**:
+Run each file in `supabase/migrations/` **in order** (001 through 015). See the full table in [`_dev/FRESH_DATABASE_SETUP.md`](_dev/FRESH_DATABASE_SETUP.md).
 
-| Order | File |
-|-------|------|
-| 1 | `001_core_users_profile.sql` |
-| 2 | `002_venues_base.sql` |
-| 3 | `003_venues_v2_schema.sql` |
-| 4 | `004_venues_v2_seed.sql` |
-| 5 | `005_fellowships.sql` |
-| 6 | `006_vector_rpcs.sql` |
-| 7 | `007_notifications_reminders.sql` |
-
-After importing fellowships (step 5 below), also run `008_post_import_indexes.sql`.
-
-### 2. Firebase — setup
+### 2. Firebase
 
 1. Create a Firebase project at [console.firebase.google.com](https://console.firebase.google.com)
-2. Enable **Google** sign-in under Authentication → Sign-in method
-3. Add `localhost` and your production domain to authorized domains
-4. Download the Admin SDK JSON key (`Project Settings → Service Accounts → Generate new private key`)
-5. Save as `server/firebase-admin.json`
+2. Enable **Google** sign-in
+3. Download Admin SDK JSON → `server/firebase-admin.json`
 
 ### 3. Server
 
 ```bash
 cd server
-cp .env.example .env
-# Fill in SUPABASE_URL, SUPABASE_SERVICE_KEY, FIREBASE_PROJECT_ID, CRON_SECRET
+cp .env.example .env   # fill all vars — see Environment Variables below
 pip install -r requirements.txt
 python main.py
 ```
@@ -60,21 +45,23 @@ python main.py
 ```bash
 cd client
 cp .env.example .env
-# Fill in all VITE_* variables from Firebase console + Supabase dashboard
 npm install
 npm run dev
 ```
 
-### 5. Import fellowships + venue embeddings
+### 5. Bootstrap data (venues + fellowships)
 
 ```bash
-cd scripts
-# Copy fellowships.csv from the ResNet project (or your enriched export)
-python import-fellowships.py --csv "H:/SEM4/DBMS/project/fellowships.csv"
-python backfill-venue-embeddings.py
-```
+# One-shot venue pipeline (~353 CS/ECE venues)
+python _dev/scripts/bootstrap_all.py
 
-Then run `008_post_import_indexes.sql` in the Supabase SQL editor.
+# Fellowships (CS/ECE only; ~162 rows after prune)
+python _dev/scripts/import-fellowships.py --csv fellowships.csv
+
+# Verify
+python _dev/scripts/verify_production.py
+python _dev/scripts/ingestion_health.py
+```
 
 ---
 
@@ -82,28 +69,25 @@ Then run `008_post_import_indexes.sql` in the Supabase SQL editor.
 
 ### Frontend → Vercel
 
-```bash
-vercel deploy
-# Set all VITE_* env vars in Vercel dashboard
-```
+Set all `VITE_*` env vars in the Vercel dashboard. `vercel.json` builds `client/`.
 
 ### API → Railway
 
-```bash
-# Push to Railway, set env vars in Railway dashboard
-# Dockerfile is in server/Dockerfile
-```
+`server/Dockerfile` pre-downloads the embedding model at build. Set all server env vars (see below).
 
-### Deadline reminder cron
+### Production crons
 
-Set up a Railway cron or Supabase Edge Function to call:
+All require header `X-Cron-Secret: <CRON_SECRET>`:
 
-```
-POST https://api.rexive.app/api/v1/cron/deadline-reminders
-X-Cron-Secret: <your CRON_SECRET>
-```
+| Schedule (UTC) | Endpoint |
+|----------------|----------|
+| 06:00 daily | `POST /api/v1/cron/refresh-venue-deadlines` |
+| 06:30 daily | `POST /api/v1/cron/ingestion-health` |
+| 09:00 daily | `POST /api/v1/cron/deadline-reminders` |
 
-Run daily at 09:00 UTC.
+Weekly (CLI): `python _dev/scripts/sync_catalog.py`, `python _dev/scripts/refresh-grants-gov.py`
+
+Operational runbook: [`_dev/docs/venue-ingestion-rollout-runbook.md`](_dev/docs/venue-ingestion-rollout-runbook.md)
 
 ---
 
@@ -111,38 +95,17 @@ Run daily at 09:00 UTC.
 
 ```
 rexive/
-├── client/                    # Vite React frontend
-│   ├── App.tsx                # Router + auth gate
-│   ├── firebase.ts            # Firebase init
-│   ├── components/
-│   │   ├── auth/              Login, OnboardingWizard
-│   │   ├── home/              ForYouHome (personalized)
-│   │   ├── venues/            VenuesBrowse, VenueDashboard, ArchiveSection
-│   │   ├── fellowships/       FellowshipsBrowse, FellowshipDetail
-│   │   ├── profile/           ProfileView, SettingsView
-│   │   ├── layout/            Sidebar, Header
-│   │   └── shared/            Spinner
-│   └── services/
-│       ├── api.ts             Base fetch + Firebase token injection
-│       ├── venueService.ts
-│       ├── fellowshipService.ts
-│       ├── discoverService.ts
-│       └── notificationService.ts
-├── server/                    # FastAPI backend
-│   ├── main.py                Auth sync + app setup
-│   ├── auth.py                Firebase Admin JWT middleware
-│   ├── venues.py              Venues CRUD + follow
-│   ├── fellowships.py         Fellowships CRUD + follow
-│   ├── discover.py            Personalized vector homepage
-│   ├── profile.py             Profile CRUD + embedding
-│   ├── notifications.py       Notifications + cron
-│   ├── embeddings.py          SentenceTransformer wrapper
-│   └── Dockerfile
-├── supabase/migrations/       SQL migrations (apply in order)
-└── scripts/
-    ├── import-fellowships.py  CSV → Supabase + embeddings
-    └── refresh-grants-gov.py  Grants.gov API refresh cron
+├── client/                 # Vite React frontend (Vercel)
+├── server/                 # FastAPI API (Railway)
+├── supabase/migrations/    # SQL 001–015
+├── vercel.json
+└── _dev/                   # Not deployed — scripts, data, docs, backups
+    ├── scripts/            # bootstrap, import, cron CLIs
+    ├── data/venues/        # offline catalog CSVs
+    └── docs/               # plans and runbooks
 ```
+
+See [`_dev/README.md`](_dev/README.md) for the full non-deploy layout.
 
 ---
 
@@ -164,11 +127,28 @@ VITE_SUPABASE_ANON_KEY=
 
 ### Server (`server/.env`)
 
+See [`server/.env.example`](server/.env.example) for the full list. Required for production:
+
 ```
 SUPABASE_URL=
 SUPABASE_SERVICE_KEY=
 FIREBASE_PROJECT_ID=
 GOOGLE_APPLICATION_CREDENTIALS=firebase-admin.json
 CRON_SECRET=
-CORS_ORIGINS=https://rexive.app,http://localhost:5173
+CORS_ORIGINS=https://rexive.app,https://www.rexive.app
+ADMIN_EMAILS=you@domain.com          # required in prod (admin API)
+GITHUB_TOKEN=                          # CCF-Deadlines API
+OPENALEX_MAILTO=you@domain.com
+REXIVE_REQUIRE_VERIFIED=true
 ```
+
+---
+
+## Key docs
+
+| Doc | Purpose |
+|-----|---------|
+| [`_dev/docs/backend-production-readiness-plan.md`](_dev/docs/backend-production-readiness-plan.md) | Master production checklist |
+| [`_dev/docs/venue-ingestion-pipeline-plan.md`](_dev/docs/venue-ingestion-pipeline-plan.md) | Trust architecture |
+| [`_dev/docs/venue-ingestion-rollout-runbook.md`](_dev/docs/venue-ingestion-rollout-runbook.md) | Operator runbook |
+| [`_dev/docs/database-cleanup-cs-ece-plan.md`](_dev/docs/database-cleanup-cs-ece-plan.md) | CS/ECE scope rules |

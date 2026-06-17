@@ -4,7 +4,7 @@ Appends to data/venues/catalog.csv without downgrading existing source_quality.
 Deduplicates on venue_key. All new rows are source_quality=curated or verified.
 
 Usage:
-  python scripts/add_domain_venues.py [--domain medicine] [--dry-run]
+  python _dev/scripts/add_domain_venues.py [--domain medicine] [--dry-run]
 """
 
 from __future__ import annotations
@@ -14,7 +14,8 @@ import csv
 import re
 from pathlib import Path
 
-ROOT = Path(__file__).resolve().parents[1]
+from _paths import REPO_ROOT, DEV_ROOT
+ROOT = DEV_ROOT
 CATALOG_PATH = ROOT / "data" / "venues" / "catalog.csv"
 LOG_PATH = ROOT / "data" / "venues" / "enrichment_log.csv"
 

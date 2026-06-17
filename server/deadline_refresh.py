@@ -28,6 +28,8 @@ from __future__ import annotations
 import os
 import re
 import time
+import io
+import zipfile
 from collections import defaultdict
 from dataclasses import dataclass, field
 from datetime import datetime, timedelta, timezone
@@ -260,9 +262,86 @@ def resolve_venue(
 
 
 # ── Source fetchers ───────────────────────────────────────────────────────────
+def _load_ccf_items_from_zip() -> list[dict]:
+    """Download ccf-deadlines repo zip once (fast; no per-file GitHub API calls)."""
+    if yaml is None:
+        return []
+    zip_url = "https://codeload.github.com/ccfddl/ccf-deadlines/zip/refs/heads/main"
+    try:
+        with _client() as client:
+            resp = client.get(zip_url, timeout=120)
+            if resp.status_code != 200:
+                return []
+    except Exception:
+        return []
+
+    items: list[dict] = []
+    try:
+        with zipfile.ZipFile(io.BytesIO(resp.content)) as zf:
+            for name in zf.namelist():
+                if not (name.endswith(".yml") or name.endswith(".yaml")):
+                    continue
+                if "/conference/" not in name:
+                    continue
+                try:
+                    parsed = yaml.safe_load(zf.read(name).decode("utf-8", errors="replace")) or []
+                except Exception:
+                    continue
+                if isinstance(parsed, dict):
+                    parsed = [parsed]
+                items.extend(parsed)
+    except Exception:
+        return []
+    return items
+
+
+def _ccf_items_to_candidates(
+    items: list[dict],
+    dblp_idx: dict[str, dict],
+    acr_idx: dict[str, list[dict]],
+    current_year: int,
+    stats: RefreshStats,
+) -> list[DeadlineCandidate]:
+    out: list[DeadlineCandidate] = []
+    for it in items:
+        title = (it.get("title") or "").strip()
+        dblp = (it.get("dblp") or "").strip()
+        venue, ambiguous = resolve_venue(dblp_idx, acr_idx, dblp=dblp, acronym=title)
+        if ambiguous:
+            stats.ambiguous_acronyms += 1
+            continue
+        if not venue:
+            continue
+
+        year = infer_year(it, current_year)
+        if year < current_year:
+            continue
+        dl = parse_iso_dt(it.get("deadline"))
+        if not dl:
+            continue
+
+        conf_date = parse_iso_dt(str(it.get("date"))) if it.get("date") else None
+        out.append(DeadlineCandidate(
+            venue_id=venue["id"],
+            acronym=venue["acronym"],
+            year=year,
+            submission_deadline=dl,
+            conference_date=conf_date,
+            location=(it.get("place") or it.get("location") or "").strip() or None,
+            source="ccf_deadlines",
+            raw=it if isinstance(it, dict) else {"item": it},
+        ))
+    return out
+
+
 def fetch_ccf_deadlines(dblp_idx, acr_idx, current_year: int, stats: RefreshStats) -> list[DeadlineCandidate]:
     if yaml is None:
         return []
+
+    # Zip download is one request vs hundreds of GitHub API calls (critical without GITHUB_TOKEN).
+    zip_items = _load_ccf_items_from_zip()
+    if len(zip_items) >= 100:
+        return _ccf_items_to_candidates(zip_items, dblp_idx, acr_idx, current_year, stats)
 
     out: list[DeadlineCandidate] = []
     with _client() as client:
@@ -329,6 +408,8 @@ def fetch_ccf_deadlines(dblp_idx, acr_idx, current_year: int, stats: RefreshStat
                         source="ccf_deadlines",
                         raw=it if isinstance(it, dict) else {"item": it},
                     ))
+    if not out and zip_items:
+        return _ccf_items_to_candidates(zip_items, dblp_idx, acr_idx, current_year, stats)
     return out
 
 

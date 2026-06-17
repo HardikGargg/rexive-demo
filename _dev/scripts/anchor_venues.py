@@ -18,7 +18,7 @@ Classification per venue:
   unanchored         no usable match
 
 Usage:
-  python scripts/anchor_venues.py [--dry-run] [--limit N] [--domain cs]
+  python _dev/scripts/anchor_venues.py [--dry-run] [--limit N] [--domain cs]
                                   [--type journal|conference] [--force]
                                   [--mailto you@example.com] [--sleep 1.0]
 
@@ -43,8 +43,9 @@ from typing import Any, Optional
 from dotenv import load_dotenv
 from supabase import create_client
 
-ROOT = Path(__file__).resolve().parents[1]
-load_dotenv(ROOT / "server" / ".env")
+from _paths import REPO_ROOT, DEV_ROOT
+ROOT = DEV_ROOT
+load_dotenv(REPO_ROOT / "server" / ".env")
 load_dotenv(ROOT / ".env", override=False)
 
 SUPABASE_URL = os.environ.get("SUPABASE_URL")

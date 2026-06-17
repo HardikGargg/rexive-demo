@@ -1,21 +1,25 @@
 import React, { useState, useRef, useEffect } from 'react';
 import { useLocation } from 'react-router-dom';
+import { Menu } from 'lucide-react';
 import type { Notification } from '../../types';
 
 interface HeaderProps {
   notifications: Notification[];
   onMarkAllRead: () => void;
+  onMenuClick: () => void;
 }
 
 const TAB_LABELS: Record<string, string> = {
-  '/':            'For You',
-  '/venues':      'Venues',
-  '/fellowships': 'Fellowships',
-  '/profile':     'Profile',
-  '/settings':    'Settings',
+  '/':                'For You',
+  '/venues':          'Venues',
+  '/fellowships':     'Fellowships',
+  '/followed-venues': 'Followed Venues',
+  '/followed-grants': 'Followed Grants',
+  '/profile':         'Profile',
+  '/settings':        'Settings',
 };
 
-const Header: React.FC<HeaderProps> = ({ notifications, onMarkAllRead }) => {
+const Header: React.FC<HeaderProps> = ({ notifications, onMarkAllRead, onMenuClick }) => {
   const location = useLocation();
   const [showNotifications, setShowNotifications] = useState(false);
   const dropdownRef = useRef<HTMLDivElement>(null);
@@ -39,10 +43,21 @@ const Header: React.FC<HeaderProps> = ({ notifications, onMarkAllRead }) => {
   const unread = notifications.filter(n => !n.is_read);
 
   return (
-    <header className="sticky top-0 bg-page border-b border-slate-200/80 p-4 px-8 z-40 flex items-center justify-between">
-      <h2 className="text-[12px] font-black text-[#0b1c30] tracking-[0.25em] uppercase">
-        {label}
-      </h2>
+    <header className="sticky top-0 bg-page border-b border-slate-200/80 p-4 px-6 z-40 flex items-center justify-between">
+      <div className="flex items-center gap-3">
+        {/* Hamburger — mobile only */}
+        <button
+          onClick={onMenuClick}
+          className="md:hidden p-2 rounded-lg text-slate-500 hover:text-[#0b1c30] hover:bg-slate-100 transition-colors"
+          aria-label="Open menu"
+        >
+          <Menu className="w-5 h-5" />
+        </button>
+
+        <h2 className="text-[12px] font-black text-[#0b1c30] tracking-[0.25em] uppercase">
+          {label}
+        </h2>
+      </div>
 
       <div className="flex items-center space-x-4">
         <div ref={dropdownRef} className="relative">
@@ -61,7 +76,7 @@ const Header: React.FC<HeaderProps> = ({ notifications, onMarkAllRead }) => {
           </button>
 
           {showNotifications && (
-            <div className="absolute right-0 mt-4 w-80 bg-white border border-[#c6c6cd] shadow-2xl rounded-lg overflow-hidden animate-rx">
+            <div className="absolute right-0 mt-4 w-80 max-w-[calc(100vw-2rem)] bg-white border border-[#c6c6cd] shadow-2xl rounded-lg overflow-hidden animate-rx">
               <div className="p-4 border-b border-slate-100 bg-page/80 flex justify-between items-center">
                 <span className="text-[10px] font-black uppercase tracking-widest text-[#0b1c30]">Notifications</span>
                 <button onClick={onMarkAllRead} className="text-[9px] font-bold text-[#006a61] hover:underline">

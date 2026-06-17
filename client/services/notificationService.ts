@@ -31,6 +31,6 @@ export const subscribeToNotifications = (
       schema: 'public',
       table: 'notification',
       filter: `user_id=eq.${userId}`,
-    }, (payload) => onNew(payload.new as Notification))
+    }, (payload: any) => onNew(payload.new as Notification))
     .subscribe();
 };

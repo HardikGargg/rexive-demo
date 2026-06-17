@@ -13,7 +13,8 @@ import csv
 import re
 from pathlib import Path
 
-ROOT = Path(__file__).resolve().parents[1]
+from _paths import REPO_ROOT, DEV_ROOT
+ROOT = DEV_ROOT
 CATALOG_PATH = ROOT / "data" / "venues" / "catalog.csv"
 ALIASES_PATH = ROOT / "data" / "venues" / "aliases.csv"
 

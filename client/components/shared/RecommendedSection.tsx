@@ -2,8 +2,7 @@ import React from 'react';
 import { useNavigate } from 'react-router-dom';
 import type { DiscoverItem } from '../../types';
 import { getMatchReason } from '../../types';
-import { MatchChip, MatchGauge } from './MatchGauge';
-import { CategoryBadge } from '../fellowships/FellowshipsBrowse';
+import { MatchGauge } from './MatchGauge';
 
 // ─── Individual Discover card ──────────────────────────────────────────────────
 export const DiscoverCard: React.FC<{ item: DiscoverItem; compact?: boolean }> = ({
@@ -28,7 +27,7 @@ export const DiscoverCard: React.FC<{ item: DiscoverItem; compact?: boolean }> =
     <div
       id={`discover-card-${item.item_id}`}
       onClick={handleClick}
-      className={`group bg-white border border-[#c6c6cd] rounded-xl cursor-pointer
+      className={`group bg-white border border-[#c6c6cd] rounded-xl cursor-pointer h-full
         hover:shadow-md hover:border-[#006a61]/60
         transition-all duration-200 flex flex-col gap-3
         ${compact ? 'p-4 min-w-[240px] max-w-[300px]' : 'p-5 min-w-[260px] max-w-[330px]'}
@@ -36,7 +35,7 @@ export const DiscoverCard: React.FC<{ item: DiscoverItem; compact?: boolean }> =
     >
       {/* Header badges */}
       <div className="flex items-center gap-1.5 flex-wrap">
-        {isVenue ? (
+        {isVenue && (
           <span className={`text-[9px] px-1.5 py-0.5 rounded font-bold uppercase tracking-widest border ${
             item.item_type === 'venue_conference'
               ? 'border-[#d3e4fe] text-[#006a61] bg-[#e5eeff]'
@@ -44,8 +43,6 @@ export const DiscoverCard: React.FC<{ item: DiscoverItem; compact?: boolean }> =
           }`}>
             {item.item_type === 'venue_conference' ? 'Conference' : 'Journal'}
           </span>
-        ) : (
-          <CategoryBadge category={(item.meta?.category as string) ?? item.subtitle} />
         )}
         {(() => {
           const tier = item.meta?.tier as string | undefined;
@@ -56,7 +53,6 @@ export const DiscoverCard: React.FC<{ item: DiscoverItem; compact?: boolean }> =
             </span>
           );
         })()}
-        <MatchChip similarity={item.similarity} />
       </div>
 
       {/* Title + subtitle */}
@@ -69,15 +65,12 @@ export const DiscoverCard: React.FC<{ item: DiscoverItem; compact?: boolean }> =
         )}
       </div>
 
-      {/* Match gauge bar */}
-      {item.similarity > 0 && (
-        <MatchGauge similarity={item.similarity} showPercent={false} />
-      )}
+
 
       {/* "Why matched" reason */}
       {reason && (
         <p className="text-[10px] text-slate-400 font-medium truncate">
-          {isVenue ? '🏛' : '🎓'} {reason}
+          {reason}
         </p>
       )}
 
@@ -88,7 +81,6 @@ export const DiscoverCard: React.FC<{ item: DiscoverItem; compact?: boolean }> =
           daysUntil < 14 ? 'bg-rose-50 text-rose-600 border border-rose-100' :
                            'bg-[#e5eeff] text-[#006a61] border border-[#d3e4fe]'
         }`}>
-          <span>{daysUntil < 0 ? '⏳' : daysUntil < 14 ? '🔥' : '📅'}</span>
           <span>
             {daysUntil < 0 ? 'Closed'
               : daysUntil < 14 ? `${daysUntil}d left`
@@ -110,7 +102,6 @@ export const DiscoverCardSkeleton: React.FC<{ compact?: boolean }> = ({ compact 
 // ─── Scrollable recommendation section ────────────────────────────────────────
 interface RecommendedSectionProps {
   title: string;
-  emoji: string;
   items: DiscoverItem[];
   loading: boolean;
   compact?: boolean;
@@ -119,7 +110,6 @@ interface RecommendedSectionProps {
 
 export const RecommendedSection: React.FC<RecommendedSectionProps> = ({
   title,
-  emoji,
   items,
   loading,
   compact = false,
@@ -130,7 +120,6 @@ export const RecommendedSection: React.FC<RecommendedSectionProps> = ({
   return (
     <section className="space-y-4">
       <div className="flex items-center gap-2">
-        <span className="text-base">{emoji}</span>
         <h3 className="text-xl font-serif font-semibold text-[#0b1c30]">
           {title}
         </h3>
@@ -149,7 +138,7 @@ export const RecommendedSection: React.FC<RecommendedSectionProps> = ({
               </div>
             ))
           : items.map(item => (
-              <div key={`${item.item_type}:${item.item_id}`} className="flex-shrink-0">
+              <div key={`${item.item_type}:${item.item_id}`} className="flex-shrink-0 h-full">
                 <DiscoverCard item={item} compact={compact} />
               </div>
             ))}

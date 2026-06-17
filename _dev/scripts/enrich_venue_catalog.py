@@ -9,7 +9,7 @@ Priority:
 Rate limiting: 1 req/s for external APIs. All changes appended to enrichment_log.csv.
 
 Usage:
-  python scripts/enrich_venue_catalog.py [--dry-run] [--only 2a|2b|2c]
+  python _dev/scripts/enrich_venue_catalog.py [--dry-run] [--only 2a|2b|2c]
 """
 
 from __future__ import annotations
@@ -30,7 +30,8 @@ _SSL_UNVERIFIED = ssl.create_default_context()
 _SSL_UNVERIFIED.check_hostname = False
 _SSL_UNVERIFIED.verify_mode = ssl.CERT_NONE
 
-ROOT = Path(__file__).resolve().parents[1]
+from _paths import REPO_ROOT, DEV_ROOT
+ROOT = DEV_ROOT
 CATALOG_PATH = ROOT / "data" / "venues" / "catalog.csv"
 LOG_PATH = ROOT / "data" / "venues" / "enrichment_log.csv"
 

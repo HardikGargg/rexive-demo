@@ -4,7 +4,7 @@ apply_migration.py  –  Apply a Supabase migration using the database's
 pg_net extension or direct psycopg2 connection.
 
 Usage:
-  python scripts/apply_migration.py supabase/migrations/015_venue_bootstrap.sql
+  python _dev/scripts/apply_migration.py supabase/migrations/015_venue_bootstrap.sql
 
 Requires the DB connection string (SUPABASE_DB_URL) in server/.env:
   SUPABASE_DB_URL=postgresql://postgres:[password]@db.[project].supabase.co:5432/postgres
@@ -18,21 +18,22 @@ import os
 import sys
 from pathlib import Path
 
-ROOT = Path(__file__).resolve().parents[1]
+from _paths import REPO_ROOT, DEV_ROOT
+ROOT = DEV_ROOT
 
 from dotenv import load_dotenv
-load_dotenv(ROOT / "server" / ".env")
+load_dotenv(REPO_ROOT / "server" / ".env")
 load_dotenv(ROOT / ".env", override=False)
 
 
 def main() -> None:
     if len(sys.argv) < 2:
-        print("Usage: python scripts/apply_migration.py <path/to/migration.sql>")
+        print("Usage: python _dev/scripts/apply_migration.py <path/to/migration.sql>")
         sys.exit(1)
 
     sql_path = Path(sys.argv[1])
     if not sql_path.exists():
-        sql_path = ROOT / sys.argv[1]
+        sql_path = REPO_ROOT / sys.argv[1]
     if not sql_path.exists():
         print(f"ERROR: {sys.argv[1]} not found")
         sys.exit(1)

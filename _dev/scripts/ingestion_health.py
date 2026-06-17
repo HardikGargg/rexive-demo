@@ -7,9 +7,9 @@ Prints a human-readable ingestion dashboard built from sync_runs and the
 quarantine/anchor backlogs, then exits non-zero when there are alerts so it can
 double as a cron health check:
 
-  python scripts/ingestion_health.py            # dashboard, exit 1 if any error alert
-  python scripts/ingestion_health.py --json     # raw JSON (for piping)
-  python scripts/ingestion_health.py --warn-exit # also exit non-zero on warnings
+  python _dev/scripts/ingestion_health.py            # dashboard, exit 1 if any error alert
+  python _dev/scripts/ingestion_health.py --json     # raw JSON (for piping)
+  python _dev/scripts/ingestion_health.py --warn-exit # also exit non-zero on warnings
 
 Shares its logic with the /cron/ingestion-health endpoint via
 server/ingestion_health.compute_health.
@@ -28,9 +28,10 @@ from pathlib import Path
 from dotenv import load_dotenv
 from supabase import create_client
 
-ROOT = Path(__file__).resolve().parents[1]
-sys.path.insert(0, str(ROOT / "server"))
-load_dotenv(ROOT / "server" / ".env")
+from _paths import REPO_ROOT, DEV_ROOT
+ROOT = DEV_ROOT
+sys.path.insert(0, str(REPO_ROOT / "server"))
+load_dotenv(REPO_ROOT / "server" / ".env")
 load_dotenv(ROOT / ".env", override=False)
 
 from ingestion_health import compute_health  # noqa: E402  (after sys.path setup)

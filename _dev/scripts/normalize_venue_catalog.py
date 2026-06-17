@@ -15,7 +15,8 @@ import re
 import shutil
 from pathlib import Path
 
-ROOT = Path(__file__).resolve().parents[1]
+from _paths import REPO_ROOT, DEV_ROOT
+ROOT = DEV_ROOT
 LEGACY_CSV = ROOT / "conferences_database.legacy.csv"
 CSV_PATH = ROOT / "conferences_database.csv"
 OUT_DIR = ROOT / "data" / "venues"

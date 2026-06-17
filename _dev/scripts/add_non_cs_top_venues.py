@@ -1,7 +1,7 @@
 """Add top 20 conferences + top 20 journals per non-CS domain to conferences_database.csv.
 
 DEPRECATED: Rexive scope is CS/ECE only. This script must not be run.
-Run `python scripts/prune_non_cs_ece.py --dry-run` to audit the current catalog.
+Run `python _dev/scripts/prune_non_cs_ece.py --dry-run` to audit the current catalog.
 """
 import sys
 print("ERROR: add_non_cs_top_venues.py is deprecated. Rexive scope is CS/ECE only.")
@@ -16,7 +16,8 @@ import csv
 import re
 from pathlib import Path
 
-ROOT = Path(__file__).resolve().parents[1]
+from _paths import REPO_ROOT, DEV_ROOT
+ROOT = DEV_ROOT
 CSV_PATH = ROOT / "conferences_database.csv"
 
 FIELDS = [

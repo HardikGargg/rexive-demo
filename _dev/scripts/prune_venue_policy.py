@@ -19,8 +19,9 @@ import yaml
 from dotenv import load_dotenv
 from supabase import create_client
 
-ROOT = Path(__file__).resolve().parents[1]
-load_dotenv(ROOT / "server" / ".env")
+from _paths import REPO_ROOT, DEV_ROOT
+ROOT = DEV_ROOT
+load_dotenv(REPO_ROOT / "server" / ".env")
 
 CATALOG = ROOT / "data" / "venues" / "catalog.csv"
 ALIASES = ROOT / "data" / "venues" / "aliases.csv"

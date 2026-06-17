@@ -18,7 +18,7 @@ Phases (each independently skippable with --skip-*):
   7  Catalog sync        (OpenAlex live metadata for verified venues)
 
 Usage:
-  python scripts/bootstrap_all.py [--dry-run]
+  python _dev/scripts/bootstrap_all.py [--dry-run]
                                   [--skip-enrich] [--skip-import]
                                   [--skip-anchor] [--skip-deadlines]
                                   [--skip-typical-month] [--skip-sync]
@@ -42,11 +42,12 @@ from datetime import datetime, timezone
 from pathlib import Path
 from typing import Optional
 
-ROOT = Path(__file__).resolve().parents[1]
+from _paths import REPO_ROOT, DEV_ROOT
+ROOT = DEV_ROOT
 
 # ── env / Supabase ─────────────────────────────────────────────────────────────
 from dotenv import load_dotenv
-load_dotenv(ROOT / "server" / ".env")
+load_dotenv(REPO_ROOT / "server" / ".env")
 load_dotenv(ROOT / ".env", override=False)
 
 import subprocess
@@ -55,7 +56,7 @@ SUPABASE_URL = os.environ.get("SUPABASE_URL")
 SUPABASE_KEY = os.environ.get("SUPABASE_SERVICE_KEY")
 
 SCRIPTS_DIR = ROOT / "scripts"
-SERVER_DIR  = ROOT / "server"
+SERVER_DIR  = REPO_ROOT / "server"
 CLEANUP_DIR = ROOT / "data" / "cleanup"
 CCF_CACHE   = CLEANUP_DIR / "ccf_deadlines_index.json"
 
@@ -74,7 +75,7 @@ def run_script(name: str, *args: str, check: bool = True) -> int:
     """Run a sibling script as a subprocess, inheriting the current environment."""
     cmd = [sys.executable, str(SCRIPTS_DIR / name)] + list(args)
     print(f"$ {' '.join(str(c) for c in cmd)}")
-    result = subprocess.run(cmd, cwd=str(ROOT), env=os.environ.copy())
+    result = subprocess.run(cmd, cwd=str(REPO_ROOT), env=os.environ.copy())
     if check and result.returncode != 0:
         print(f"ERROR: {name} exited {result.returncode}")
         sys.exit(result.returncode)
@@ -318,7 +319,7 @@ def phase_typical_month(client, dry_run: bool, token: Optional[str]) -> None:
         if "deadline_typical_month" in str(exc):
             print("  WARN: 'deadline_typical_month' column missing.")
             print("  Apply supabase/migrations/015_venue_bootstrap.sql first:")
-            print("    python scripts/apply_migration.py supabase/migrations/015_venue_bootstrap.sql")
+            print("    python _dev/scripts/apply_migration.py supabase/migrations/015_venue_bootstrap.sql")
             return
         raise
 

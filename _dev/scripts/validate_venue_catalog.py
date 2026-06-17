@@ -15,7 +15,7 @@ Checks:
   - Summary stats by domain / type / source_quality
 
 Usage:
-  python scripts/validate_venue_catalog.py [--strict]
+  python _dev/scripts/validate_venue_catalog.py [--strict]
 """
 
 from __future__ import annotations
@@ -27,7 +27,8 @@ import re
 import sys
 from pathlib import Path
 
-ROOT = Path(__file__).resolve().parents[1]
+from _paths import REPO_ROOT, DEV_ROOT
+ROOT = DEV_ROOT
 CATALOG_PATH = ROOT / "data" / "venues" / "catalog.csv"
 ALIASES_PATH = ROOT / "data" / "venues" / "aliases.csv"
 DOMAINS_PATH = ROOT / "data" / "venues" / "domains.csv"

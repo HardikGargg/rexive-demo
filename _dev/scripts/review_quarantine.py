@@ -19,11 +19,11 @@ NOTE: approving a full_name or website change can require an embedding refresh;
 this tool prints a reminder but does not recompute embeddings.
 
 Workflow:
-  python scripts/review_quarantine.py list                       # pending, newest first
-  python scripts/review_quarantine.py list --reason name_rename  # filter by reason
-  python scripts/review_quarantine.py show 42                     # full detail for one row
-  python scripts/review_quarantine.py approve --ids 42,43
-  python scripts/review_quarantine.py reject  --ids 9 --note "wrong source"
+  python _dev/scripts/review_quarantine.py list                       # pending, newest first
+  python _dev/scripts/review_quarantine.py list --reason name_rename  # filter by reason
+  python _dev/scripts/review_quarantine.py show 42                     # full detail for one row
+  python _dev/scripts/review_quarantine.py approve --ids 42,43
+  python _dev/scripts/review_quarantine.py reject  --ids 9 --note "wrong source"
 
 Requires: pip install supabase python-dotenv
 """
@@ -40,8 +40,9 @@ from typing import Optional
 from dotenv import load_dotenv
 from supabase import create_client
 
-ROOT = Path(__file__).resolve().parents[1]
-load_dotenv(ROOT / "server" / ".env")
+from _paths import REPO_ROOT, DEV_ROOT
+ROOT = DEV_ROOT
+load_dotenv(REPO_ROOT / "server" / ".env")
 load_dotenv(ROOT / ".env", override=False)
 
 SUPABASE_URL = os.environ.get("SUPABASE_URL")

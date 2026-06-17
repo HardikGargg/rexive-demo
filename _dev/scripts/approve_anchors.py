@@ -9,11 +9,11 @@ This is the ONLY script that writes external-ID anchors onto `venues` and flips
 points to at most one venue) and recording field-level provenance.
 
 Workflow:
-  1. List proposals:        python scripts/approve_anchors.py list [--status proposed_verified]
+  1. List proposals:        python _dev/scripts/approve_anchors.py list [--status proposed_verified]
   2. Auto-approve the safe tier (interactive confirm unless --yes):
-                            python scripts/approve_anchors.py approve --status proposed_verified
-  3. Approve specific rows: python scripts/approve_anchors.py approve --ids 12,15,18
-  4. Reject rows:           python scripts/approve_anchors.py reject  --ids 9,10 --note "wrong venue"
+                            python _dev/scripts/approve_anchors.py approve --status proposed_verified
+  3. Approve specific rows: python _dev/scripts/approve_anchors.py approve --ids 12,15,18
+  4. Reject rows:           python _dev/scripts/approve_anchors.py reject  --ids 9,10 --note "wrong venue"
 
 Requires: pip install supabase python-dotenv
 """
@@ -30,8 +30,9 @@ from typing import Optional
 from dotenv import load_dotenv
 from supabase import create_client
 
-ROOT = Path(__file__).resolve().parents[1]
-load_dotenv(ROOT / "server" / ".env")
+from _paths import REPO_ROOT, DEV_ROOT
+ROOT = DEV_ROOT
+load_dotenv(REPO_ROOT / "server" / ".env")
 load_dotenv(ROOT / ".env", override=False)
 
 SUPABASE_URL = os.environ.get("SUPABASE_URL")

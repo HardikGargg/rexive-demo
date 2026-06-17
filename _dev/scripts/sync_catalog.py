@@ -19,7 +19,7 @@ sync_runs row. Embeddings are NOT recomputed here; flag rename/website approvals
 for a later embedding refresh.
 
 Usage:
-  python scripts/sync_catalog.py [--dry-run] [--limit N] [--domain cs]
+  python _dev/scripts/sync_catalog.py [--dry-run] [--limit N] [--domain cs]
                                  [--mailto you@example.com] [--sleep 1.0]
 
 Requires: pip install supabase python-dotenv
@@ -43,8 +43,9 @@ from typing import Any, Optional
 from dotenv import load_dotenv
 from supabase import create_client
 
-ROOT = Path(__file__).resolve().parents[1]
-load_dotenv(ROOT / "server" / ".env")
+from _paths import REPO_ROOT, DEV_ROOT
+ROOT = DEV_ROOT
+load_dotenv(REPO_ROOT / "server" / ".env")
 load_dotenv(ROOT / ".env", override=False)
 
 SUPABASE_URL = os.environ.get("SUPABASE_URL")

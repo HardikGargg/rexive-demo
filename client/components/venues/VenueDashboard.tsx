@@ -1,10 +1,9 @@
 import React, { useState, useEffect, useCallback } from 'react';
 import { useNavigate } from 'react-router-dom';
 import {
-  fetchVenueDetail, fetchVenuePapers, fetchVenuePaperYears,
-  fetchVenueRelatedPapers, toggleFollowVenue,
+  fetchVenueDetail, toggleFollowVenue,
 } from '../../services/venueService';
-import type { Venue, VenueEvent, VenuePapersPage, VenuePaper, PaperSort } from '../../types';
+import type { Venue, VenueEvent } from '../../types';
 
 interface VenueDashboardProps {
   venueId: string;
@@ -89,30 +88,7 @@ const EventTimeline: React.FC<{ event: VenueEvent }> = ({ event }) => {
   );
 };
 
-// ─── Paper row ────────────────────────────────────────────────────────────────
-const PaperRow: React.FC<{ paper: VenuePaper }> = ({ paper }) => (
-  <div className="flex flex-col gap-1 p-4 bg-white dark:bg-neutral-900 rounded-xl border border-slate-100 dark:border-neutral-800 hover:border-slate-200 dark:hover:border-neutral-700 transition-colors">
-    <div className="flex items-start justify-between gap-3">
-      <h4 className="text-sm font-semibold text-slate-800 dark:text-slate-200 leading-snug">{paper.title}</h4>
-      <div className="flex items-center gap-2 flex-shrink-0">
-        {paper.pub_year && <span className="text-[10px] font-bold text-slate-400">{paper.pub_year}</span>}
-        {paper.pdf_link && (
-          <a href={paper.pdf_link} target="_blank" rel="noopener noreferrer"
-            onClick={e => e.stopPropagation()}
-            className="text-[9px] font-black px-2 py-1 rounded bg-violet-50 dark:bg-violet-900/20 border border-violet-100 dark:border-violet-800 text-violet-600 dark:text-violet-400 uppercase tracking-widest hover:bg-violet-100 transition-colors">
-            PDF
-          </a>
-        )}
-      </div>
-    </div>
-    {paper.abstract && (
-      <p className="text-[11px] text-slate-500 dark:text-slate-400 line-clamp-2 leading-relaxed">{paper.abstract}</p>
-    )}
-    {paper.citation_count !== null && (
-      <p className="text-[10px] text-slate-400 font-semibold">{paper.citation_count} citations</p>
-    )}
-  </div>
-);
+
 
 // ─── Main ─────────────────────────────────────────────────────────────────────
 const VenueDashboard: React.FC<VenueDashboardProps> = ({ venueId, dbUserId }) => {
@@ -121,17 +97,6 @@ const VenueDashboard: React.FC<VenueDashboardProps> = ({ venueId, dbUserId }) =>
   const [loading,       setLoading]       = useState(true);
   const [followLoading, setFollowLoading] = useState(false);
   const [followError,   setFollowError]   = useState<string | null>(null);
-  const [activeTab,     setActiveTab]     = useState<'overview' | 'papers' | 'related'>('overview');
-
-  const [papersPage,     setPapersPage]     = useState<VenuePapersPage | null>(null);
-  const [papersLoading,  setPapersLoading]  = useState(false);
-  const [yearFrom,       setYearFrom]       = useState<number | null>(null);
-  const [yearTo,         setYearTo]         = useState<number | null>(null);
-  const [paperSort,      setPaperSort]      = useState<PaperSort>('pub_date_desc');
-  const [currentPage,    setCurrentPage]    = useState(1);
-  const [availableYears, setAvailableYears] = useState<number[]>([]);
-  const [relatedPapers,  setRelatedPapers]  = useState<VenuePaper[]>([]);
-  const [relatedLoading, setRelatedLoading] = useState(false);
 
   const loadVenue = useCallback(async () => {
     setLoading(true);
@@ -143,26 +108,6 @@ const VenueDashboard: React.FC<VenueDashboardProps> = ({ venueId, dbUserId }) =>
   }, [venueId, dbUserId]);
 
   useEffect(() => { loadVenue(); }, [loadVenue]);
-  useEffect(() => { fetchVenuePaperYears(venueId).then(setAvailableYears).catch(console.error); }, [venueId]);
-
-  const loadPapers = useCallback(async () => {
-    setPapersLoading(true);
-    try {
-      const data = await fetchVenuePapers(venueId, { year_from: yearFrom, year_to: yearTo, sort: paperSort, page: currentPage, page_size: 20 });
-      setPapersPage(data);
-    } catch (e) { console.error('Papers load error:', e); }
-    finally { setPapersLoading(false); }
-  }, [venueId, yearFrom, yearTo, paperSort, currentPage]);
-
-  useEffect(() => { if (activeTab === 'papers') loadPapers(); }, [activeTab, loadPapers]);
-  useEffect(() => { setCurrentPage(1); }, [yearFrom, yearTo, paperSort]);
-
-  useEffect(() => {
-    if (activeTab === 'related' && relatedPapers.length === 0) {
-      setRelatedLoading(true);
-      fetchVenueRelatedPapers(venueId, 15).then(setRelatedPapers).catch(console.error).finally(() => setRelatedLoading(false));
-    }
-  }, [activeTab, venueId, relatedPapers.length]);
 
   const handleFollowToggle = async () => {
     if (!venue) return;
@@ -190,7 +135,6 @@ const VenueDashboard: React.FC<VenueDashboardProps> = ({ venueId, dbUserId }) =>
   );
 
   const nextEvent   = venue.next_event;
-  const papersTotal = venue.papers_total ?? 0;
   const coreColor   = venue.core_rank === 'A*' ? 'text-amber-500' : venue.core_rank === 'A' ? 'text-blue-500' : 'text-slate-500';
 
   return (
@@ -238,134 +182,50 @@ const VenueDashboard: React.FC<VenueDashboardProps> = ({ venueId, dbUserId }) =>
             {venue.core_rank && <div><p className="text-[9px] font-bold uppercase tracking-widest text-white/40">CORE Rank</p><p className={`text-lg font-black ${coreColor}`}>{venue.core_rank}</p></div>}
             {venue.ccf_tier && venue.ccf_tier !== 'N/A' && <div><p className="text-[9px] font-bold uppercase tracking-widest text-white/40">CCF Tier</p><p className="text-lg font-black text-emerald-400">CCF {venue.ccf_tier}</p></div>}
             {venue.h_index && <div><p className="text-[9px] font-bold uppercase tracking-widest text-white/40">H-Index</p><p className="text-lg font-black text-white">{venue.h_index}</p></div>}
-            {papersTotal > 0 && <div><p className="text-[9px] font-bold uppercase tracking-widest text-white/40">Papers</p><p className="text-lg font-black text-white">{papersTotal}</p></div>}
             {venue.website && <a href={venue.website} target="_blank" rel="noopener noreferrer" className="text-[10px] font-black text-white/50 hover:text-white transition-colors uppercase tracking-widest flex items-center gap-1">Website ↗</a>}
           </div>
         </div>
       </div>
 
-      {/* Tab bar */}
-      <div className="flex gap-1 bg-slate-100 dark:bg-neutral-900 p-1 rounded-xl">
-        {(['overview', 'papers', 'related'] as const).map(tab => (
-          <button key={tab} onClick={() => setActiveTab(tab)}
-            className={`flex-1 py-2 rounded-lg text-[11px] font-black uppercase tracking-widest transition-all ${activeTab === tab ? 'bg-white dark:bg-black text-black dark:text-white shadow-sm' : 'text-slate-400 hover:text-slate-600 dark:hover:text-slate-300'}`}>
-            {tab === 'overview' ? '📅 Deadlines & Info' : tab === 'papers' ? `📄 Papers${papersTotal > 0 ? ` (${papersTotal})` : ''}` : '🔗 Related'}
-          </button>
-        ))}
+      {/* Overview */}
+      <div className="space-y-6">
+        {venue.has_deadline_update && (venue.recent_updates?.length ?? 0) > 0 && (
+          <div className="bg-amber-50 dark:bg-amber-900/20 rounded-2xl border border-amber-100 dark:border-amber-800/40 p-5">
+            <div className="flex items-center gap-2 mb-3">
+              <span className="text-[10px] font-black uppercase tracking-widest text-amber-700 dark:text-amber-400">Deadline updated recently</span>
+            </div>
+            <div className="space-y-2">
+              {(venue.recent_updates ?? []).slice(0, 3).map(u => (
+                <p key={u.id} className="text-[12px] text-amber-900 dark:text-amber-200">
+                  {u.year ? `${u.year}: ` : ''}
+                  {u.field.replace(/_/g, ' ')} changed
+                  {u.new_value ? ` → ${new Date(u.new_value).toLocaleDateString('en-US', { month: 'short', day: 'numeric', year: 'numeric' })}` : ''}
+                </p>
+              ))}
+            </div>
+          </div>
+        )}
+        {nextEvent?.submission_deadline && (
+          <div className="bg-white dark:bg-neutral-900 rounded-2xl border border-slate-100 dark:border-neutral-800 p-6">
+            <div className="flex items-center gap-2 mb-4">
+              <div className="w-1.5 h-1.5 rounded-full bg-red-500 animate-pulse" />
+              <p className="text-[10px] font-black uppercase tracking-widest text-slate-400">Submission Countdown — {nextEvent.year}</p>
+            </div>
+            <CountdownTimer deadline={nextEvent.submission_deadline} />
+          </div>
+        )}
+        {nextEvent && (
+          <div className="bg-white dark:bg-neutral-900 rounded-2xl border border-slate-100 dark:border-neutral-800 p-6">
+            <p className="text-[10px] font-black uppercase tracking-widest text-slate-400 mb-5">Event Timeline — {nextEvent.year}</p>
+            <EventTimeline event={nextEvent} />
+          </div>
+        )}
+        {!nextEvent && (!venue.events || venue.events.length === 0) && (
+          <div className="text-center py-10 bg-slate-50 dark:bg-neutral-900 rounded-2xl border border-dashed border-slate-200 dark:border-neutral-800">
+            <p className="text-slate-400 text-sm">No event data available for this venue.</p>
+          </div>
+        )}
       </div>
-
-      {/* Overview tab */}
-      {activeTab === 'overview' && (
-        <div className="space-y-6">
-          {venue.has_deadline_update && (venue.recent_updates?.length ?? 0) > 0 && (
-            <div className="bg-amber-50 dark:bg-amber-900/20 rounded-2xl border border-amber-100 dark:border-amber-800/40 p-5">
-              <div className="flex items-center gap-2 mb-3">
-                <span className="text-[10px] font-black uppercase tracking-widest text-amber-700 dark:text-amber-400">Deadline updated recently</span>
-              </div>
-              <div className="space-y-2">
-                {(venue.recent_updates ?? []).slice(0, 3).map(u => (
-                  <p key={u.id} className="text-[12px] text-amber-900 dark:text-amber-200">
-                    {u.year ? `${u.year}: ` : ''}
-                    {u.field.replace(/_/g, ' ')} changed
-                    {u.new_value ? ` → ${new Date(u.new_value).toLocaleDateString('en-US', { month: 'short', day: 'numeric', year: 'numeric' })}` : ''}
-                  </p>
-                ))}
-              </div>
-            </div>
-          )}
-          {nextEvent?.submission_deadline && (
-            <div className="bg-white dark:bg-neutral-900 rounded-2xl border border-slate-100 dark:border-neutral-800 p-6">
-              <div className="flex items-center gap-2 mb-4">
-                <div className="w-1.5 h-1.5 rounded-full bg-red-500 animate-pulse" />
-                <p className="text-[10px] font-black uppercase tracking-widest text-slate-400">Submission Countdown — {nextEvent.year}</p>
-              </div>
-              <CountdownTimer deadline={nextEvent.submission_deadline} />
-            </div>
-          )}
-          {nextEvent && (
-            <div className="bg-white dark:bg-neutral-900 rounded-2xl border border-slate-100 dark:border-neutral-800 p-6">
-              <p className="text-[10px] font-black uppercase tracking-widest text-slate-400 mb-5">Event Timeline — {nextEvent.year}</p>
-              <EventTimeline event={nextEvent} />
-            </div>
-          )}
-          {!nextEvent && (!venue.events || venue.events.length === 0) && (
-            <div className="text-center py-10 bg-slate-50 dark:bg-neutral-900 rounded-2xl border border-dashed border-slate-200 dark:border-neutral-800">
-              <p className="text-slate-400 text-sm">No event data available for this venue.</p>
-            </div>
-          )}
-        </div>
-      )}
-
-      {/* Papers tab */}
-      {activeTab === 'papers' && (
-        <div className="space-y-4">
-          <div className="flex flex-wrap gap-2 items-center">
-            {availableYears.length > 0 && (
-              <>
-                <select value={yearFrom ?? ''} onChange={e => { setYearFrom(e.target.value ? Number(e.target.value) : null); setCurrentPage(1); }}
-                  className="text-[11px] font-semibold px-2.5 py-1.5 rounded-lg bg-white dark:bg-neutral-900 border border-slate-200 dark:border-neutral-700 text-slate-600 dark:text-slate-300 focus:outline-none focus:border-violet-400">
-                  <option value="">From year</option>
-                  {availableYears.map(y => <option key={y} value={y}>{y}</option>)}
-                </select>
-                <span className="text-slate-400 text-xs">–</span>
-                <select value={yearTo ?? ''} onChange={e => { setYearTo(e.target.value ? Number(e.target.value) : null); setCurrentPage(1); }}
-                  className="text-[11px] font-semibold px-2.5 py-1.5 rounded-lg bg-white dark:bg-neutral-900 border border-slate-200 dark:border-neutral-700 text-slate-600 dark:text-slate-300 focus:outline-none focus:border-violet-400">
-                  <option value="">To year</option>
-                  {availableYears.map(y => <option key={y} value={y}>{y}</option>)}
-                </select>
-                {(yearFrom || yearTo) && <button onClick={() => { setYearFrom(null); setYearTo(null); }} className="text-[10px] font-semibold text-slate-400 hover:text-slate-600">Clear</button>}
-              </>
-            )}
-            <select value={paperSort} onChange={e => { setPaperSort(e.target.value as PaperSort); setCurrentPage(1); }}
-              className="text-[11px] font-semibold px-2.5 py-1.5 rounded-lg bg-white dark:bg-neutral-900 border border-slate-200 dark:border-neutral-700 text-slate-600 dark:text-slate-300 focus:outline-none focus:border-violet-400 ml-auto">
-              <option value="pub_date_desc">Newest first</option>
-              <option value="pub_date_asc">Oldest first</option>
-              <option value="citations_desc">Most cited</option>
-            </select>
-          </div>
-
-          {papersLoading ? (
-            <div className="space-y-3">{[1,2,3].map(i => <div key={i} className="h-20 bg-slate-100 dark:bg-neutral-900 rounded-xl animate-pulse" />)}</div>
-          ) : !papersPage || papersPage.items.length === 0 ? (
-            <div className="text-center py-16 bg-slate-50 dark:bg-neutral-900 rounded-2xl border border-dashed border-slate-200 dark:border-neutral-800">
-              <p className="text-4xl mb-3">📄</p>
-              <p className="text-slate-400 text-sm font-semibold">No proceedings imported yet.</p>
-            </div>
-          ) : (
-            <>
-              <p className="text-[11px] text-slate-400 font-semibold">{papersPage.total} papers</p>
-              <div className="space-y-2">{papersPage.items.map((p, i) => <PaperRow key={p.paper_id ?? i} paper={p} />)}</div>
-              {papersPage.total > papersPage.page_size && (
-                <div className="flex items-center justify-center gap-2 pt-2">
-                  <button disabled={currentPage === 1} onClick={() => setCurrentPage(p => p - 1)} className="px-4 py-2 text-[11px] font-black uppercase tracking-widest rounded-xl border border-slate-200 dark:border-neutral-700 disabled:opacity-40 hover:border-violet-400 transition-colors">← Prev</button>
-                  <span className="text-[11px] text-slate-400 font-semibold">Page {papersPage.page} of {Math.ceil(papersPage.total / papersPage.page_size)}</span>
-                  <button disabled={!papersPage.has_more} onClick={() => setCurrentPage(p => p + 1)} className="px-4 py-2 text-[11px] font-black uppercase tracking-widest rounded-xl border border-slate-200 dark:border-neutral-700 disabled:opacity-40 hover:border-violet-400 transition-colors">Next →</button>
-                </div>
-              )}
-            </>
-          )}
-        </div>
-      )}
-
-      {/* Related tab */}
-      {activeTab === 'related' && (
-        <div className="space-y-3">
-          <div className="flex items-center gap-2 px-4 py-2.5 bg-amber-50 dark:bg-amber-900/20 border border-amber-100 dark:border-amber-800/40 rounded-xl">
-            <p className="text-[11px] text-amber-700 dark:text-amber-400">
-              Showing papers matched by topic to <strong>{venue.field}</strong> — not official proceedings.
-            </p>
-          </div>
-          {relatedLoading ? (
-            <div className="space-y-3">{[1,2,3].map(i => <div key={i} className="h-20 bg-slate-100 dark:bg-neutral-900 rounded-xl animate-pulse" />)}</div>
-          ) : relatedPapers.length === 0 ? (
-            <div className="text-center py-16 bg-slate-50 dark:bg-neutral-900 rounded-2xl border border-dashed border-slate-200 dark:border-neutral-800">
-              <p className="text-slate-400 text-sm">No related papers found for this field.</p>
-            </div>
-          ) : (
-            <div className="space-y-2">{relatedPapers.map((p, i) => <PaperRow key={p.paper_id ?? i} paper={p} />)}</div>
-          )}
-        </div>
-      )}
     </div>
   );
 };

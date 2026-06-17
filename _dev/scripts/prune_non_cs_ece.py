@@ -6,17 +6,17 @@ Computer Science (CS) or Electrical & Computer Engineering (ECE).
 
 Usage:
   # Phase A – audit only (writes CSVs to data/cleanup/, no DB writes)
-  python scripts/prune_non_cs_ece.py --dry-run
+  python _dev/scripts/prune_non_cs_ece.py --dry-run
 
   # Phase B – export backup JSON before any deletes
-  python scripts/prune_non_cs_ece.py --export backups/prune_2026-06-17/
+  python _dev/scripts/prune_non_cs_ece.py --export backups/prune_2026-06-17/
 
   # Phase C – execute DB + offline file cleanup
-  python scripts/prune_non_cs_ece.py --execute
+  python _dev/scripts/prune_non_cs_ece.py --execute
 
   # Optional entity filter
-  python scripts/prune_non_cs_ece.py --dry-run --entity venues
-  python scripts/prune_non_cs_ece.py --dry-run --entity fellowships
+  python _dev/scripts/prune_non_cs_ece.py --dry-run --entity venues
+  python _dev/scripts/prune_non_cs_ece.py --dry-run --entity fellowships
 
 Requires: pip install supabase python-dotenv
 """
@@ -40,8 +40,9 @@ from supabase import create_client
 # ---------------------------------------------------------------------------
 # Paths
 # ---------------------------------------------------------------------------
-ROOT = Path(__file__).resolve().parents[1]
-load_dotenv(ROOT / "server" / ".env")
+from _paths import REPO_ROOT, DEV_ROOT
+ROOT = DEV_ROOT
+load_dotenv(REPO_ROOT / "server" / ".env")
 load_dotenv(ROOT / ".env", override=False)
 
 CATALOG_PATH = ROOT / "data" / "venues" / "catalog.csv"
@@ -539,7 +540,7 @@ def _git_sha() -> str:
     try:
         return subprocess.check_output(
             ["git", "rev-parse", "--short", "HEAD"],
-            cwd=ROOT,
+            cwd=REPO_ROOT,
             stderr=subprocess.DEVNULL,
         ).decode().strip()
     except Exception:

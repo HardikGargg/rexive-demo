@@ -11,6 +11,8 @@ import Header from './components/layout/Header';
 import ForYouHome from './components/home/ForYouHome';
 import VenuesBrowse from './components/venues/VenuesBrowse';
 import VenueDashboard from './components/venues/VenueDashboard';
+import FollowedVenuesPage from './components/venues/FollowedVenuesPage';
+import FollowedGrantsPage from './components/fellowships/FollowedGrantsPage';
 import FellowshipsBrowse from './components/fellowships/FellowshipsBrowse';
 import FellowshipDetail from './components/fellowships/FellowshipDetail';
 import ProfileView from './components/profile/ProfileView';
@@ -38,22 +40,32 @@ const AppLayout: React.FC<{
   onSignOut: () => void;
 }> = ({ rexUser, profile, notifications, isAdmin, onMarkAllRead, onProfileUpdate, onSignOut }) => {
   const navigate = useNavigate();
+  const [sidebarOpen, setSidebarOpen] = React.useState(false);
 
   const handleVenueClick = (id: string) => navigate(`/venues/${id}`);
   const hasProfile = !!profile?.has_vector;
 
   return (
     <div className="flex min-h-screen bg-page">
-      <Sidebar dbUserId={rexUser.user_id} isAdmin={isAdmin} onVenueClick={handleVenueClick} onSignOut={onSignOut} />
-      <div className="ml-64 flex-1 flex flex-col min-h-screen bg-page">
-        <Header notifications={notifications} onMarkAllRead={onMarkAllRead} />
-        <main className="flex-1 p-8 max-w-6xl w-full mx-auto bg-page">
+      <Sidebar
+        dbUserId={rexUser.user_id}
+        isAdmin={isAdmin}
+        isOpen={sidebarOpen}
+        onClose={() => setSidebarOpen(false)}
+        onVenueClick={handleVenueClick}
+        onSignOut={onSignOut}
+      />
+      <div className="md:ml-72 flex-1 flex flex-col min-h-screen bg-page overflow-x-hidden">
+        <Header notifications={notifications} onMarkAllRead={onMarkAllRead} onMenuClick={() => setSidebarOpen(true)} />
+        <main className="flex-1 p-4 md:p-8 max-w-6xl w-full mx-auto bg-page overflow-x-hidden">
           <Routes>
             <Route path="/" element={
               <ForYouHome dbUserId={rexUser.user_id} hasProfile={hasProfile} profile={profile} />
             } />
             <Route path="/venues" element={<VenuesBrowse dbUserId={rexUser.user_id} hasProfile={hasProfile} />} />
             <Route path="/venues/:id" element={<VenueDashboardPage dbUserId={rexUser.user_id} />} />
+            <Route path="/followed-venues" element={<FollowedVenuesPage dbUserId={rexUser.user_id} />} />
+            <Route path="/followed-grants" element={<FollowedGrantsPage dbUserId={rexUser.user_id} />} />
             <Route path="/fellowships" element={<FellowshipsBrowse dbUserId={rexUser.user_id} hasProfile={hasProfile} />} />
             <Route path="/fellowships/:id" element={<FellowshipDetailPage dbUserId={rexUser.user_id} />} />
             <Route path="/profile" element={<ProfileView user={rexUser} profile={profile} />} />

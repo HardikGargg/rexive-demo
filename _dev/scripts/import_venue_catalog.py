@@ -27,7 +27,7 @@ Mapping (per docs/venue-catalog-overhaul.md):
 Embeddings: regenerated for new/updated rows using sentence-transformers/all-MiniLM-L6-v2.
 
 Usage:
-  python scripts/import_venue_catalog.py [--dry-run] [--no-embeddings] [--limit N]
+  python _dev/scripts/import_venue_catalog.py [--dry-run] [--no-embeddings] [--limit N]
 
 Requires: pip install supabase python-dotenv sentence-transformers
 """
@@ -47,8 +47,9 @@ from typing import Iterable
 from dotenv import load_dotenv
 from supabase import create_client
 
-ROOT = Path(__file__).resolve().parents[1]
-load_dotenv(ROOT / "server" / ".env")
+from _paths import REPO_ROOT, DEV_ROOT
+ROOT = DEV_ROOT
+load_dotenv(REPO_ROOT / "server" / ".env")
 load_dotenv(ROOT / ".env", override=False)
 
 CATALOG_PATH = ROOT / "data" / "venues" / "catalog.csv"

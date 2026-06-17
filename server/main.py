@@ -1,5 +1,6 @@
 """Rexive API — slim FastAPI with Firebase JWT auth."""
 
+import logging
 import os
 from typing import Optional
 
@@ -10,6 +11,8 @@ from pydantic import BaseModel
 from supabase import create_client, Client
 
 load_dotenv()
+
+logger = logging.getLogger("rexive")
 
 from auth import get_current_firebase_uid, verify_firebase_token
 from venues import router as venues_router, init_venues
@@ -23,14 +26,40 @@ from admin import router as admin_router, init_admin
 app = FastAPI(title="Rexive API", version="1.0.0")
 
 # ─── CORS ─────────────────────────────────────────────────────────────────────
-origins = [o.strip() for o in os.getenv("CORS_ORIGINS", "http://localhost:5173").split(",")]
+# Production web origins are always allowed so a missing/wrong Railway env var
+# cannot block the live site. CORS_ORIGINS adds extras (e.g. preview URLs).
+_PRODUCTION_WEB_ORIGINS = (
+    "https://www.rexive.info",
+    "https://rexive.info",
+    "https://www.rexive.app",
+    "https://rexive.app",
+)
+
+
+def _parse_cors_origins() -> list[str]:
+    raw = os.getenv("CORS_ORIGINS", "http://localhost:5173")
+    from_env = [
+        o.strip().strip('"').strip("'")
+        for o in raw.split(",")
+        if o.strip()
+    ]
+    return list(dict.fromkeys(from_env + list(_PRODUCTION_WEB_ORIGINS)))
+
+
+origins = _parse_cors_origins()
+origin_regex = os.getenv(
+    "CORS_ORIGIN_REGEX",
+    r"https://([\w-]+\.)?rexive\.(info|app)",
+)
 app.add_middleware(
     CORSMiddleware,
     allow_origins=origins,
+    allow_origin_regex=origin_regex,
     allow_credentials=True,
     allow_methods=["*"],
     allow_headers=["*"],
 )
+logger.info("CORS allow_origins=%s allow_origin_regex=%s", origins, origin_regex)
 
 # ─── Supabase client ──────────────────────────────────────────────────────────
 supabase: Client = create_client(

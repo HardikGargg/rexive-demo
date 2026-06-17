@@ -1,5 +1,6 @@
 """Firebase Admin JWT middleware for Rexive."""
 
+import json
 import os
 from functools import lru_cache
 from typing import Optional
@@ -12,14 +13,23 @@ from fastapi.security import HTTPAuthorizationCredentials, HTTPBearer
 bearer_scheme = HTTPBearer(auto_error=False)
 
 
+def _load_credentials():
+    """Local dev: firebase-admin.json file. Railway/production: FIREBASE_SERVICE_ACCOUNT_JSON env."""
+    json_env = os.getenv("FIREBASE_SERVICE_ACCOUNT_JSON")
+    if json_env:
+        return credentials.Certificate(json.loads(json_env))
+
+    cred_path = os.getenv("GOOGLE_APPLICATION_CREDENTIALS", "firebase-admin.json")
+    if os.path.exists(cred_path):
+        return credentials.Certificate(cred_path)
+
+    return credentials.ApplicationDefault()
+
+
 @lru_cache(maxsize=1)
 def _get_app():
-    cred_path = os.getenv("GOOGLE_APPLICATION_CREDENTIALS", "firebase-admin.json")
-    project   = os.getenv("FIREBASE_PROJECT_ID")
-    if os.path.exists(cred_path):
-        cred = credentials.Certificate(cred_path)
-    else:
-        cred = credentials.ApplicationDefault()
+    project = os.getenv("FIREBASE_PROJECT_ID")
+    cred = _load_credentials()
     if not firebase_admin._apps:
         firebase_admin.initialize_app(cred, {"projectId": project})
     return firebase_admin.get_app()

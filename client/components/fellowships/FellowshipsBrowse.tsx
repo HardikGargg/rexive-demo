@@ -8,6 +8,8 @@ import { fetchRecommendedFellowships } from '../../services/discoverService';
 import type { Fellowship, FellowshipCategory, FellowshipFilters } from '../../types';
 import type { DiscoverItem } from '../../types';
 import { RecommendedSection } from '../shared/RecommendedSection';
+import { Search, Bookmark } from 'lucide-react';
+
 
 interface FellowshipsBrowseProps {
   dbUserId: number | null;
@@ -17,14 +19,14 @@ interface FellowshipsBrowseProps {
 // ─── Category badge ───────────────────────────────────────────────────────────
 export const CategoryBadge: React.FC<{ category: FellowshipCategory | string }> = ({ category }) => {
   const style =
-    category === 'Fellowship'   ? 'border-violet-300 text-violet-600 dark:text-violet-400 bg-violet-50 dark:bg-violet-900/20 dark:border-violet-700' :
-    category === 'Grant'        ? 'border-emerald-300 text-emerald-600 dark:text-emerald-400 bg-emerald-50 dark:bg-emerald-900/20 dark:border-emerald-700' :
-    category === 'Scholarship'  ? 'border-amber-300 text-amber-600 dark:text-amber-400 bg-amber-50 dark:bg-amber-900/20 dark:border-amber-700' :
-    category === 'Award'        ? 'border-rose-300 text-rose-600 dark:text-rose-400 bg-rose-50 dark:bg-rose-900/20 dark:border-rose-700' :
-    category === 'Travel Grant' ? 'border-sky-300 text-sky-600 dark:text-sky-400 bg-sky-50 dark:bg-sky-900/20 dark:border-sky-700' :
-                                  'border-slate-200 text-slate-500 bg-slate-50 dark:bg-neutral-800 dark:border-neutral-700';
+    category === 'Fellowship'   ? 'border-[#d3e4fe] text-[#006a61] bg-[#e5eeff]' :
+    category === 'Grant'        ? 'border-emerald-200 text-emerald-700 bg-emerald-50' :
+    category === 'Scholarship'  ? 'border-amber-200 text-amber-700 bg-amber-50' :
+    category === 'Award'        ? 'border-rose-200 text-rose-600 bg-rose-50' :
+    category === 'Travel Grant' ? 'border-sky-200 text-sky-600 bg-sky-50' :
+                                  'border-slate-200 text-slate-500 bg-slate-50';
   return (
-    <span className={`text-[9px] font-black px-1.5 py-0.5 rounded border uppercase tracking-widest ${style}`}>
+    <span className={`text-[9px] font-bold px-1.5 py-0.5 rounded border uppercase tracking-widest ${style}`}>
       {category}
     </span>
   );
@@ -61,66 +63,79 @@ const FellowshipCard: React.FC<{
   };
 
   return (
-    <div
+    <article
       onClick={onClick}
-      className={`group bg-white dark:bg-neutral-900 border border-slate-100 dark:border-neutral-800 rounded-2xl p-5 cursor-pointer hover:shadow-md hover:border-slate-200 dark:hover:border-neutral-700 transition-all duration-200 flex flex-col gap-3 ${isExpired ? 'opacity-60' : ''}`}
+      className={`group bg-white border border-[#c6c6cd] hover:border-[#006a61]/60 transition-all duration-300 p-5 rounded-xl flex flex-col justify-between hover:shadow-md relative cursor-pointer ${isExpired ? 'opacity-60' : ''}`}
     >
-      <div className="flex items-start justify-between gap-2">
-        <div className="min-w-0">
-          <div className="flex items-center gap-1.5 mb-1 flex-wrap">
-            <CategoryBadge category={fellowship.category} />
-            <span className="text-[9px] font-semibold px-1.5 py-0.5 rounded bg-slate-50 dark:bg-neutral-800 border border-slate-100 dark:border-neutral-700 text-slate-500 dark:text-slate-400">
-              {countryFlag(fellowship.country)} {fellowship.country}
-            </span>
-            {fellowship.featured && (
-              <span className="text-[8px] font-black bg-gradient-to-r from-amber-500 to-orange-500 text-white px-1.5 py-0.5 rounded uppercase tracking-widest">⭐ Featured</span>
-            )}
-          </div>
-          <h3 className="text-[15px] font-black text-black dark:text-white tracking-tight leading-tight group-hover:text-violet-600 dark:group-hover:text-violet-400 transition-colors">
-            {fellowship.name}
-          </h3>
-          <p className="text-[11px] text-slate-500 dark:text-slate-400 mt-0.5">{fellowship.funder}</p>
-        </div>
-        <div className="flex flex-col items-end gap-1.5 flex-shrink-0">
-          {fellowship.amount && (
-            <span className="text-[10px] font-black px-2.5 py-1.5 rounded-lg border border-emerald-200 dark:border-emerald-800 text-emerald-700 dark:text-emerald-400 bg-emerald-50 dark:bg-emerald-900/20 uppercase tracking-wide whitespace-nowrap">
-              {fellowship.amount}
-            </span>
+      {/* Follow button */}
+      <button
+        onClick={handleFollow}
+        disabled={loading}
+        className={`absolute top-4 right-4 p-1.5 rounded-full bg-white shadow border transition-all z-10 ${
+          following
+            ? 'text-[#006a61] border-[#006a61]/35 opacity-100'
+            : 'text-slate-400 hover:text-[#006a61] border-slate-100 opacity-0 group-hover:opacity-100'
+        }`}
+        title={following ? 'Unfollow' : 'Follow'}
+      >
+        <Bookmark className={`w-4 h-4 ${following ? 'fill-[#006a61]' : ''}`} />
+      </button>
+      {error && <p className="absolute top-10 right-4 text-[9px] text-red-500 font-semibold z-10">⚠ {error}</p>}
+
+      <div>
+        {/* Badges */}
+        <div className="flex items-center gap-2 mb-3">
+          <CategoryBadge category={fellowship.category} />
+          <span className="text-[9px] font-semibold px-1.5 py-0.5 rounded bg-slate-50 border border-slate-100 text-slate-500">
+            {countryFlag(fellowship.country)} {fellowship.country}
+          </span>
+          {fellowship.featured && (
+            <span className="text-[8px] font-bold bg-amber-500 text-white px-1.5 py-0.5 rounded uppercase tracking-widest">⭐ Featured</span>
           )}
-          <button onClick={handleFollow} disabled={loading}
-            className={`text-[10px] font-black px-3 py-1.5 rounded-lg border transition-all uppercase tracking-widest disabled:opacity-60 ${
-              following ? 'bg-black dark:bg-white text-white dark:text-black border-black dark:border-white' : 'bg-white dark:bg-neutral-800 text-slate-600 dark:text-slate-300 border-slate-200 dark:border-neutral-700 hover:border-violet-400 hover:text-violet-600'
-            }`}>
-            {loading ? <span className="w-2.5 h-2.5 border-2 border-current border-t-transparent rounded-full animate-spin inline-block" /> : following ? '✓ Following' : '+ Follow'}
-          </button>
-          {error && <p className="text-[9px] text-red-500 font-semibold">⚠ {error}</p>}
         </div>
+
+        {/* Name */}
+        <h3 className="text-[15px] font-serif font-bold text-[#0b1c30] leading-tight line-clamp-2 group-hover:text-[#006a61] transition-colors mb-1">
+          {fellowship.name}
+        </h3>
+        <p className="text-[11px] text-slate-400 mt-0.5 truncate">{fellowship.funder}</p>
       </div>
 
-      <p className="text-[11px] text-slate-500 dark:text-slate-400 leading-relaxed line-clamp-2">{fellowship.description}</p>
+      {/* Description */}
+      <p className="text-[11px] text-slate-400 line-clamp-2 leading-relaxed mt-2 pr-4">{fellowship.description}</p>
 
+      {/* Amount badge */}
+      {fellowship.amount && (
+        <div className="mt-3">
+          <span className="text-[10px] font-bold px-2.5 py-1.5 rounded-lg border border-emerald-200 text-emerald-700 bg-emerald-50 uppercase tracking-wide">
+            {fellowship.amount}
+          </span>
+        </div>
+      )}
+
+      {/* Deadline bar */}
       {fellowship.rolling_deadline ? (
-        <div className="flex items-center gap-2 px-3 py-2 rounded-xl text-[11px] font-semibold bg-sky-50 dark:bg-sky-900/20 text-sky-700 dark:text-sky-400 border border-sky-100 dark:border-sky-800">
-          <span>📖</span><span>Rolling deadline — accepts applications year-round</span>
+        <div className="mt-4 flex items-center gap-2 px-3 py-2 rounded-lg text-[11px] font-semibold bg-[#e5eeff] text-[#006a61] border border-[#d3e4fe]">
+          <span>📖</span><span>Rolling — accepts year-round</span>
         </div>
       ) : daysUntil !== null && daysUntil > 0 ? (
-        <div className={`flex items-center gap-2 px-3 py-2 rounded-xl text-[11px] font-semibold ${
-          daysUntil < 21 ? 'bg-red-50 dark:bg-red-900/20 text-red-600 dark:text-red-400 border border-red-100 dark:border-red-800' : 'bg-emerald-50 dark:bg-emerald-900/20 text-emerald-700 dark:text-emerald-400 border border-emerald-100 dark:border-emerald-800'
+        <div className={`mt-4 flex items-center gap-2 px-3 py-2 rounded-lg text-[11px] font-semibold ${
+          daysUntil < 21 ? 'bg-rose-50 text-rose-600 border border-rose-100' : 'bg-[#e5eeff] text-[#006a61] border border-[#d3e4fe]'
         }`}>
           <span>{daysUntil < 21 ? '🔥' : '📅'}</span>
           <span>
-            {daysUntil < 21 ? 'Deadline in ' : 'Deadline: '}
-            <strong>{daysUntil} days</strong>
+            {daysUntil < 21 ? 'Closes in ' : 'Deadline: '}
+            <strong>{daysUntil}d</strong>
             {daysUntil >= 21 && ` · ${new Date(fellowship.deadline!).toLocaleDateString('en-US', { month: 'short', day: 'numeric', year: 'numeric' })}`}
           </span>
         </div>
       ) : fellowship.deadline ? (
-        <div className="flex items-center gap-2 px-3 py-2 rounded-xl text-[11px] font-semibold bg-slate-50 dark:bg-neutral-800 text-slate-400 border border-slate-100 dark:border-neutral-700">
+        <div className="mt-4 flex items-center gap-2 px-3 py-2 rounded-lg text-[11px] font-semibold bg-slate-50 text-slate-400 border border-slate-100">
           <span>⏳</span>
-          <span>Deadline passed · {new Date(fellowship.deadline).toLocaleDateString('en-US', { month: 'short', day: 'numeric', year: 'numeric' })}</span>
+          <span>Deadline passed</span>
         </div>
       ) : null}
-    </div>
+    </article>
   );
 };
 
@@ -232,37 +247,78 @@ const FellowshipsBrowse: React.FC<FellowshipsBrowseProps> = ({ dbUserId, hasProf
   const handleCardClick = (id: string) => navigate(`/fellowships/${id}`);
 
   return (
-    <div className="space-y-6">
-      <div>
-        <h2 className="text-2xl font-black text-black dark:text-white tracking-tight">Fellowships & Grants</h2>
-        <p className="text-sm text-slate-500 dark:text-slate-400 mt-1">Track deadlines for fellowships, grants, and travel awards worldwide.</p>
-      </div>
+    <div className="space-y-8">
+      {/* Header */}
+      <header className="pb-6 border-b border-slate-200 flex flex-col md:flex-row md:items-end justify-between gap-6">
+        <div>
+          <h1 className="text-3xl font-serif font-semibold text-[#0b1c30] tracking-tight">Explore Fellowships</h1>
+          <p className="text-sm text-slate-500 mt-2 leading-relaxed">
+            Discover rigorous funding opportunities, grants, and institutional support tailored to advancing your research.
+          </p>
+        </div>
+        <div className="flex items-center gap-3 w-full md:w-auto">
+          <div className="relative w-full md:w-64">
+            <Search className="w-4 h-4 text-slate-400 absolute left-3 top-1/2 -translate-y-1/2" />
+            <input
+              value={q}
+              onChange={e => setQ(e.target.value)}
+              placeholder="Search keywords…"
+              className="w-full pl-9 pr-4 py-2 bg-white border border-[#c6c6cd] rounded-lg text-xs font-semibold focus:outline-none focus:border-[#006a61] focus:ring-1 focus:ring-[#006a61] shadow-sm"
+            />
+          </div>
+          <select value={sort} onChange={e => setSort(e.target.value as 'deadline_soonest' | 'name_az')}
+            className="text-xs font-semibold px-3 py-2 bg-white border border-[#c6c6cd] rounded-lg text-[#0b1c30] focus:outline-none focus:border-[#006a61] shadow-sm">
+            <option value="deadline_soonest">Earliest Deadline</option>
+            <option value="name_az">A – Z</option>
+          </select>
+        </div>
+      </header>
 
-      {/* Recommended for You strip */}
+      {/* Recommended strip */}
       {(hasProfile || recLoading) && (
         <RecommendedSection
-          title="Recommended for You"
-          emoji="✨"
-          items={recommended}
-          loading={recLoading}
-          compact
-          skeletonCount={4}
+          title="Recommended for You" emoji="✨"
+          items={recommended} loading={recLoading}
+          compact skeletonCount={4}
         />
       )}
-      <FilterBar q={q} onQChange={setQ} categoryFilter={categoryFilter} onCategoryChange={setCategoryFilter}
-        countryFilter={countryFilter} onCountryChange={setCountryFilter}
-        hideExpired={hideExpired} onHideExpiredChange={setHideExpired}
-        sort={sort} onSortChange={setSort} />
 
+      {/* Category chips */}
+      <div className="flex gap-1 flex-wrap">
+        {(['', ...ALL_CATEGORIES] as const).map(c => (
+          <button key={c || 'all'} onClick={() => setCategoryFilter(c as FellowshipCategory | '')}
+            className={`px-3 py-1.5 rounded-lg text-[10px] font-bold uppercase tracking-widest transition-all border ${
+              categoryFilter === c
+                ? 'bg-[#0b1c30] text-white border-[#0b1c30]'
+                : 'bg-white text-slate-500 border-slate-200 hover:border-[#006a61]/40 hover:text-[#006a61]'
+            }`}>
+            {c || 'All'}
+          </button>
+        ))}
+        <button onClick={() => setHideExpired(!hideExpired)}
+          className={`px-3 py-1.5 rounded-lg text-[10px] font-bold uppercase tracking-widest transition-all border ml-1 ${
+            hideExpired ? 'bg-[#006a61] text-white border-[#006a61]' : 'bg-white text-slate-500 border-slate-200 hover:border-[#006a61]/40'
+          }`}>
+          Hide Expired
+        </button>
+        <select value={countryFilter} onChange={e => setCountryFilter(e.target.value)}
+          className="text-[10px] font-semibold px-2.5 py-1 rounded-lg bg-white border border-slate-200 text-slate-500 focus:outline-none focus:border-[#006a61] ml-1">
+          <option value="">🌐 All Regions</option>
+          {ALL_COUNTRIES.map(c => <option key={c} value={c}>{countryFlag(c)} {c}</option>)}
+        </select>
+      </div>
+
+      {/* Results */}
       {loading ? (
-        <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
-          {[1,2,3,4,5,6].map(i => <div key={i} className="h-36 bg-slate-100 dark:bg-neutral-900 rounded-2xl animate-pulse" />)}
+        <div className="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-5">
+          {[1,2,3,4,5,6].map(i => <div key={i} className="h-48 bg-slate-100 rounded-xl animate-pulse" />)}
         </div>
       ) : fellowships.length === 0 ? (
-        <div className="text-center py-16 text-slate-400">
-          <p className="text-4xl mb-3">🎓</p>
-          <p className="font-medium">No fellowships found</p>
-          <p className="text-sm mt-1">Try adjusting the filters above.</p>
+        <div className="bg-white border border-[#c6c6cd] rounded-xl p-16 text-center text-slate-400 space-y-3">
+          <p className="text-4xl">🎓</p>
+          <p className="text-sm font-semibold">No fellowships found matching the filters.</p>
+          <button onClick={() => { setCategoryFilter(''); setCountryFilter(''); setHideExpired(false); }}
+            className="text-xs text-[#006a61] font-bold hover:underline">Clear Filters</button>
         </div>
       ) : (
         <div className="space-y-8">
@@ -270,9 +326,9 @@ const FellowshipsBrowse: React.FC<FellowshipsBrowseProps> = ({ dbUserId, hasProf
             <div>
               <div className="flex items-center gap-3 mb-4">
                 <span className="w-2 h-2 rounded-full bg-amber-500" />
-                <h3 className="text-[11px] font-black uppercase tracking-widest text-slate-400">Featured ({featured.length})</h3>
+                <h3 className="text-[11px] font-bold uppercase tracking-widest text-slate-400">Featured ({featured.length})</h3>
               </div>
-              <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
+              <div className="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-5">
                 {featured.map(f => <FellowshipCard key={f.id} fellowship={f} dbUserId={dbUserId} onClick={() => handleCardClick(f.id)} onFollowChange={handleFollowChange} />)}
               </div>
             </div>
@@ -280,10 +336,10 @@ const FellowshipsBrowse: React.FC<FellowshipsBrowseProps> = ({ dbUserId, hasProf
           {rest.length > 0 && (
             <div>
               <div className="flex items-center gap-3 mb-4">
-                <span className="w-2 h-2 rounded-full bg-violet-500" />
-                <h3 className="text-[11px] font-black uppercase tracking-widest text-slate-400">All Results ({rest.length})</h3>
+                <span className="w-2 h-2 rounded-full bg-[#006a61]" />
+                <h3 className="text-[11px] font-bold uppercase tracking-widest text-slate-400">All Results ({rest.length})</h3>
               </div>
-              <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
+              <div className="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-5">
                 {rest.map(f => <FellowshipCard key={f.id} fellowship={f} dbUserId={dbUserId} onClick={() => handleCardClick(f.id)} onFollowChange={handleFollowChange} />)}
               </div>
             </div>

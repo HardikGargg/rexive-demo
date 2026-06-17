@@ -1,0 +1,274 @@
+--- Page 1 ---
+P a y P a l  P M  A c a d e m y  •  M o d u l e  4 :  C o m p l i a n c e  F r a m e w o r k s S l i d e  1  o f  1 7
+Title
+R e g u l a t o r y  &  C o m p l i a n c e  F r a m e w o r k s
+ S e s s i o n 4  •  P a y P a l C a r e e r A c a d e m y  •  F i n T e c h F o c u s
+P a y P a l  P r o d u c t  M a n a g e m e n t  A c a d e m y R  e  g  u  l  a  t  o  r  y    &    C  o  m  p  l  i  a  n  c  e    F  r  a  m  e  w  o  r  k  s
+
+--- Page 2 ---
+P a y P a l  P M  A c a d e m y  •  M o d u l e  4 :  C o m p l i a n c e  F r a m e w o r k s S l i d e  2  o f  1 7
+Objectives
+L e a r n i n g  O b j e c t i v e s
+U n d e r s t a n d  w h y  c o m p l i a n c e  m a t t e r s  i n  f i n t e c h  p r o d u c t s  L e a r n
+k e y  r e g u l a t o r y  f r a m e w o r k s  a f f e c t i n g  f i n a n c i a l  p r o d u c t s  I d e n t i f y
+c o m p l i a n c e  t o u c h p o i n t s  d u r i n g  p r o d u c t  d e v e l o p m e n t  P a r t n e r
+e f f e c t i v e l y  w i t h  l e g a l ,  r i s k ,  a n d  s e c u r i t y  t e a m s  B u i l d
+c o m p l i a n c e  i n t o  y o u r  p r o d u c t  t h i n k i n g  f r o m  d a y  o n e
+P a y P a l  P r o d u c t  M a n a g e m e n t  A c a d e m y R  e  g  u  l  a  t  o  r  y    &    C  o  m  p  l  i  a  n  c  e    F  r  a  m  e  w  o  r  k  s
+
+--- Page 3 ---
+—  D a n  S c h u l m a n ,  F o r m e r  C E O ,  P a y P a l
+P a y P a l  P M  A c a d e m y  •  M o d u l e  4 :  C o m p l i a n c e  F r a m e w o r k s S l i d e  3  o f  1 7
+Quote
+T h e  S t a k e s  A r e  H i g h
+" I n  f i n a n c i a l  s e r v i c e s ,  t r u s t  i s  e v e r y t h i n g .  A  s i n g l e  c o m p l i a n c e  f a i l u r e  c a n  u n d o  y e a r s  o f  c u s t o m e r  r e l a t i o n s h i p s . "
+P a y P a l  P r o d u c t  M a n a g e m e n t  A c a d e m y R  e  g  u  l  a  t  o  r  y    &    C  o  m  p  l  i  a  n  c  e    F  r  a  m  e  w  o  r  k  s
+
+--- Page 4 ---
+P a y P a l  P M  A c a d e m y  •  M o d u l e  4 :  C o m p l i a n c e  F r a m e w o r k s S l i d e  4  o f  1 7
+Framework
+W h y  C o m p l i a n c e  M a t t e r s  i n  F i n T e c h
+ B e y o n d  c h e c k i n g  b o x e s
+I n  f i n t e c h ,  c o m p l i a n c e  i s n ' t  o p t i o n a l — i t ' s  f o u n d a t i o n a l .
+N o n - c o m p l i a n c e  c o n s e q u e n c e s :
+•  R e g u l a t o r y  f i n e s :  O f t e n  i n  m i l l i o n s  o r  b i l l i o n s  o f  d o l l a r s
+•  L o s s  o f  o p e r a t i n g  l i c e n s e s :  C a n ' t  o p e r a t e  i n  c e r t a i n  m a r k e t s
+•  R e p u t a t i o n  d a m a g e :  U s e r s  l o s e  t r u s t ,  h a r d  t o  r e g a i n
+•  P r o d u c t  s h u t d o w n s :  F e a t u r e s  o r  e n t i r e  p r o d u c t s  p u l l e d
+•  P e r s o n a l  l i a b i l i t y :  E x e c u t i v e s  c a n  f a c e  i n d i v i d u a l  p e n a l t i e s
+C o m p l i a n c e  a s  c o m p e t i t i v e  a d v a n t a g e :  T r u s t e d  p r o d u c t s  w i n .
+P a y P a l  P r o d u c t  M a n a g e m e n t  A c a d e m y R  e  g  u  l  a  t  o  r  y    &    C  o  m  p  l  i  a  n  c  e    F  r  a  m  e  w  o  r  k  s
+
+--- Page 5 ---
+P a y P a l  P M  A c a d e m y  •  M o d u l e  4 :  C o m p l i a n c e  F r a m e w o r k s S l i d e  5  o f  1 7
+Framework
+K e y  R e g u l a t o r y  F r a m e w o r k s
+ T h e  l a n d s c a p e  a  f i n t e c h  P M  m u s t  n a v i g a t e
+D a t a  P r o t e c t i o n :
+•  G D P R  ( E u r o p e ) :  C o n s e n t ,  d a t a  m i n i m i z a t i o n ,  r i g h t  t o  e r a s u r e
+•  C C P A  ( C a l i f o r n i a ) :  C o n s u m e r  p r i v a c y  r i g h t s ,  d a t a  s a l e  o p t - o u t
+•  P r i v a c y  r e g u l a t i o n s  a r e  e x p a n d i n g  g l o b a l l y
+F i n a n c i a l  R e g u l a t i o n s :
+•  P C I - D S S :  C r e d i t  c a r d  d a t a  s e c u r i t y  s t a n d a r d s
+•  A M L  ( A n t i - M o n e y  L a u n d e r i n g ) :  P r e v e n t  f i n a n c i a l  c r i m e
+•  K Y C  ( K n o w  Y o u r  C u s t o m e r ) :  V e r i f y  c u s t o m e r  i d e n t i t y
+•  S O X  ( S a r b a n e s - O x l e y ) :  F i n a n c i a l  r e p o r t i n g  c o n t r o l s
+A c c e s s i b i l i t y :
+•  A D A / W C A G :  P r o d u c t s  u s a b l e  b y  p e o p l e  w i t h  d i s a b i l i t i e s
+P a y P a l  P r o d u c t  M a n a g e m e n t  A c a d e m y  R  e  g  u  l  a  t  o  r  y    &    C  o  m  p  l  i  a  n  c  e    F  r  a  m  e  w  o  r  k  s
+
+--- Page 6 ---
+P a y P a l  P M  A c a d e m y  •  M o d u l e  4 :  C o m p l i a n c e  F r a m e w o r k s S l i d e  6  o f  1 7
+Framework
+D a t a  P r o t e c t i o n  D e e p  D i v e
+ W h a t  P M s  n e e d  t o  k n o w  a b o u t  G D P R  a n d  p r i v a c y
+U s e r  r i g h t s  y o u  m u s t  s u p p o r t :
+•  R i g h t  t o  a c c e s s :  U s e r s  c a n  s e e  w h a t  d a t a  y o u  h a v e
+•  R i g h t  t o  r e c t i f i c a t i o n :  U s e r s  c a n  c o r r e c t  t h e i r  d a t a
+•  R i g h t  t o  e r a s u r e :  " R i g h t  t o  b e  f o r g o t t e n "
+•  R i g h t  t o  p o r t a b i l i t y :  U s e r s  c a n  e x p o r t  t h e i r  d a t a
+L a w f u l  b a s i s :  Y o u  n e e d  a  l e g a l  r e a s o n  t o  p r o c e s s  u s e r  d a t a
+•  C o n s e n t :  U s e r  e x p l i c i t l y  a g r e e s  ( c a n  w i t h d r a w  a n y t i m e )
+•  C o n t r a c t :  D a t a  n e e d e d  t o  f u l f i l l  a  s e r v i c e
+•  L e g i t i m a t e  i n t e r e s t :  B u s i n e s s  n e e d  t h a t  d o e s n ' t  o v e r r i d e  u s e r  r i g h t s
+P a y P a l  P r o d u c t  M a n a g e m e n t  A c a d e m y  R  e  g  u  l  a  t  o  r  y    &    C  o  m  p  l  i  a  n  c  e    F  r  a  m  e  w  o  r  k  s
+
+--- Page 7 ---
+P a y P a l  P M  A c a d e m y  •  M o d u l e  4 :  C o m p l i a n c e  F r a m e w o r k s S l i d e  7  o f  1 7
+Framework
+F i n a n c i a l  C o m p l i a n c e  D e e p  D i v e
+ A M L ,  K Y C ,  a n d  f r a u d  p r e v e n t i o n
+A n t i - M o n e y  L a u n d e r i n g  ( A M L ) :
+•  M o n i t o r  t r a n s a c t i o n s  f o r  s u s p i c i o u s  p a t t e r n s
+•  R e p o r t  s u s p i c i o u s  a c t i v i t y  t o  r e g u l a t o r s
+•  K e e p  r e c o r d s  f o r  5 +  y e a r s
+K n o w  Y o u r  C u s t o m e r  ( K Y C ) :
+•  V e r i f y  c u s t o m e r  i d e n t i t y  b e f o r e  h i g h - r i s k  a c t i v i t i e s
+ •    T  i  e  r  e  d    v  e  r  i  f  i  c  a  t  i  o  n  :    B  a  s  i  c    i  n  f  o   ! ’    I  D    v  e  r  i  f  i  c  a  t  i  o  n   ! ’    E  n  h  a  n  c  e  d    d  u  e    d  i  l  i  g  e  n  c  e
+•  B a l a n c e  f r i c t i o n  v s .  f r a u d  r i s k
+P M  c o n s i d e r a t i o n :  K Y C  a d d s  f r i c t i o n .  D e s i g n  f l o w s  t h a t  e x p l a i n  w h y  v e r i f i c a t i o n  i s  n e e d e d  a n d  m a k e  i t  a s  s m o o t h  a s  p o s s i b l e .
+P a y P a l  P r o d u c t  M a n a g e m e n t  A c a d e m y R  e  g  u  l  a  t  o  r  y    &    C  o  m  p  l  i  a  n  c  e    F  r  a  m  e  w  o  r  k  s
+
+--- Page 8 ---
+P a y P a l  P M  A c a d e m y  •  M o d u l e  4 :  C o m p l i a n c e  F r a m e w o r k s S l i d e  8  o f  1 7
+Case Study
+S m a r t S p e n d :  C o m p l i a n c e  T o u c h p o i n t s
+P a y m e n t  P r o c e s s i n g :
+•  P C I  c o m p l i a n c e  f o r  r e i m b u r s e m e n t  p a y m e n t s
+•  E n c r y p t i o n  o f  p a y m e n t  c r e d e n t i a l s
+T h e  P M  m u s t  i d e n t i f y  t h e s e  e a r l y ,  n o t  a f t e r  b u i l d i n g
+D a t a  P r o t e c t i o n :
+•  R e c e i p t  i m a g e s  m a y  c o n t a i n  P I I  ( n a m e s ,  c a r d  n u m b e r s )
+•  U s e r s  m u s t  c o n s e n t  t o  d a t a  c o l l e c t i o n  a n d  p r o c e s s i n g
+•  D a t a  r e t e n t i o n  p o l i c i e s :  H o w  l o n g  d o  w e  k e e p  r e c e i p t s ?
+R e c o r d  K e e p i n g :
+•  E x p e n s e  r e c o r d s  m u s t  b e  r e t a i n e d  f o r  t a x / a u d i t  p u r p o s e s
+•  A u d i t  t r a i l s :  W h o  a p p r o v e d  w h a t ,  w h e n ,  a n d  w h y ?
+P a y P a l  P r o d u c t  M a n a g e m e n t  A c a d e m y  R  e  g  u  l  a  t  o  r  y    &    C  o  m  p  l  i  a  n  c  e    F  r  a  m  e  w  o  r  k  s
+S m a r t S p e n d
+
+--- Page 9 ---
+P a y P a l  P M  A c a d e m y  •  M o d u l e  4 :  C o m p l i a n c e  F r a m e w o r k s S l i d e  9  o f  1 7
+Framework
+T h e  C o m p l i a n c e  S t a k e h o l d e r  M a p
+ W h o  y o u  n e e d  t o  p a r t n e r  w i t h
+L e g a l  T e a m :
+•  R e g u l a t o r y  i n t e r p r e t a t i o n  a n d  g u i d a n c e
+•  T e r m s  o f  s e r v i c e ,  p r i v a c y  p o l i c i e s
+•  C o n t r a c t  r e v i e w  w i t h  p a r t n e r s
+R i s k  T e a m :
+•  F r a u d  p r e v e n t i o n  s t r a t e g i e s
+•  O p e r a t i o n a l  r i s k  a s s e s s m e n t
+•  A M L  m o n i t o r i n g  a n d  r e p o r t i n g
+S e c u r i t y  T e a m :
+•  D a t a  e n c r y p t i o n  a n d  p r o t e c t i o n
+•  A c c e s s  c o n t r o l s  a n d  a u t h e n t i c a t i o n
+•  I n c i d e n t  r e s p o n s e  p l a n n i n g
+P r i v a c y  T e a m :
+•  D a t a  c o l l e c t i o n  c o n s e n t  f l o w s
+•  D a t a  m i n i m i z a t i o n  r e v i e w s
+•  C r o s s - b o r d e r  d a t a  t r a n s f e r
+P a y P a l  P r o d u c t  M a n a g e m e n t  A c a d e m y  R  e  g  u  l  a  t  o  r  y    &    C  o  m  p  l  i  a  n  c  e    F  r  a  m  e  w  o  r  k  s
+
+--- Page 10 ---
+P a y P a l  P M  A c a d e m y  •  M o d u l e  4 :  C o m p l i a n c e  F r a m e w o r k s S l i d e  1 0  o f  1 7
+Framework
+W h e n  t o  I n v o l v e  C o m p l i a n c e  T e a m s
+ E a r l i e r  t h a n  y o u  t h i n k
+D u r i n g  D i s c o v e r y  ( n o t  j u s t  b e f o r e  l a u n c h ! ) :
+•  W h e n  d e f i n i n g  w h a t  d a t a  y o u ' l l  c o l l e c t
+•  W h e n  e x p l o r i n g  n e w  m a r k e t s  o r  u s e r  s e g m e n t s
+•  W h e n  c o n s i d e r i n g  t h i r d - p a r t y  i n t e g r a t i o n s
+D u r i n g  D e v e l o p m e n t :
+•  W h e n  d e s i g n i n g  c o n s e n t  f l o w s
+•  W h e n  b u i l d i n g  a u d i t  l o g g i n g
+•  W h e n  i m p l e m e n t i n g  a u t h e n t i c a t i o n
+B e f o r e  L a u n c h :
+•  C o m p l i a n c e  s i g n - o f f  o n  p r i v a c y  p o l i c y
+•  S e c u r i t y  r e v i e w  o f  d a t a  h a n d l i n g
+•  L e g a l  r e v i e w  o f  t e r m s  o f  s e r v i c e
+P a y P a l  P r o d u c t  M a n a g e m e n t  A c a d e m y  R  e  g  u  l  a  t  o  r  y    &    C  o  m  p  l  i  a  n  c  e    F  r  a  m  e  w  o  r  k  s
+
+--- Page 11 ---
+P a y P a l  P M  A c a d e m y  •  M o d u l e  4 :  C o m p l i a n c e  F r a m e w o r k s S l i d e  1 1  o f  1 7
+Framework
+T h e  C o m p l i a n c e - F i r s t  P M  M i n d s e t
+ P r o a c t i v e ,  n o t  r e a c t i v e
+P l a n  f o r  c h a n g e :  R e g u l a t i o n s  e v o l v e — b u i l d  f l e x i b i l i t y  i n
+D e s i g n  f o r  a u d i t :  B u i l d  w i t h  v i s i b i l i t y  a n d  t r a c e a b i l i t y  i n  m i n d
+I n v o l v e  s t a k e h o l d e r s :  B r i n g  i n  l e g a l / r i s k / s e c u r i t y  d u r i n g  d i s c o v e r y
+A s k  e a r l y :  " W h a t  c o m p l i a n c e  c o n s i d e r a t i o n s  e x i s t  f o r  t h i s  f e a t u r e ? "
+B a l a n c e  f r i c t i o n :  C o m p l i a n c e  s h o u l d n ' t  k i l l  U X — f i n d  c r e a t i v e  s o l u t i o n s
+D o c u m e n t  d e c i s i o n s :  K e e p  r e c o r d s  o f  c o m p l i a n c e  c h o i c e s  a n d  r a t i o n a l e
+P a y P a l  P r o d u c t  M a n a g e m e n t  A c a d e m y    R  e  g  u  l  a  t  o  r  y    &    C  o  m  p  l  i  a  n  c  e    F  r  a  m  e  w  o  r  k  s
+
+--- Page 12 ---
+P a y P a l  P M  A c a d e m y  •  M o d u l e  4 :  C o m p l i a n c e  F r a m e w o r k s S l i d e  1 2  o f  1 7
+Framework
+C o m p l i a n c e  D e s i g n  P a t t e r n s
+ U X  p a t t e r n s  t h a t  s a t i s f y  c o m p l i a n c e  g r a c e f u l l y
+P r o g r e s s i v e  D i s c l o s u r e :
+•  S t a r t  w i t h  m i n i m a l  r e q u i r e d  i n f o ,  r e q u e s t  m o r e  a s  n e e d e d
+•  " W e  n e e d  y o u r  I D  t o  c o m p l e t e  t h i s  t r a n s f e r  o v e r  $ 5 0 0 "
+C o n t e x t u a l  C o n s e n t :
+•  A s k  f o r  p e r m i s s i o n s  w h e n  r e l e v a n t ,  n o t  a l l  u p f r o n t
+•  " T o  s a v e  y o u r  c a r d  f o r  f a s t e r  c h e c k o u t ,  w e  n e e d  y o u r  c o n s e n t "
+T r a n s p a r e n t  E x p l a n a t i o n s :
+•  T e l l  u s e r s  w h y  y o u  n e e d  d a t a  a n d  h o w  i t ' s  p r o t e c t e d
+•  " W e  e n c r y p t  y o u r  d a t a  a n d  n e v e r  s e l l  i t  t o  t h i r d  p a r t i e s "
+E a s y  O p t - O u t :
+•  M a k e  i t  s i m p l e  t o  w i t h d r a w  c o n s e n t  o r  d e l e t e  d a t a
+•  D o n ' t  b u r y  t h e s e  o p t i o n s  i n  s e t t i n g s
+P a y P a l  P r o d u c t  M a n a g e m e n t  A c a d e m y   R  e  g  u  l  a  t  o  r  y    &    C  o  m  p  l  i  a  n  c  e    F  r  a  m  e  w  o  r  k  s
+
+--- Page 13 ---
+P a y P a l  P M  A c a d e m y  •  M o d u l e  4 :  C o m p l i a n c e  F r a m e w o r k s S l i d e  1 3  o f  1 7
+Case Study
+T r a v e l M a t e :  C o n s u m e r  C o m p l i a n c e
+C o n s u m e r  a p p s  h a v e  d i f f e r e n t  ( b u t  s t i l l  r e a l )  c o m p l i a n c e  n e e d s :
+P r i v a c y :
+•  L o c a t i o n  t r a c k i n g  f o r  t r i p  f e a t u r e s — r e q u i r e s  e x p l i c i t  c o n s e n t
+•  S h a r i n g  t r i p  d a t a  w i t h  g r o u p  m e m b e r s — w h a t  a r e  t h e  b o u n d a r i e s ?
+P a y m e n t  P r o c e s s i n g :
+•  I f  h a n d l i n g  m o n e y  f o r  e x p e n s e  s p l i t t i n g ,  m o n e y  t r a n s m i s s i o n  l a w s  a p p l y
+•  D i f f e r e n t  r u l e s  i n  d i f f e r e n t  s t a t e s / c o u n t r i e s
+T e r m s  o f  S e r v i c e :
+•  W h a t  u s e r  a g r e e m e n t s  a r e  n e e d e d ?
+•  L i a b i l i t y  f o r  b o o k i n g  i s s u e s  o r  p a y m e n t  d i s p u t e s
+I n t e r n a t i o n a l :
+•  G D P R  a p p l i e s  t o  E u r o p e a n  u s e r s  r e g a r d l e s s  o f  w h e r e  c o m p a n y  i s  b a s e d
+P a y P a l  P r o d u c t  M a n a g e m e n t  A c a d e m y R  e  g  u  l  a  t  o  r  y    &    C  o  m  p  l  i  a  n  c  e    F  r  a  m  e  w  o  r  k  s
+T r a v e l M a t e
+
+--- Page 14 ---
+P a y P a l  P M  A c a d e m y  •  M o d u l e  4 :  C o m p l i a n c e  F r a m e w o r k s S l i d e  1 4  o f  1 7
+Framework
+Q u e s t i o n s  t o  A s k  L e g a l / R i s k  T e a m s
+ C o m e  p r e p a r e d  w i t h  t h e  r i g h t  q u e s t i o n s
+" D o  w e  n e e d  a n y  l i c e n s e s  t o  o f f e r  t h i s  s e r v i c e ? "
+" W h a t  d i s c l o s u r e s  d o  w e  n e e d  t o  m a k e  t o  u s e r s ? "
+" W h a t  h a p p e n s  i f  a  u s e r  w a n t s  t o  d e l e t e  a l l  t h e i r  d a t a ? "
+" W h a t  d a t a  c a n  w e  c o l l e c t ,  a n d  u n d e r  w h a t  l e g a l  b a s i s ? "
+" W h a t  a r e  t h e  r e c o r d  r e t e n t i o n  r e q u i r e m e n t s  f o r  t h i s  f e a t u r e ? "
+" A r e  t h e r e  d a t a  r e s i d e n c y  r e q u i r e m e n t s  f o r  o u r  t a r g e t  m a r k e t s ? "
+" A r e  t h e r e  a n y  u p c o m i n g  r e g u l a t o r y  c h a n g e s  w e  s h o u l d  p l a n  f o r ? "
+P a y P a l  P r o d u c t  M a n a g e m e n t  A c a d e m y  R  e  g  u  l  a  t  o  r  y    &    C  o  m  p  l  i  a  n  c  e    F  r  a  m  e  w  o  r  k  s
+
+--- Page 15 ---
+P a y P a l  P M  A c a d e m y  •  M o d u l e  4 :  C o m p l i a n c e  F r a m e w o r k s S l i d e  1 5  o f  1 7
+Exercise
+M i r o  E x e r c i s e :  T r a v e l M a t e  C o m p l i a n c e  M a p
+ P r a c t i c e  c o m p l i a n c e - f i r s t  t h i n k i n g
+Exercise Steps:
+1 .
+2 .
+3 .
+4 .
+5 .
+6 .
+7 .
+L i s t  a l l  d a t a  T r a v e l M a t e  m i g h t  c o l l e c t  ( l o c a t i o n ,  p a y m e n t  i n f o ,  p r e f e r e n c e s ,  e t c . )
+F o r  e a c h  d a t a  t y p e ,  i d e n t i f y  t h e  l e g a l  b a s i s  f o r  c o l l e c t i o n
+I d e n t i f y  3 - 5  c o m p l i a n c e  t o u c h p o i n t s  f o r  k e y  f e a t u r e s
+M a p  t h e  s t a k e h o l d e r s  a  P M  w o u l d  n e e d  t o  c o l l a b o r a t e  w i t h  ( L e g a l ,  R i s k ,  S e c u r i t y ,  P r i v a c y )
+W r i t e  3  s p e c i f i c  q u e s t i o n s  y o u  w o u l d  a s k  l e g a l  o r  r i s k  t e a m s
+D e s i g n  a  c o n s e n t  f l o w  t h a t  b a l a n c e s  c o m p l i a n c e  w i t h  U X
+D i s c u s s :  H o w  w o u l d  y o u  p r i o r i t i z e  c o m p l i a n c e  w o r k  i n  y o u r  r o a d m a p ?
+P a y P a l  P r o d u c t  M a n a g e m e n t  A c a d e m y  R  e  g  u  l  a  t  o  r  y    &    C  o  m  p  l  i  a  n  c  e    F  r  a  m  e  w  o  r  k  s
+
+--- Page 16 ---
+P a y P a l  P M  A c a d e m y  •  M o d u l e  4 :  C o m p l i a n c e  F r a m e w o r k s
+•  D A T A  C O L L E C T I O N :  
+•  W  h  a  t    u  s  e  r    d  a  t  a    d  o  e  s    t  h  i  s    f  e  a  t  u  r  e    c  o  l  l  e  c  t  ?  
+•  W  h  a  t    i  s    t  h  e    l  e  g  a  l    b  a  s  i  s    f  o  r    e  a  c  h    d  a  t  a    t  y  p  e  ?
+•  H  o  w    w  i  l  l    u  s  e  r  s    c  o  n  s  e  n  t  ?   
+•  H  o  w    l  o  n  g    w  i  l  l    d  a  t  a    b  e    r  e  t  a  i  n  e  d  ?
+ R E G U L A T O R Y :  
+ •   A  r  e    t  h  e  r  e    f  i  n  a  n  c  i  a  l    r  e  g  u  l  a  t  i  o  n  s    t  h  a  t    a  p  p  l  y  ?
+ •  A  r  e    t  h  e  r  e    c  r  o  s  s  -  b  o  r  d  e  r    d  a  t  a    c  o  n  s  i  d  e  r  a  t  i  o  n  s  ?
+ •   D  o    w  e    n  e  e  d    a  n  y    l  i  c  e  n  s  e  s  ?
+ S T A K E H O L D E R  R E V I E W :  
+ •   L  e  g  a  l    s  i  g  n  -  o  f  f    o  b  t  a  i  n  e  d  ?
+ •  S  e  c  u  r  i  t  y    r  e  v  i  e  w    c  o  m  p  l  e  t  e  d  ?
+ •  P  r  i  v  a  c  y    i  m  p  a  c  t    a  s  s  e  s  s  m  e  n  t    d  o  n  e  ?  
+D O C U M E N T A T I O N :  
+ •   P  r  i  v  a  c  y    p  o  l  i  c  y    u  p  d  a  t  e  d  ?  
+ •  T  e  r  m  s    o  f    s  e  r  v  i  c  e    u  p  d  a  t  e  d  ?  
+ •   A  u  d  i  t    t  r  a  i  l  s    i  m  p  l  e  m  e  n  t  e  d  ? S l i d e  1 6  o f  1 7
+Takeaway
+P M  C o m p l i a n c e  C h e c k l i s t
+Takeaway Template
+P a y P a l  P r o d u c t  M a n a g e m e n t  A c a d e m y R  e  g  u  l  a  t  o  r  y    &    C  o  m  p  l  i  a  n  c  e    F  r  a  m  e  w  o  r  k  s
+
+--- Page 17 ---
+P a y P a l  P M  A c a d e m y  •  M o d u l e  4 :  C o m p l i a n c e  F r a m e w o r k s S l i d e  1 7  o f  1 7
+Content
+K e y  T a k e a w a y s
+C o m p l i a n c e  i n  f i n t e c h  i s  f o u n d a t i o n a l — v i o l a t i o n s  h a v e  s e v e r e  c o n s e q u e n c e s
+K n o w  t h e  k e y  f r a m e w o r k s :  G D P R ,  C C P A ,  P C I - D S S ,  A M L ,  K Y C ,  W C A G
+P a r t n e r  w i t h  L e g a l ,  R i s k ,  S e c u r i t y ,  a n d  P r i v a c y  t e a m s  e a r l y
+I n v o l v e  c o m p l i a n c e  d u r i n g  d i s c o v e r y ,  n o t  j u s t  b e f o r e  l a u n c h
+D e s i g n  f o r  c o m p l i a n c e :  p r o g r e s s i v e  d i s c l o s u r e ,  c o n t e x t u a l  c o n s e n t ,  t r a n s p a r e n c y
+D o c u m e n t  y o u r  c o m p l i a n c e  d e c i s i o n s  a n d  r a t i o n a l e
+C o m p l i a n c e  a n d  g r e a t  U X  a r e  n o t  m u t u a l l y  e x c l u s i v e
+P a y P a l  P r o d u c t  M a n a g e m e n t  A c a d e m y R  e  g  u  l  a  t  o  r  y    &    C  o  m  p  l  i  a  n  c  e    F  r  a  m  e  w  o  r  k  s

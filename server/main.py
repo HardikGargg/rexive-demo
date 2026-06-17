@@ -17,6 +17,8 @@ from fellowships import router as fellowships_router, init_fellowships
 from discover import router as discover_router, init_discover
 from profile import router as profile_router, init_profile
 from notifications import router as notifications_router, init_notifications
+from taxonomy import router as taxonomy_router, init_taxonomy
+from admin import router as admin_router, init_admin
 
 app = FastAPI(title="Rexive API", version="1.0.0")
 
@@ -42,12 +44,16 @@ init_fellowships(supabase)
 init_discover(supabase)
 init_profile(supabase)
 init_notifications(supabase)
+init_taxonomy(supabase)
+init_admin(supabase)
 
 app.include_router(venues_router)
 app.include_router(fellowships_router)
 app.include_router(discover_router)
 app.include_router(profile_router)
 app.include_router(notifications_router)
+app.include_router(taxonomy_router)
+app.include_router(admin_router)
 
 
 # ─── Auth sync ────────────────────────────────────────────────────────────────

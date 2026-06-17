@@ -24,6 +24,7 @@ class ProfileIn(BaseModel):
     current_research_problem: str = ""
     research_interests: str = ""
     bio: str = ""
+    interest_labels: Optional[list[str]] = None  # taxonomy label slugs e.g. ["cs.ai", "cs.cv"]
 
 
 def _resolve_user_id(firebase_uid: str) -> int:
@@ -44,6 +45,24 @@ def _compute_and_store_vector(user_id: int, payload: ProfileIn):
         "bio":                      payload.bio,
         "problem_vector":           vector,
     }, on_conflict="user_id").execute()
+
+
+def _upsert_interest_labels(user_id: int, label_slugs: list[str]):
+    """Replace user_interests with the given taxonomy label slugs."""
+    if not label_slugs:
+        return
+    labels_res = (
+        _supabase.table("taxonomy_label")
+        .select("id, slug")
+        .in_("slug", label_slugs)
+        .execute()
+    )
+    found_ids = [row["id"] for row in (labels_res.data or [])]
+    if not found_ids:
+        return
+    _supabase.table("user_interests").delete().eq("user_id", user_id).execute()
+    rows = [{"user_id": user_id, "label_id": lid} for lid in found_ids]
+    _supabase.table("user_interests").insert(rows).execute()
 
 
 @router.get("")
@@ -67,6 +86,8 @@ async def create_profile(
     if payload.role:
         _supabase.table("users").update({"role": payload.role}).eq("user_id", user_id).execute()
     _compute_and_store_vector(user_id, payload)
+    if payload.interest_labels:
+        _upsert_interest_labels(user_id, payload.interest_labels)
     return {"ok": True}
 
 
@@ -77,4 +98,6 @@ async def update_profile(
 ):
     user_id = _resolve_user_id(firebase_uid)
     _compute_and_store_vector(user_id, payload)
+    if payload.interest_labels:
+        _upsert_interest_labels(user_id, payload.interest_labels)
     return {"ok": True}

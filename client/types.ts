@@ -1,3 +1,23 @@
+// ─── Taxonomy ─────────────────────────────────────────────────────────────────
+
+export interface TaxonomyLabel {
+  id: number;
+  domain_id: number;
+  slug: string;        // e.g. 'cs.ai', 'math.algebra'
+  short_code: string;  // e.g. 'AI', 'CV'
+  label: string;       // e.g. 'Artificial Intelligence'
+  sort_order: number;
+}
+
+export interface TaxonomyDomain {
+  id: number;
+  slug: string;       // e.g. 'cs', 'math', 'econ'
+  label: string;      // e.g. 'Computer Science'
+  icon?: string;      // optional emoji
+  sort_order: number;
+  labels?: TaxonomyLabel[];  // populated by /taxonomy/tree
+}
+
 // ─── User ─────────────────────────────────────────────────────────────────────
 
 export type UserRole = 'Student' | 'Researcher' | 'Professor' | 'Engineer' | 'UG_Student';
@@ -172,6 +192,8 @@ export interface DiscoverItem {
   title: string;
   subtitle: string;
   similarity: number;
+  label_score?: number;   // taxonomy overlap score from hybrid RPC
+  combined?: number;      // blended score (similarity + label_score)
   deadline: string | null;
   url: string;
   meta: Record<string, unknown>;

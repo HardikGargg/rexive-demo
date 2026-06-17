@@ -8,6 +8,7 @@ from supabase import Client
 
 from auth import get_current_firebase_uid
 from deadline_refresh import run_all as run_deadline_refresh
+from ingestion_health import compute_health
 
 router = APIRouter(prefix="/api/v1", tags=["notifications"])
 
@@ -60,17 +61,41 @@ def _verify_cron_secret(x_cron_secret: Optional[str]) -> None:
 
 
 @router.post("/cron/refresh-venue-deadlines")
-async def refresh_venue_deadlines(x_cron_secret: Optional[str] = Header(None)):
+async def refresh_venue_deadlines(
+    x_cron_secret: Optional[str] = Header(None),
+    require_verified: Optional[bool] = None,
+):
     _verify_cron_secret(x_cron_secret)
-    stats = run_deadline_refresh(_supabase)
+    # Default comes from env (REXIVE_REQUIRE_VERIFIED, default true) so the live
+    # cron can be loosened during the anchor-approval transition without code
+    # changes; an explicit query param always wins.
+    if require_verified is None:
+        require_verified = os.getenv("REXIVE_REQUIRE_VERIFIED", "true").lower() != "false"
+    stats = run_deadline_refresh(_supabase, require_verified=require_verified)
     return {
-        "venues_scanned":   stats.venues_scanned,
-        "candidates_found": stats.candidates_found,
-        "events_upserted":  stats.events_upserted,
-        "events_changed":   stats.events_changed,
-        "sources_written":  stats.sources_written,
-        "errors":           stats.errors[:20],
+        "sync_run_id":        stats.sync_run_id,
+        "venues_scanned":     stats.venues_scanned,
+        "candidates_found":   stats.candidates_found,
+        "events_upserted":    stats.events_upserted,
+        "events_changed":     stats.events_changed,
+        "events_quarantined": stats.events_quarantined,
+        "events_rejected":    stats.events_rejected,
+        "events_skipped":     stats.events_skipped,
+        "ambiguous_acronyms": stats.ambiguous_acronyms,
+        "sources_written":    stats.sources_written,
+        "errors":             stats.errors[:20],
     }
+
+
+@router.post("/cron/ingestion-health")
+async def ingestion_health(x_cron_secret: Optional[str] = Header(None)):
+    """Observability + alerting summary for the venue ingestion pipelines.
+
+    Cron can POST this after a sync run and act on the returned `alerts` list
+    (e.g. ping a channel when `ok` is false or a parser breaks).
+    """
+    _verify_cron_secret(x_cron_secret)
+    return compute_health(_supabase)
 
 
 @router.post("/cron/deadline-reminders")

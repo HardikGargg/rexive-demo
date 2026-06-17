@@ -1,47 +1,71 @@
-@tailwind base;
-@tailwind components;
-@tailwind utilities;
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --font-sans: 'Inter', ui-sans-serif, system-ui, sans-serif;
+  --font-serif: 'DM Serif Display', ui-serif, Georgia, serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, monospace;
+  --color-page: #f8fafc;
+  --color-card: #ffffff;
+  --color-ink: #0b1c30;
+  --color-border: #c6c6cd;
+}
 
 :root {
-  --rn-accent: #000000;
-  --rn-black: #000000;
-  --rn-border: #f1f5f9;
+  --page-bg: #f8fafc;
+  --card-bg: #ffffff;
+  --rn-accent: #006a61;
+  --rn-black: #0b1c30;
+  --rn-border: #c6c6cd;
   --rn-bg: #ffffff;
 }
-.dark {
-  --rn-accent: #ffffff;
-  --rn-black: #ffffff;
-  --rn-bg: #000000;
-  --rn-border: #1a1a1a;
+
+*, *::before, *::after {
+  box-sizing: border-box;
 }
-body {
-  font-family: 'Inter', sans-serif;
-  color: var(--rn-black);
-  background-color: #fafafa;
+
+html {
   -webkit-font-smoothing: antialiased;
-  transition: background-color 0.2s ease, color 0.2s ease;
+  -moz-osx-font-smoothing: grayscale;
 }
-.dark body {
-  background-color: #000000;
-  color: #f8fafc;
+
+body,
+#root {
+  min-height: 100%;
+  font-family: var(--font-sans);
+  color: var(--rn-black);
+  background-color: var(--page-bg);
 }
+
+/* Scrollbar styling */
+::-webkit-scrollbar {
+  width: 4px;
+  height: 4px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+  border-radius: 9999px;
+}
+
 .mono {
-  font-family: 'JetBrains Mono', monospace;
+  font-family: var(--font-mono);
 }
+
 .rx-card {
-  background: white;
+  background: var(--card-bg);
   border-radius: 1rem;
-  border: 1px solid #f1f5f9;
+  border: 1px solid var(--rn-border);
   transition: box-shadow 0.2s ease, border-color 0.2s ease;
-}
-.dark .rx-card {
-  background: #0a0a0a;
-  border-color: #1a1a1a;
 }
 .rx-card:hover {
   box-shadow: 0 4px 20px rgba(0, 0, 0, 0.06);
   border-color: #e2e8f0;
 }
+
 @keyframes rx-slide-up {
   from {
     opacity: 0;

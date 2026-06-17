@@ -7,6 +7,19 @@ import { fetchRecommendedVenues } from '../../services/discoverService';
 import type { Venue, ResearchArea, VenueFilters, VenueSort } from '../../types';
 import type { DiscoverItem } from '../../types';
 import { RecommendedSection } from '../shared/RecommendedSection';
+import {
+  Search,
+  MapPin,
+  Calendar,
+  Bookmark,
+  SlidersHorizontal,
+  ArrowUpDown,
+  Clock,
+  AlertCircle,
+  ChevronDown,
+  ChevronUp,
+  BookOpen,
+} from 'lucide-react';
 
 interface VenuesBrowseProps {
   dbUserId: number | null;
@@ -17,46 +30,40 @@ interface VenuesBrowseProps {
 const RankBadge: React.FC<{ rank: string | null }> = ({ rank }) => {
   if (!rank || rank === 'N/A') return null;
   const style =
-    rank === 'A*' ? 'border-amber-400 text-amber-600 dark:text-amber-400 bg-amber-50 dark:bg-amber-900/20' :
-    rank === 'A'  ? 'border-blue-400 text-blue-600 dark:text-blue-400 bg-blue-50 dark:bg-blue-900/20' :
-    rank === 'B'  ? 'border-slate-300 text-slate-600 bg-slate-50 dark:bg-neutral-800' :
-                    'border-slate-200 text-slate-400 bg-slate-50 dark:bg-neutral-800';
+    rank === 'A*' ? 'border-amber-400 text-amber-600 bg-amber-50' :
+    rank === 'A'  ? 'border-[#d3e4fe] text-[#006a61] bg-[#e5eeff]' :
+    rank === 'B'  ? 'border-slate-200 text-slate-600 bg-slate-50' :
+                    'border-slate-200 text-slate-400 bg-slate-50';
   return (
-    <span className={`text-[9px] font-black px-1.5 py-0.5 rounded border uppercase tracking-widest ${style}`}>
+    <span className={`text-[9px] font-bold px-1.5 py-0.5 rounded border uppercase tracking-widest ${style}`}>
       {rank}
     </span>
   );
 };
 
-const AreaChip: React.FC<{ label: string }> = ({ label }) => (
-  <span className="text-[9px] px-1.5 py-0.5 rounded bg-violet-50 dark:bg-violet-900/20 border border-violet-100 dark:border-violet-800 text-violet-600 dark:text-violet-400 font-semibold">
-    {label}
-  </span>
-);
-
-// ─── Venue card ───────────────────────────────────────────────────────────────
+// ─── Venue Card ───────────────────────────────────────────────────────────────
 const VenueCard: React.FC<{
   venue: Venue;
   dbUserId: number | null;
   areaMap: Record<string, string>;
   onFollowChange: (id: string, following: boolean) => void;
 }> = ({ venue, dbUserId, areaMap, onFollowChange }) => {
-  const navigate = useNavigate();
+  const navigate   = useNavigate();
   const [following, setFollowing] = useState(!!venue.is_following);
-  const [loading, setLoading]     = useState(false);
-  const [error, setError]         = useState<string | null>(null);
+  const [loading,   setLoading]   = useState(false);
+  const [error,     setError]     = useState<string | null>(null);
 
   const handleFollow = async (e: React.MouseEvent) => {
     e.stopPropagation();
     if (!dbUserId) { setError('Log in to follow venues'); setTimeout(() => setError(null), 3000); return; }
     setLoading(true);
     try {
-      const res = await toggleFollowVenue(venue.id, dbUserId);
+      const res  = await toggleFollowVenue(venue.id, dbUserId);
       const isNow = res.action === 'followed';
       setFollowing(isNow);
       onFollowChange(venue.id, isNow);
     } catch { setError('Failed — try again'); setTimeout(() => setError(null), 3000); }
-    finally   { setLoading(false); }
+    finally  { setLoading(false); }
   };
 
   const deadline  = venue.next_deadline;
@@ -66,97 +73,104 @@ const VenueCard: React.FC<{
 
   const displayAreas = (venue.area_slugs || []).slice(0, 3).map(s => areaMap[s]).filter(Boolean);
 
+  const hasClosingSoon = daysUntil !== null && daysUntil > 0 && daysUntil < 14;
+
   return (
-    <div
+    <article
       onClick={() => navigate(`/venues/${venue.id}`)}
-      className="group bg-white dark:bg-neutral-900 border border-slate-100 dark:border-neutral-800 rounded-2xl p-5 cursor-pointer hover:shadow-md hover:border-slate-200 dark:hover:border-neutral-700 transition-all duration-200 flex flex-col gap-3"
+      className="bg-white border border-[#c6c6cd] hover:border-[#006a61]/60 transition-all duration-300 p-5 rounded-xl flex flex-col justify-between hover:shadow-md relative group cursor-pointer"
     >
-      <div className="flex items-start justify-between gap-2">
-        <div className="min-w-0">
-          <div className="flex items-center gap-1.5 mb-1 flex-wrap">
-            <span className={`text-[9px] px-1.5 py-0.5 rounded font-black uppercase tracking-widest border ${
-              venue.type === 'conference'
-                ? 'border-violet-200 text-violet-600 dark:text-violet-400 bg-violet-50 dark:bg-violet-900/20 dark:border-violet-800'
-                : 'border-sky-200 text-sky-600 dark:text-sky-400 bg-sky-50 dark:bg-sky-900/20 dark:border-sky-800'
-            }`}>{venue.type}</span>
-            <RankBadge rank={venue.core_rank} />
-            {venue.ccf_tier && venue.ccf_tier !== 'N/A' && (
-              <span className="text-[9px] font-black px-1.5 py-0.5 rounded border border-emerald-200 text-emerald-700 dark:text-emerald-400 bg-emerald-50 dark:bg-emerald-900/20 uppercase tracking-widest">
-                CCF {venue.ccf_tier}
+      {/* Follow button */}
+      <button
+        onClick={handleFollow}
+        disabled={loading}
+        className={`absolute top-4 right-4 p-1.5 rounded-full bg-white shadow border transition-all z-10 ${
+          following
+            ? 'text-[#006a61] border-[#006a61]/35 opacity-100'
+            : 'text-slate-400 hover:text-[#006a61] border-slate-100 opacity-0 group-hover:opacity-100'
+        }`}
+        title={following ? 'Unfollow' : 'Follow venue'}
+      >
+        <Bookmark className={`w-4 h-4 ${following ? 'fill-[#006a61]' : ''}`} />
+      </button>
+      {error && <p className="absolute top-10 right-4 text-[9px] text-red-500 font-semibold z-10">⚠ {error}</p>}
+
+      <div>
+        {/* Badges */}
+        <div className="flex flex-wrap items-center gap-2 mb-3">
+          <span className={`px-2 py-0.5 rounded text-[9px] font-bold uppercase tracking-wide border ${
+            venue.type === 'conference'
+              ? 'bg-[#e5eeff] text-[#0b1c30] border-[#d3e4fe]'
+              : 'bg-emerald-50 text-emerald-800 border-emerald-100'
+          }`}>
+            {venue.acronym} · {venue.type}
+          </span>
+          <RankBadge rank={venue.core_rank} />
+          {venue.ccf_tier && venue.ccf_tier !== 'N/A' && (
+            <span className="text-[9px] font-bold px-1.5 py-0.5 rounded border border-emerald-200 text-emerald-700 bg-emerald-50 uppercase tracking-widest">
+              CCF {venue.ccf_tier}
+            </span>
+          )}
+          {venue.open_submission && (
+            <span className="text-[8px] font-bold bg-emerald-600 text-white px-1.5 py-0.5 rounded uppercase tracking-widest">CFP Open</span>
+          )}
+          {venue.has_deadline_update && (
+            <span className="text-[8px] font-bold bg-amber-500 text-white px-1.5 py-0.5 rounded uppercase tracking-widest">Updated</span>
+          )}
+        </div>
+
+        {/* Name */}
+        <h3 className="text-[15px] font-serif font-bold text-[#0b1c30] leading-tight line-clamp-2 group-hover:text-[#006a61] transition-colors mb-1">
+          {venue.full_name}
+        </h3>
+
+        {/* Research areas */}
+        {displayAreas.length > 0 && (
+          <div className="flex flex-wrap gap-1 mt-1">
+            {displayAreas.map(label => (
+              <span key={label} className="text-[9px] px-1.5 py-0.5 rounded bg-[#e5eeff] border border-[#d3e4fe] text-[#0b1c30] font-semibold">
+                {label}
               </span>
-            )}
-            {venue.open_submission && (
-              <span className="text-[8px] font-black bg-emerald-600 text-white px-1.5 py-0.5 rounded uppercase tracking-widest">CFP Open</span>
-            )}
-            {venue.has_deadline_update && (
-              <span className="text-[8px] font-black bg-amber-500 text-white px-1.5 py-0.5 rounded uppercase tracking-widest">Updated</span>
-            )}
+            ))}
           </div>
-          <h3 className="text-lg font-black text-black dark:text-white tracking-tight leading-tight group-hover:text-violet-600 dark:group-hover:text-violet-400 transition-colors">
-            {venue.acronym}
-          </h3>
-          <p className="text-[11px] text-slate-500 dark:text-slate-400 mt-0.5 line-clamp-1">{venue.full_name}</p>
-        </div>
-
-        <div className="flex flex-col items-end gap-1.5 flex-shrink-0">
-          <button
-            onClick={handleFollow}
-            disabled={loading}
-            className={`text-[10px] font-black px-3 py-1.5 rounded-lg border transition-all uppercase tracking-widest disabled:opacity-60 ${
-              following
-                ? 'bg-black dark:bg-white text-white dark:text-black border-black dark:border-white'
-                : 'bg-white dark:bg-neutral-800 text-slate-600 dark:text-slate-300 border-slate-200 dark:border-neutral-700 hover:border-violet-400 hover:text-violet-600'
-            }`}
-          >
-            {loading
-              ? <span className="w-2.5 h-2.5 border-2 border-current border-t-transparent rounded-full animate-spin inline-block" />
-              : following ? '✓ Following' : '+ Follow'}
-          </button>
-          {error && <p className="text-[9px] text-red-500 font-semibold">⚠ {error}</p>}
-        </div>
-      </div>
-
-      <div className="flex items-center gap-3 flex-wrap">
-        {venue.h_index && (
-          <span className="text-[11px] font-semibold text-slate-600 dark:text-slate-400">H-{venue.h_index}</span>
         )}
-        {displayAreas.map(label => <AreaChip key={label} label={label} />)}
       </div>
 
+      {/* Deadline bar */}
       {deadline && daysUntil !== null && daysUntil > 0 && (
-        <div className={`flex items-center gap-2 px-3 py-2 rounded-xl text-[11px] font-semibold ${
-          daysUntil < 14
-            ? 'bg-red-50 dark:bg-red-900/20 text-red-600 dark:text-red-400 border border-red-100 dark:border-red-800'
-            : 'bg-emerald-50 dark:bg-emerald-900/20 text-emerald-700 dark:text-emerald-400 border border-emerald-100 dark:border-emerald-800'
+        <div className={`mt-4 flex items-center gap-2 px-3 py-2 rounded-lg text-[11px] font-semibold ${
+          hasClosingSoon
+            ? 'bg-rose-50 text-rose-600 border border-rose-100'
+            : 'bg-[#e5eeff] text-[#006a61] border border-[#d3e4fe]'
         }`}>
-          <span>{daysUntil < 14 ? '🔥' : '📅'}</span>
+          <span>{hasClosingSoon ? '🔥' : '📅'}</span>
           <span>
-            {daysUntil < 14 ? 'Deadline in ' : 'Submission deadline: '}
+            {hasClosingSoon ? 'Deadline in ' : 'Submission deadline: '}
             <strong>{daysUntil} days</strong>
             {daysUntil >= 14 && ` · ${new Date(deadline).toLocaleDateString('en-US', { month: 'short', day: 'numeric' })}`}
           </span>
         </div>
       )}
       {deadline && daysUntil !== null && daysUntil <= 0 && (
-        <div className="flex items-center gap-2 px-3 py-2 rounded-xl text-[11px] font-semibold bg-slate-50 dark:bg-neutral-800 text-slate-400 border border-slate-100 dark:border-neutral-700">
+        <div className="mt-4 flex items-center gap-2 px-3 py-2 rounded-lg text-[11px] font-semibold bg-slate-50 text-slate-400 border border-slate-100">
           <span>⏳</span>
           <span>Submissions closed for {venue.next_event_year}</span>
         </div>
       )}
       {venue.accepts_submissions_year_round && !deadline && (
-        <div className="flex items-center gap-2 px-3 py-2 rounded-xl text-[11px] font-semibold bg-sky-50 dark:bg-sky-900/20 text-sky-700 dark:text-sky-400 border border-sky-100 dark:border-sky-800">
+        <div className="mt-4 flex items-center gap-2 px-3 py-2 rounded-lg text-[11px] font-semibold bg-emerald-50 text-emerald-700 border border-emerald-100">
           <span>📖</span>
           <span>Accepts submissions year-round</span>
         </div>
       )}
-    </div>
+    </article>
   );
 };
 
-// ─── Filter bar ───────────────────────────────────────────────────────────────
+// ─── Sidebar Filters ──────────────────────────────────────────────────────────
 const TIERS = ['A*', 'A', 'B', 'C'];
 
-const FilterBar: React.FC<{
+const FilterSidebar: React.FC<{
   q: string; onQChange: (v: string) => void;
   typeFilter: '' | 'conference' | 'journal'; onTypeChange: (v: '' | 'conference' | 'journal') => void;
   tierFilter: string[]; onTierChange: (v: string[]) => void;
@@ -164,72 +178,135 @@ const FilterBar: React.FC<{
   openOnly: boolean; onOpenOnlyChange: (v: boolean) => void;
   sort: VenueSort; onSortChange: (v: VenueSort) => void;
   areas: ResearchArea[];
-}> = ({ q, onQChange, typeFilter, onTypeChange, tierFilter, onTierChange, areaFilter, onAreaChange, openOnly, onOpenOnlyChange, sort, onSortChange, areas }) => {
+  activeCount: number;
+  onClear: () => void;
+}> = ({ q, onQChange, typeFilter, onTypeChange, tierFilter, onTierChange, areaFilter, onAreaChange, openOnly, onOpenOnlyChange, sort, onSortChange, areas, activeCount, onClear }) => {
+  const [typeOpen, setTypeOpen]   = useState(true);
+  const [tierOpen, setTierOpen]   = useState(true);
+  const [areaOpen, setAreaOpen]   = useState(false);
+  const [sortOpen, setSortOpen]   = useState(false);
+
   const toggleTier = (t: string) =>
     onTierChange(tierFilter.includes(t) ? tierFilter.filter(x => x !== t) : [...tierFilter, t]);
   const toggleArea = (s: string) =>
     onAreaChange(areaFilter.includes(s) ? areaFilter.filter(x => x !== s) : [...areaFilter, s]);
-  const activeCount = (typeFilter ? 1 : 0) + tierFilter.length + areaFilter.length + (openOnly ? 1 : 0);
 
   return (
-    <div className="space-y-3">
-      <div className="flex gap-3 flex-wrap">
-        <div className="relative flex-1 min-w-0">
-          <svg className="absolute left-3 top-1/2 -translate-y-1/2 w-4 h-4 text-slate-400" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-            <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z" />
-          </svg>
-          <input value={q} onChange={e => onQChange(e.target.value)} placeholder="Search venues, fields…"
-            className="w-full pl-9 pr-4 py-2.5 text-sm bg-white dark:bg-neutral-900 border border-slate-200 dark:border-neutral-700 rounded-xl focus:outline-none focus:border-violet-400 dark:focus:border-violet-500 transition-colors text-slate-900 dark:text-slate-100 placeholder-slate-400" />
-        </div>
-        <select value={sort} onChange={e => onSortChange(e.target.value as VenueSort)}
-          className="text-[11px] font-black uppercase tracking-widest px-3 py-2 rounded-xl bg-white dark:bg-neutral-900 border border-slate-200 dark:border-neutral-700 text-slate-600 dark:text-slate-300 focus:outline-none focus:border-violet-400">
-          <option value="acronym">A – Z</option>
-          <option value="tier">By Tier</option>
-          <option value="deadline_soonest">Earliest Deadline</option>
-          <option value="recently_updated">Recently Updated</option>
-        </select>
-      </div>
-
-      <div className="flex gap-1 bg-slate-100 dark:bg-neutral-900 p-1 rounded-xl w-fit">
-        {(['', 'conference', 'journal'] as const).map(f => (
-          <button key={f || 'all'} onClick={() => onTypeChange(f)}
-            className={`px-3 py-1.5 rounded-lg text-[11px] font-black uppercase tracking-widest transition-all ${
-              typeFilter === f ? 'bg-white dark:bg-black text-black dark:text-white shadow-sm' : 'text-slate-400 hover:text-slate-600'
-            }`}>{f || 'All'}</button>
-        ))}
-      </div>
-
-      <div className="flex flex-wrap gap-2 items-center">
-        <span className="text-[10px] font-black uppercase tracking-widest text-slate-400">CORE:</span>
-        {TIERS.map(t => (
-          <button key={t} onClick={() => toggleTier(t)}
-            className={`text-[10px] font-black px-2.5 py-1 rounded-lg border uppercase tracking-widest transition-all ${
-              tierFilter.includes(t) ? 'bg-amber-500 text-white border-amber-500' : 'bg-white dark:bg-neutral-900 text-slate-500 border-slate-200 dark:border-neutral-700 hover:border-amber-300'
-            }`}>{t}</button>
-        ))}
-        <button onClick={() => onOpenOnlyChange(!openOnly)}
-          className={`text-[10px] font-black px-2.5 py-1 rounded-lg border uppercase tracking-widest transition-all ml-1 ${
-            openOnly ? 'bg-emerald-600 text-white border-emerald-600' : 'bg-white dark:bg-neutral-900 text-slate-500 border-slate-200 dark:border-neutral-700 hover:border-emerald-400'
-          }`}>CFP Open</button>
+    <aside className="w-full lg:w-64 shrink-0 bg-white border border-[#c6c6cd] rounded-xl p-5 shadow-sm space-y-5">
+      {/* Header */}
+      <div className="flex items-center justify-between pb-3 border-b border-slate-100">
+        <span className="text-[11px] font-bold tracking-wider text-slate-400 uppercase">Filters</span>
         {activeCount > 0 && (
-          <button onClick={() => { onTypeChange(''); onTierChange([]); onAreaChange([]); onOpenOnlyChange(false); }}
-            className="text-[10px] font-semibold text-slate-400 hover:text-slate-600 transition-colors ml-1">
-            Clear ({activeCount})
+          <button onClick={onClear} className="text-xs font-bold text-[#006a61] hover:text-teal-700 transition-colors">
+            Clear All ({activeCount})
           </button>
         )}
       </div>
 
+      {/* Type */}
+      <div className="space-y-3">
+        <button onClick={() => setTypeOpen(!typeOpen)} className="w-full flex justify-between items-center text-left">
+          <span className="text-xs font-bold text-[#0b1c30]">Venue Type</span>
+          {typeOpen ? <ChevronUp className="w-3.5 h-3.5 text-slate-400" /> : <ChevronDown className="w-3.5 h-3.5 text-slate-400" />}
+        </button>
+        {typeOpen && (
+          <div className="flex gap-1 bg-slate-100 p-1 rounded-lg">
+            {(['', 'conference', 'journal'] as const).map(f => (
+              <button key={f || 'all'} onClick={() => onTypeChange(f)}
+                className={`flex-1 px-2 py-1.5 rounded text-[10px] font-bold uppercase tracking-wider transition-all ${
+                  typeFilter === f ? 'bg-white text-[#0b1c30] shadow-sm' : 'text-slate-400 hover:text-slate-600'
+                }`}>
+                {f || 'All'}
+              </button>
+            ))}
+          </div>
+        )}
+      </div>
+
+      {/* CORE Tier */}
+      <div className="space-y-3 pt-3 border-t border-slate-100">
+        <button onClick={() => setTierOpen(!tierOpen)} className="w-full flex justify-between items-center text-left">
+          <span className="text-xs font-bold text-[#0b1c30]">CORE Rank</span>
+          {tierOpen ? <ChevronUp className="w-3.5 h-3.5 text-slate-400" /> : <ChevronDown className="w-3.5 h-3.5 text-slate-400" />}
+        </button>
+        {tierOpen && (
+          <div className="flex flex-wrap gap-1.5">
+            {TIERS.map(t => (
+              <button key={t} onClick={() => toggleTier(t)}
+                className={`text-[10px] font-bold px-2.5 py-1 rounded-lg border uppercase tracking-wider transition-all ${
+                  tierFilter.includes(t) ? 'bg-amber-500 text-white border-amber-500' : 'bg-white text-slate-500 border-slate-200 hover:border-amber-300'
+                }`}>
+                {t}
+              </button>
+            ))}
+          </div>
+        )}
+      </div>
+
+      {/* CFP Open toggle */}
+      <div className="pt-3 border-t border-slate-100">
+        <label className="flex items-center space-x-2.5 text-xs text-slate-600 font-medium cursor-pointer select-none hover:text-[#0b1c30] transition-colors">
+          <input
+            type="checkbox"
+            checked={openOnly}
+            onChange={e => onOpenOnlyChange(e.target.checked)}
+            className="rounded border-[#c6c6cd] w-3.5 h-3.5 cursor-pointer accent-[#006a61]"
+          />
+          <span>CFP Open Only</span>
+        </label>
+      </div>
+
+      {/* Research Areas */}
       {areas.length > 0 && (
-        <div className="flex flex-wrap gap-1.5">
-          {areas.map(ra => (
-            <button key={ra.slug} onClick={() => toggleArea(ra.slug)}
-              className={`text-[10px] font-semibold px-2.5 py-1 rounded-lg border transition-all ${
-                areaFilter.includes(ra.slug) ? 'bg-violet-600 text-white border-violet-600' : 'bg-white dark:bg-neutral-900 text-slate-500 dark:text-slate-400 border-slate-200 dark:border-neutral-700 hover:border-violet-300 hover:text-violet-600'
-              }`}>{ra.label}</button>
-          ))}
+        <div className="space-y-3 pt-3 border-t border-slate-100">
+          <button onClick={() => setAreaOpen(!areaOpen)} className="w-full flex justify-between items-center text-left">
+            <span className="text-xs font-bold text-[#0b1c30]">Research Areas</span>
+            {areaOpen ? <ChevronUp className="w-3.5 h-3.5 text-slate-400" /> : <ChevronDown className="w-3.5 h-3.5 text-slate-400" />}
+          </button>
+          {areaOpen && (
+            <div className="flex flex-wrap gap-1.5">
+              {areas.map(ra => (
+                <button key={ra.slug} onClick={() => toggleArea(ra.slug)}
+                  className={`text-[10px] font-semibold px-2 py-1 rounded-lg border transition-all ${
+                    areaFilter.includes(ra.slug) ? 'bg-[#006a61] text-white border-[#006a61]' : 'bg-white text-slate-500 border-slate-200 hover:border-[#006a61]/40 hover:text-[#006a61]'
+                  }`}>
+                  {ra.label}
+                </button>
+              ))}
+            </div>
+          )}
         </div>
       )}
-    </div>
+
+      {/* Sort */}
+      <div className="space-y-3 pt-3 border-t border-slate-100">
+        <button onClick={() => setSortOpen(!sortOpen)} className="w-full flex justify-between items-center text-left">
+          <span className="text-xs font-bold text-[#0b1c30]">Sort By</span>
+          {sortOpen ? <ChevronUp className="w-3.5 h-3.5 text-slate-400" /> : <ChevronDown className="w-3.5 h-3.5 text-slate-400" />}
+        </button>
+        {sortOpen && (
+          <div className="space-y-1">
+            {[
+              { value: 'acronym',          label: 'Name (A–Z)' },
+              { value: 'tier',             label: 'By Tier' },
+              { value: 'deadline_soonest', label: 'Earliest Deadline' },
+              { value: 'recently_updated', label: 'Recently Updated' },
+            ].map(opt => (
+              <label key={opt.value} className="flex items-center space-x-2.5 text-xs text-slate-600 font-medium cursor-pointer select-none hover:text-[#0b1c30] transition-colors">
+                <input
+                  type="radio"
+                  name="sort"
+                  checked={sort === opt.value}
+                  onChange={() => onSortChange(opt.value as VenueSort)}
+                  className="accent-[#006a61] cursor-pointer"
+                />
+                <span>{opt.label}</span>
+              </label>
+            ))}
+          </div>
+        )}
+      </div>
+    </aside>
   );
 };
 
@@ -240,12 +317,14 @@ const VenuesBrowse: React.FC<VenuesBrowseProps> = ({ dbUserId, hasProfile = fals
   const [loading,     setLoading]     = useState(true);
   const [recommended, setRecommended] = useState<DiscoverItem[]>([]);
   const [recLoading,  setRecLoading]  = useState(false);
+
   const [q,          setQ]          = useState('');
   const [typeFilter, setTypeFilter] = useState<'' | 'conference' | 'journal'>('');
   const [tierFilter, setTierFilter] = useState<string[]>([]);
   const [areaFilter, setAreaFilter] = useState<string[]>([]);
   const [openOnly,   setOpenOnly]   = useState(false);
   const [sort,       setSort]       = useState<VenueSort>('acronym');
+
   const debounceRef = useRef<ReturnType<typeof setTimeout> | null>(null);
 
   const areaMap: Record<string, string> = {};
@@ -264,7 +343,6 @@ const VenuesBrowse: React.FC<VenuesBrowseProps> = ({ dbUserId, hasProfile = fals
     fetchResearchAreas().then(setAreas).catch(console.error);
   }, []);
 
-  // Load recommendations if profile exists
   useEffect(() => {
     if (!hasProfile) return;
     setRecLoading(true);
@@ -277,7 +355,14 @@ const VenuesBrowse: React.FC<VenuesBrowseProps> = ({ dbUserId, hasProfile = fals
   useEffect(() => {
     if (debounceRef.current) clearTimeout(debounceRef.current);
     debounceRef.current = setTimeout(() => {
-      load({ type: typeFilter || null, core_tier: tierFilter.length ? tierFilter : undefined, area_slug: areaFilter.length ? areaFilter : undefined, q: q || undefined, open_submission: openOnly || null, sort });
+      load({
+        type: typeFilter || null,
+        core_tier: tierFilter.length ? tierFilter : undefined,
+        area_slug: areaFilter.length ? areaFilter : undefined,
+        q: q || undefined,
+        open_submission: openOnly || null,
+        sort,
+      });
     }, q ? 300 : 0);
     return () => { if (debounceRef.current) clearTimeout(debounceRef.current); };
   }, [q, typeFilter, tierFilter, areaFilter, openOnly, sort, load]);
@@ -286,19 +371,37 @@ const VenuesBrowse: React.FC<VenuesBrowseProps> = ({ dbUserId, hasProfile = fals
     setVenues(prev => prev.map(v => v.id === id ? { ...v, is_following: following } : v));
   };
 
+  const clearAll = () => { setTypeFilter(''); setTierFilter([]); setAreaFilter([]); setOpenOnly(false); };
+  const activeCount = (typeFilter ? 1 : 0) + tierFilter.length + areaFilter.length + (openOnly ? 1 : 0);
+
   const conferences = venues.filter(v => v.type === 'conference');
   const journals    = venues.filter(v => v.type === 'journal');
 
   return (
-    <div className="space-y-6">
-      <div>
-        <h2 className="text-2xl font-black text-black dark:text-white tracking-tight">Venues</h2>
-        <p className="text-sm text-slate-500 dark:text-slate-400 mt-1">
-          Follow conferences and journals to track deadlines and new publications.
-        </p>
-      </div>
+    <div className="space-y-8">
+      {/* Header */}
+      <header className="pb-6 border-b border-slate-200 flex flex-col md:flex-row md:items-end justify-between gap-6">
+        <div>
+          <h1 className="text-3xl font-serif font-semibold text-[#0b1c30] tracking-tight">Venues Directory</h1>
+          <p className="text-sm text-slate-500 mt-2 leading-relaxed">
+            Discover and track top-tier academic conferences and journals. Monitor deadlines, submission guidelines, and impact metrics.
+          </p>
+        </div>
 
-      {/* Recommended for You strip */}
+        <div className="flex items-center gap-3 w-full md:w-auto">
+          <div className="relative w-full md:w-64">
+            <Search className="w-4 h-4 text-slate-400 absolute left-3 top-1/2 -translate-y-1/2" />
+            <input
+              value={q}
+              onChange={e => setQ(e.target.value)}
+              placeholder="Search venues, fields…"
+              className="w-full pl-9 pr-4 py-2 bg-white border border-[#c6c6cd] rounded-lg text-xs font-semibold focus:outline-none focus:border-[#006a61] w-full focus:ring-1 focus:ring-[#006a61] shadow-sm"
+            />
+          </div>
+        </div>
+      </header>
+
+      {/* Recommended strip */}
       {(hasProfile || recLoading) && (
         <RecommendedSection
           title="Recommended for You"
@@ -309,46 +412,70 @@ const VenuesBrowse: React.FC<VenuesBrowseProps> = ({ dbUserId, hasProfile = fals
           skeletonCount={4}
         />
       )}
-      <FilterBar q={q} onQChange={setQ} typeFilter={typeFilter} onTypeChange={setTypeFilter}
-        tierFilter={tierFilter} onTierChange={setTierFilter} areaFilter={areaFilter} onAreaChange={setAreaFilter}
-        openOnly={openOnly} onOpenOnlyChange={setOpenOnly} sort={sort} onSortChange={setSort} areas={areas} />
 
-      {loading ? (
-        <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
-          {[1,2,3,4,5,6].map(i => <div key={i} className="h-36 bg-slate-100 dark:bg-neutral-900 rounded-2xl animate-pulse" />)}
-        </div>
-      ) : venues.length === 0 ? (
-        <div className="text-center py-16 text-slate-400">
-          <p className="text-4xl mb-3">🔭</p>
-          <p className="font-medium">No venues found</p>
-          <p className="text-sm mt-1">Try adjusting the filters above.</p>
-        </div>
-      ) : (
-        <div className="space-y-8">
-          {(typeFilter === '' || typeFilter === 'conference') && conferences.length > 0 && (
-            <div>
-              <div className="flex items-center gap-3 mb-4">
-                <span className="w-2 h-2 rounded-full bg-violet-500" />
-                <h3 className="text-[11px] font-black uppercase tracking-widest text-slate-400">Conferences ({conferences.length})</h3>
-              </div>
-              <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
-                {conferences.map(v => <VenueCard key={v.id} venue={v} dbUserId={dbUserId} areaMap={areaMap} onFollowChange={handleFollowChange} />)}
-              </div>
+      {/* Layout: sidebar + grid */}
+      <div className="flex flex-col lg:flex-row gap-8 items-start">
+        <FilterSidebar
+          q={q} onQChange={setQ}
+          typeFilter={typeFilter} onTypeChange={setTypeFilter}
+          tierFilter={tierFilter} onTierChange={setTierFilter}
+          areaFilter={areaFilter} onAreaChange={setAreaFilter}
+          openOnly={openOnly} onOpenOnlyChange={setOpenOnly}
+          sort={sort} onSortChange={setSort}
+          areas={areas}
+          activeCount={activeCount}
+          onClear={clearAll}
+        />
+
+        <div className="flex-1 space-y-8 w-full">
+          {loading ? (
+            <div className="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-5">
+              {[1,2,3,4,5,6].map(i => <div key={i} className="h-48 bg-slate-100 rounded-xl animate-pulse" />)}
+            </div>
+          ) : venues.length === 0 ? (
+            <div className="bg-white border border-[#c6c6cd] rounded-xl p-16 text-center text-slate-400 space-y-3">
+              <AlertCircle className="w-10 h-10 mx-auto stroke-1 text-slate-400" />
+              <p className="text-sm font-semibold">No venues found matching your filters.</p>
+              <button onClick={clearAll} className="text-xs text-[#006a61] font-bold hover:underline">
+                Clear Filters
+              </button>
+            </div>
+          ) : (
+            <div className="space-y-8">
+              {(typeFilter === '' || typeFilter === 'conference') && conferences.length > 0 && (
+                <div>
+                  <div className="flex items-center gap-3 mb-4">
+                    <span className="w-2 h-2 rounded-full bg-[#006a61]" />
+                    <h3 className="text-[11px] font-bold uppercase tracking-widest text-slate-400">
+                      Conferences ({conferences.length})
+                    </h3>
+                  </div>
+                  <div className="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-5">
+                    {conferences.map(v => (
+                      <VenueCard key={v.id} venue={v} dbUserId={dbUserId} areaMap={areaMap} onFollowChange={handleFollowChange} />
+                    ))}
+                  </div>
+                </div>
+              )}
+              {(typeFilter === '' || typeFilter === 'journal') && journals.length > 0 && (
+                <div>
+                  <div className="flex items-center gap-3 mb-4">
+                    <span className="w-2 h-2 rounded-full bg-sky-500" />
+                    <h3 className="text-[11px] font-bold uppercase tracking-widest text-slate-400">
+                      Journals ({journals.length})
+                    </h3>
+                  </div>
+                  <div className="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-5">
+                    {journals.map(v => (
+                      <VenueCard key={v.id} venue={v} dbUserId={dbUserId} areaMap={areaMap} onFollowChange={handleFollowChange} />
+                    ))}
+                  </div>
+                </div>
+              )}
             </div>
           )}
-          {(typeFilter === '' || typeFilter === 'journal') && journals.length > 0 && (
-            <div>
-              <div className="flex items-center gap-3 mb-4">
-                <span className="w-2 h-2 rounded-full bg-sky-500" />
-                <h3 className="text-[11px] font-black uppercase tracking-widest text-slate-400">Journals ({journals.length})</h3>
-              </div>
-              <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
-                {journals.map(v => <VenueCard key={v.id} venue={v} dbUserId={dbUserId} areaMap={areaMap} onFollowChange={handleFollowChange} />)}
-              </div>
-            </div>
-          )}
         </div>
-      )}
+      </div>
     </div>
   );
 };

@@ -15,38 +15,39 @@ import FellowshipsBrowse from './components/fellowships/FellowshipsBrowse';
 import FellowshipDetail from './components/fellowships/FellowshipDetail';
 import ProfileView from './components/profile/ProfileView';
 import SettingsView from './components/profile/SettingsView';
+import IngestionAdmin from './components/admin/IngestionAdmin';
 
 import type { RexiveUser, UserProfile, Notification } from './types';
 
-// ─── Dark mode helper ────────────────────────────────────────────────────────
-const useDarkMode = () => {
-  const [dark, setDark] = useState(() => window.matchMedia('(prefers-color-scheme: dark)').matches);
-  useEffect(() => {
-    document.documentElement.classList.toggle('dark', dark);
-  }, [dark]);
-  return { dark, toggle: () => setDark(d => !d) };
-};
+// Admin gate: emails in VITE_ADMIN_EMAILS (comma-separated). Empty = open in dev,
+// mirroring the server's ADMIN_EMAILS behaviour.
+const ADMIN_EMAILS = (import.meta.env.VITE_ADMIN_EMAILS ?? '')
+  .split(',').map((s: string) => s.trim().toLowerCase()).filter(Boolean);
+
+const isAdminEmail = (email: string | null | undefined): boolean =>
+  ADMIN_EMAILS.length === 0 || (!!email && ADMIN_EMAILS.includes(email.toLowerCase()));
 
 // ─── Protected layout ────────────────────────────────────────────────────────
 const AppLayout: React.FC<{
   rexUser: RexiveUser;
   profile: UserProfile | null;
   notifications: Notification[];
+  isAdmin: boolean;
   onMarkAllRead: () => void;
   onProfileUpdate: () => void;
   onSignOut: () => void;
-}> = ({ rexUser, profile, notifications, onMarkAllRead, onProfileUpdate, onSignOut }) => {
+}> = ({ rexUser, profile, notifications, isAdmin, onMarkAllRead, onProfileUpdate, onSignOut }) => {
   const navigate = useNavigate();
 
   const handleVenueClick = (id: string) => navigate(`/venues/${id}`);
   const hasProfile = !!profile?.has_vector;
 
   return (
-    <div className="flex min-h-screen bg-slate-50 dark:bg-zinc-950">
-      <Sidebar dbUserId={rexUser.user_id} onVenueClick={handleVenueClick} />
-      <div className="ml-64 flex-1 flex flex-col min-h-screen">
+    <div className="flex min-h-screen bg-page">
+      <Sidebar dbUserId={rexUser.user_id} isAdmin={isAdmin} onVenueClick={handleVenueClick} onSignOut={onSignOut} />
+      <div className="ml-64 flex-1 flex flex-col min-h-screen bg-page">
         <Header notifications={notifications} onMarkAllRead={onMarkAllRead} />
-        <main className="flex-1 p-8 max-w-6xl w-full mx-auto">
+        <main className="flex-1 p-8 max-w-6xl w-full mx-auto bg-page">
           <Routes>
             <Route path="/" element={
               <ForYouHome dbUserId={rexUser.user_id} hasProfile={hasProfile} profile={profile} />
@@ -59,6 +60,7 @@ const AppLayout: React.FC<{
             <Route path="/settings" element={
               <SettingsView user={rexUser} profile={profile} onProfileUpdate={onProfileUpdate} onSignOut={onSignOut} />
             } />
+            {isAdmin && <Route path="/admin/ingestion" element={<IngestionAdmin />} />}
             <Route path="*" element={<Navigate to="/" replace />} />
           </Routes>
         </main>
@@ -80,7 +82,9 @@ const FellowshipDetailPage: React.FC<{ dbUserId: number }> = ({ dbUserId }) => {
 
 // ─── Root App ─────────────────────────────────────────────────────────────────
 const App: React.FC = () => {
-  useDarkMode();
+  useEffect(() => {
+    document.documentElement.classList.remove('dark');
+  }, []);
 
   const [firebaseUser, setFirebaseUser] = useState<FirebaseUser | null | undefined>(undefined); // undefined = loading
   const [rexUser,      setRexUser]      = useState<RexiveUser | null>(null);
@@ -160,12 +164,12 @@ const App: React.FC = () => {
   // ── Loading state ──
   if (firebaseUser === undefined || syncLoading) {
     return (
-      <div className="min-h-screen flex items-center justify-center bg-white dark:bg-black">
+      <div className="min-h-screen flex items-center justify-center bg-page">
         <div className="flex flex-col items-center gap-4">
-          <div className="w-10 h-10 bg-black dark:bg-white rounded-xl flex items-center justify-center">
-            <span className="text-white dark:text-black font-black text-xl">R</span>
+          <div className="w-10 h-10 bg-[#131b2e] rounded-xl flex items-center justify-center">
+            <span className="text-white font-black text-xl">R</span>
           </div>
-          <div className="w-6 h-6 border-2 border-slate-200 border-t-black dark:border-neutral-700 dark:border-t-white rounded-full animate-spin" />
+          <div className="w-6 h-6 border-2 border-slate-200 border-t-[#131b2e] rounded-full animate-spin" />
         </div>
       </div>
     );
@@ -196,6 +200,7 @@ const App: React.FC = () => {
         rexUser={rexUser}
         profile={profile}
         notifications={notifications}
+        isAdmin={isAdminEmail(firebaseUser.email)}
         onMarkAllRead={handleMarkAllRead}
         onProfileUpdate={loadProfile}
         onSignOut={handleSignOut}

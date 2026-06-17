@@ -16,6 +16,13 @@ def init_discover(supabase: Client):
     _supabase = supabase
 
 
+def _get_user_id(firebase_uid: str) -> int | None:
+    user_row = _supabase.table("users").select("user_id").eq("firebase_uid", firebase_uid).single().execute()
+    if not user_row.data:
+        return None
+    return user_row.data["user_id"]
+
+
 def _get_user_vector(firebase_uid: str) -> Optional[list]:
     user_row = _supabase.table("users").select("user_id").eq("firebase_uid", firebase_uid).single().execute()
     if not user_row.data:
@@ -27,6 +34,15 @@ def _get_user_vector(firebase_uid: str) -> Optional[list]:
     return prof_row.data["problem_vector"]
 
 
+def _user_has_labels(user_id: int) -> bool:
+    """Check if user has any taxonomy interest labels selected."""
+    try:
+        res = _supabase.table("user_interests").select("label_id").eq("user_id", user_id).limit(1).execute()
+        return bool(res.data)
+    except Exception:
+        return False
+
+
 @router.get("/for-you")
 async def for_you(
     limit: int = Query(40, le=80),
@@ -34,8 +50,11 @@ async def for_you(
     firebase_uid: str = Depends(get_current_firebase_uid),
 ):
     vector = _get_user_vector(firebase_uid)
-    if not vector:
-        # Fall back to featured items if no profile vector yet
+    user_id = _get_user_id(firebase_uid)
+    has_labels = user_id is not None and _user_has_labels(user_id)
+
+    if not vector and not has_labels:
+        # Fall back to featured items if no profile vector and no labels
         fellowships = (
             _supabase.table("fellowships")
             .select("id,name,category,funder,deadline,rolling_deadline,website,featured,domain")
@@ -57,6 +76,7 @@ async def for_you(
                 "title":     f["name"],
                 "subtitle":  f.get("funder", ""),
                 "similarity": 0.0,
+                "label_score": 0.0,
                 "deadline":  f.get("deadline"),
                 "url":       f.get("website", ""),
                 "meta":      {"category": f.get("category"), "domain": f.get("domain")},
@@ -68,22 +88,40 @@ async def for_you(
                 "title":     v["acronym"],
                 "subtitle":  v.get("full_name", ""),
                 "similarity": 0.0,
+                "label_score": 0.0,
                 "deadline":  None,
                 "url":       v.get("website", ""),
                 "meta":      {"tier": v.get("core_rank"), "field": v.get("field"), "domain": v.get("domain")},
             })
         return items
 
-    # Call Supabase RPC for unified discovery
-    try:
-        result = _supabase.rpc("match_discovery", {
-            "query_embedding": vector,
-            "match_count":     limit,
-            "match_threshold": min_similarity,
-        }).execute()
-        return result.data or []
-    except Exception:
-        return []
+    # Prefer hybrid ranking when user has taxonomy labels
+    if has_labels:
+        try:
+            result = _supabase.rpc("match_discovery_hybrid", {
+                "p_user_id":        user_id,
+                "query_embedding":  vector,   # may be None
+                "match_count":      limit,
+                "match_threshold":  min_similarity if vector else 0.0,
+                "label_boost":      0.30,
+            }).execute()
+            return result.data or []
+        except Exception:
+            pass  # Fall through to vector-only if hybrid RPC not available
+
+    # Vector-only fallback (original behaviour)
+    if vector:
+        try:
+            result = _supabase.rpc("match_discovery", {
+                "query_embedding": vector,
+                "match_count":     limit,
+                "match_threshold": min_similarity,
+            }).execute()
+            return result.data or []
+        except Exception:
+            return []
+
+    return []
 
 
 @router.get("/venues")

@@ -1,0 +1,275 @@
+--- Page 1 ---
+P a y P a l  P M  A c a d e m y  •  M o d u l e  3 :  A I  i n  P r o d u c t s S l i d e  1  o f  1 7
+Title
+A I  i n  P r o d u c t  T h i n k i n g
+ S e s s i o n 3  •  P a y P a l C a r e e r A c a d e m y
+P a y P a l  P r o d u c t  M a n a g e m e n t  A c a d e m y A  I    i  n    P  r  o  d  u  c  t    T  h  i  n  k  i  n  g
+
+--- Page 2 ---
+P a y P a l  P M  A c a d e m y  •  M o d u l e  3 :  A I  i n  P r o d u c t s S l i d e  2  o f  1 7
+Objectives
+L e a r n i n g  O b j e c t i v e s
+D e m y s t i f y  A I  a n d  u n d e r s t a n d  w h e n  i t  g e n u i n e l y  a d d s  p r o d u c t  v a l u e
+L e a r n  t h e  A I  o p p o r t u n i t y  a s s e s s m e n t  f r a m e w o r k
+E v a l u a t e  A I  u s e  c a s e s  t h r o u g h  a c c u r a c y ,  t r u s t ,  a n d  c o s t  l e n s e s
+U n d e r s t a n d  r e s p o n s i b l e  A I  p r i n c i p l e s  a n d  t h e i r  p r o d u c t  i m p l i c a t i o n s
+A p p l y  c r i t i c a l  t h i n k i n g  b e f o r e  p r o p o s i n g  A I - p o w e r e d  f e a t u r e s
+P a y P a l  P r o d u c t  M a n a g e m e n t  A c a d e m y  A  I    i  n    P  r  o  d  u  c  t    T  h  i  n  k  i  n  g
+
+--- Page 3 ---
+—  S u n d a r  P i c h a i ,  C E O ,  G o o g l e
+P a y P a l  P M  A c a d e m y  •  M o d u l e  3 :  A I  i n  P r o d u c t s S l i d e  3  o f  1 7
+Quote
+T h e  A I  H y p e  C y c l e
+" A I  i s  n e i t h e r  g o i n g  t o  d e s t r o y  t h e  w o r l d  n o r  s o l v e  a l l  i t s  p r o b l e m s .  I t ' s  a  t o o l  t h a t  c a n  b e  i n c r e d i b l y  u s e f u l  w h e n
+a p p l i e d  t h o u g h t f u l l y . "
+P a y P a l  P r o d u c t  M a n a g e m e n t  A c a d e m y A  I    i  n    P  r  o  d  u  c  t    T  h  i  n  k  i  n  g
+
+--- Page 4 ---
+P a y P a l  P M  A c a d e m y  •  M o d u l e  3 :  A I  i n  P r o d u c t s S l i d e  4  o f  1 7
+Framework
+A I  i s  a  C a p a b i l i t y ,  N o t  a  S t r a t e g y
+ T e c h n o l o g y  i n  s e r v i c e  o f  c u s t o m e r  v a l u e
+T h e  c r i t i c a l  q u e s t i o n :  D o e s  A I  m e a n i n g f u l l y  i m p r o v e  t h e  u s e r  e x p e r i e n c e  o r  b u s i n e s s  o u t c o m e ?
+G  o  o  d    A  I    u  s  e  :
+" R e d u c e  m a n u a l  d a t a  e n t r y  b y  a u t o - c a t e g o r i z i n g  e x p e n s e s "
+C  l  e  a  r    u  s  e  r    p  a  i  n  ,    m  e  a  s  u  r  a  b  l  e    i  m  p  r  o  v  e  m  e  n  t
+B  a  d    A  I    u  s  e  :
+" A d d  A I  b e c a u s e  c o m p e t i t o r s  h a v e  i t "
+T  e  c  h  n  o  l  o  g  y  -  f  i  r  s  t  ,    n  o    c  l  e  a  r    u  s  e  r    b  e  n  e  f  i  t
+A I  s h o u l d  b e  i n v i s i b l e  t o  u s e r s — t h e y  s h o u l d  f e e l  t h e  b e n e f i t ,  n o t  t h e  t e c h n o l o g y .
+P a y P a l  P r o d u c t  M a n a g e m e n t  A c a d e m y A  I    i  n    P  r  o  d  u  c  t    T  h  i  n  k  i  n  g
+
+--- Page 5 ---
+P a y P a l  P M  A c a d e m y  •  M o d u l e  3 :  A I  i n  P r o d u c t s S l i d e  5  o f  1 7
+Framework
+W h e n  A I  M a k e s  S e n s e
+ U s e  c a s e s  w h e r e  A I  g e n u i n e l y  a d d s  v a l u e
+P a t t e r n  R e c o g n i t i o n :  C a t e g o r i z a t i o n ,  a n o m a l y  d e t e c t i o n ,  i m a g e  c l a s s i f i c a t i o n
+E  x  a  m  p  l  e  :    F  l  a  g  g  i  n  g    u  n  u  s  u  a  l    e  x  p  e  n  s  e    p  a  t  t  e  r  n  s
+S c a l e :  T a s k s  h u m a n s  c a n ' t  d o  f a s t  e n o u g h  a t  v o l u m e  
+E  x  a  m  p  l  e  :    S  c  a  n  n  i  n  g    m  i  l  l  i  o  n  s    o  f    t  r  a  n  s  a  c  t  i  o  n  s    f  o  r    f  r  a  u  d
+A u t o m a t i o n :  R e d u c i n g  r e p e t i t i v e  m a n u a l  w o r k  
+E  x  a  m  p  l  e  :    A  u  t  o  -  f  i  l  l  i  n  g    e  x  p  e  n  s  e    r  e  p  o  r  t  s    f  r  o  m    r  e  c  e  i  p  t    p  h  o  t  o  s
+P r e d i c t i o n :  F o r e c a s t i n g  o u t c o m e s  b a s e d  o n  h i s t o r i c a l  d a t a  
+E  x  a  m  p  l  e  :    P  r  e  d  i  c  t  i  n  g    m  o  n  t  h  l  y    s  p  e  n  d    b  a  s  e  d    o  n    p  a  s  t    p  a  t  t  e  r  n  s
+P e r s o n a l i z a t i o n :  T a i l o r i n g  e x p e r i e n c e s  t o  i n d i v i d u a l  u s e r s  
+E  x  a  m  p  l  e  :    C  u  s  t  o  m  i  z  i  n  g    t  r  a  v  e  l    r  e  c  o  m  m  e  n  d  a  t  i  o  n  s    b  a  s  e  d    o  n    p  r  e  f  e  r  e  n  c  e  s
+P a y P a l  P r o d u c t  M a n a g e m e n t  A c a d e m y  A  I    i  n    P  r  o  d  u  c  t    T  h  i  n  k  i  n  g
+
+--- Page 6 ---
+P a y P a l  P M  A c a d e m y  •  M o d u l e  3 :  A I  i n  P r o d u c t s S l i d e  6  o f  1 7
+Framework
+T h e  A I  O p p o r t u n i t y  A s s e s s m e n t
+ A  f r a m e w o r k  f o r  e v a l u a t i n g  A I  u s e  c a s e s
+S c o r e  e a c h  d i m e n s i o n  1 - 5 :
+1 .  U s e r  P a i n  S e v e r i t y :  H o w  p a i n f u l  i s  t h e  c u r r e n t  e x p e r i e n c e ?
+2 .  A I  S u i t a b i l i t y :  I s  t h i s  a  p r o b l e m  A I  c a n  a c t u a l l y  s o l v e  w e l l ?
+3 .  D a t a  A v a i l a b i l i t y :  D o  w e  h a v e  q u a l i t y  t r a i n i n g  d a t a ?
+4 .  E r r o r  T o l e r a n c e :  H o w  b a d  i s  i t  w h e n  t h e  A I  i s  w r o n g ?
+5 .  T r u s t  R e q u i r e m e n t :  H o w  m u c h  d o  u s e r s  n e e d  t o  t r u s t  t h e  A I ?
+P r i o r i t i z e  u s e  c a s e s  w i t h :
+•  H i g h  p a i n  +  H i g h  s u i t a b i l i t y  +  G o o d  d a t a
+•  H i g h e r  e r r o r  t o l e r a n c e  O R  l o w e r  t r u s t  r e q u i r e m e n t s
+P a y P a l  P r o d u c t  M a n a g e m e n t  A c a d e m y A  I    i  n    P  r  o  d  u  c  t    T  h  i  n  k  i  n  g
+
+--- Page 7 ---
+P a y P a l  P M  A c a d e m y  •  M o d u l e  3 :  A I  i n  P r o d u c t s S l i d e  7  o f  1 7
+Case Study
+S m a r t S p e n d :  A I  U s e  C a s e s  E v a l u a t e d
+U s e  C a s e  1 :  A u t o - C a t e g o r i z a t i o n  
+•  P a i n :  4 / 5  ( m a n u a l  c a t e g o r i z a t i o n  i s  t e d i o u s )  
+•  S u i t a b i l i t y :  5 / 5  ( c l a s s i f i c a t i o n  i s  A I ' s  s w e e t  s p o t )  
+•  D a t a :  4 / 5  ( r i c h  h i s t o r i c a l  e x p e n s e  d a t a )  
+•  E r r o r  T o l e r a n c e :  4 / 5  ( u s e r s  c a n  e a s i l y  c o r r e c t )  
+S  t  r  o  n  g    c  a  n  d  i  d  a  t  e    f  o  r    A  I
+U s e  C a s e  2 :  E x p e n s e  A p p r o v a l  D e c i s i o n s
+•  P a i n :  3 / 5  ( a p p r o v a l s  a r e n ' t  t h a t  s l o w )
+•  T r u s t :  1 / 5  ( p e o p l e  d o n ' t  t r u s t  A I  w i t h  a p p r o v a l  a u t h o r i t y )
+•  E r r o r  T o l e r a n c e :  1 / 5  ( w r o n g  a p p r o v a l s  a r e  c o s t l y )
+A  I    c  a  n    a  s  s  i  s  t  ,    n  o  t    d  e  c  i  d  e
+P a y P a l  P r o d u c t  M a n a g e m e n t  A c a d e m y  A  I    i  n    P  r  o  d  u  c  t    T  h  i  n  k  i  n  g
+S m a r t S p e n d
+
+--- Page 8 ---
+P a y P a l  P M  A c a d e m y  •  M o d u l e  3 :  A I  i n  P r o d u c t s S l i d e  8  o f  1 7
+Case Study
+S m a r t S p e n d :  A I  F e a t u r e  D e e p  D i v e
+E x p e n s e  C a t e g o r i z a t i o n :
+•  M L  c l a s s i f i e s  e x p e n s e s  i n t o  b u d g e t  c a t e g o r i e s
+•  L e a r n s  f r o m  u s e r  c o r r e c t i o n s  o v e r  t i m e
+•  S h o w s  c o n f i d e n c e  s c o r e s :  " 9 0 %  s u r e  t h i s  i s  T r a v e l "
+A n o m a l y  D e t e c t i o n :
+•  F l a g s  u n u s u a l  s p e n d i n g  p a t t e r n s  f o r  r e v i e w
+•  R e d u c e s  f r a u d  r i s k  w i t h o u t  b l o c k i n g  l e g i t i m a t e  e x p e n s e s
+•  P M  d e c i s i o n :  A l e r t  v s .  b l o c k  t h r e s h o l d
+R e c e i p t  O C R  ( O p t i c a l  C h a r a c t e r  R e c o g n i t i o n ) :
+•  E x t r a c t s  v e n d o r ,  a m o u n t ,  d a t e  f r o m  p h o t o s  a u t o m a t i c a l l y
+•  S u c c e s s  m e t r i c :  A c c u r a c y  r a t e  > 9 5 %
+•  F a l l b a c k :  E a s y  m a n u a l  c o r r e c t i o n  U I
+P a y P a l  P r o d u c t  M a n a g e m e n t  A c a d e m y   A  I    i  n    P  r  o  d  u  c  t    T  h  i  n  k  i  n  g
+S m a r t S p e n d
+
+--- Page 9 ---
+P a y P a l  P M  A c a d e m y  •  M o d u l e  3 :  A I  i n  P r o d u c t s S l i d e  9  o f  1 7
+Framework
+A I  R i s k  C o n s i d e r a t i o n s
+ W h a t  c o u l d  g o  w r o n g  w i t h  A I  f e a t u r e s ?
+A c c u r a c y  R i s k :
+•  W h a t  h a p p e n s  w h e n  t h e  A I  i s  w r o n g ?
+•  W h a t ' s  t h e  c o s t  o f  a  f a l s e  p o s i t i v e  v s .  f a l s e  n e g a t i v e ?
+•  W h a t ' s  t h e  m i n i m u m  a c c u r a c y  t h r e s h o l d  f o r  u s e r  t r u s t ?
+B i a s  R i s k :
+•  D o e s  t r a i n i n g  d a t a  r e f l e c t  d i v e r s e  u s e r  p o p u l a t i o n s ?
+•  C o u l d  t h e  A I  d i s c r i m i n a t e  a g a i n s t  c e r t a i n  g r o u p s ?
+•  H o w  w i l l  w e  a u d i t  f o r  b i a s ?
+T r u s t  R i s k :
+•  W i l l  u s e r s  t r u s t  A I  d e c i s i o n s  w i t h  t h e i r  m o n e y / d a t a ?
+•  H o w  d o  w e  b u i l d  t r u s t  o v e r  t i m e ?
+•  W h a t  t r a n s p a r e n c y  d o  u s e r s  n e e d ?
+P a y P a l  P r o d u c t  M a n a g e m e n t  A c a d e m y A  I    i  n    P  r  o  d  u  c  t    T  h  i  n  k  i  n  g
+
+--- Page 10 ---
+P a y P a l  P M  A c a d e m y  •  M o d u l e  3 :  A I  i n  P r o d u c t s S l i d e  1 0  o f  1 7
+Framework
+D e s i g n i n g  f o r  A I  F a i l u r e
+ B e c a u s e  A I  w i l l  f a i l — p l a n  f o r  i t
+S h o w  c o n f i d e n c e :  " 8 5 %  c o n f i d e n t  t h i s  i s  a  r e s t a u r a n t  e x p e n s e "
+M a k e  c o r r e c t i o n  e a s y :  O n e - t a p  c a t e g o r y  c h a n g e
+L e a r n  f r o m  c o r r e c t i o n s :  I m p r o v e  t h e  m o d e l  o v e r  t i m e
+S e t  e x p e c t a t i o n s :  " A I  s u g g e s t i o n s  m a y  n o t  a l w a y s  b e  p e r f e c t "
+P r o v i d e  f a l l b a c k s :  M a n u a l  e n t r y  i s  a l w a y s  a v a i l a b l e
+M o n i t o r  i n  p r o d u c t i o n :  T r a c k  a c c u r a c y  a n d  u s e r  c o r r e c t i o n s
+P a y P a l  P r o d u c t  M a n a g e m e n t  A c a d e m y A  I    i  n    P  r  o  d  u  c  t    T  h  i  n  k  i  n  g
+
+--- Page 11 ---
+P a y P a l  P M  A c a d e m y  •  M o d u l e  3 :  A I  i n  P r o d u c t s S l i d e  1 1  o f  1 7
+Framework
+R e s p o n s i b l e  A I  P r i n c i p l e s
+ E t h i c s  i n  A I  p r o d u c t  d e v e l o p m e n t
+T r a n s p a r e n c y :  U s e r s  s h o u l d  k n o w  w h e n  A I  i s  b e i n g  u s e d
+"  T  h  i  s    r  e  c  o  m  m  e  n  d  a  t  i  o  n    i  s    A  I  -  g  e  n  e  r  a  t  e  d  "
+E x p l a i n a b i l i t y :  U s e r s  s h o u l d  u n d e r s t a n d  w h y  A I  m a d e  a  d e c i s i o n
+ "  W  e    c  a  t  e  g  o  r  i  z  e  d    t  h  i  s    a  s    T  r  a  v  e  l    b  e  c  a  u  s  e    o  f    t  h  e    h  o  t  e  l    n  a  m  e  "
+F a i r n e s s :  A I  s h o u l d  n o t  d i s c r i m i n a t e  a g a i n s t  p r o t e c t e d  g r o u p s
+R  e  g  u  l  a  r    b  i  a  s    a  u  d  i  t  s  ,    d  i  v  e  r  s  e    t  r  a  i  n  i  n  g    d  a  t  a
+H u m a n  o v e r s i g h t :  H u m a n s  s h o u l d  r e m a i n  i n  c o n t r o l  o f  i m p o r t a n t  d e c i s i o n s
+A  I    a  s  s  i  s  t  s  ,    h  u  m  a  n  s    d  e  c  i  d  e    f  o  r    h  i  g  h  -  s  t  a  k  e  s    c  h  o  i  c  e  s
+P r i v a c y :  A I  s h o u l d  m i n i m i z e  d a t a  c o l l e c t i o n  a n d  p r o t e c t  u s e r  i n f o r m a t i o n
+U  s  e    o  n  l  y    n  e  c  e  s  s  a  r  y    d  a  t  a  ,    a  n  o  n  y  m  i  z  e    w  h  e  r  e    p  o  s  s  i  b  l  e
+P a y P a l  P r o d u c t  M a n a g e m e n t  A c a d e m y  A  I    i  n    P  r  o  d  u  c  t    T  h  i  n  k  i  n  g
+
+--- Page 12 ---
+P a y P a l  P M  A c a d e m y  •  M o d u l e  3 :  A I  i n  P r o d u c t s S l i d e  1 2  o f  1 7
+Framework
+A I  B u i l d  v s  B u y  D e c i s i o n
+ W h e n  t o  u s e  o f f - t h e - s h e l f  A I  v s  c u s t o m  m o d e l s
+U s e  o f f - t h e - s h e l f  A I  w h e n :
+•  S t a n d a r d  u s e  c a s e  ( O C R ,  s e n t i m e n t ,  t r a n s l a t i o n )
+•  S p e e d  t o  m a r k e t  m a t t e r s  m o r e  t h a n  d i f f e r e n t i a t i o n
+•  L i m i t e d  M L  e n g i n e e r i n g  r e s o u r c e s
+B u i l d  c u s t o m  m o d e l s  w h e n :
+•  U n i q u e  p r o b l e m  r e q u i r i n g  s p e c i a l i z e d  t r a i n i n g
+•  A I  i s  a  c o r e  p r o d u c t  d i f f e r e n t i a t o r
+•  Y o u  h a v e  p r o p r i e t a r y  t r a i n i n g  d a t a
+•  O f f - t h e - s h e l f  a c c u r a c y  i s n ' t  s u f f i c i e n t
+H y b r i d  a p p r o a c h :  S t a r t  w i t h  o f f - t h e - s h e l f ,  c u s t o m i z e  o v e r  t i m e  a s  y o u  g a t h e r  d a t a .
+P a y P a l  P r o d u c t  M a n a g e m e n t  A c a d e m y  A  I    i  n    P  r  o  d  u  c  t    T  h  i  n  k  i  n  g
+
+--- Page 13 ---
+P a y P a l  P M  A c a d e m y  •  M o d u l e  3 :  A I  i n  P r o d u c t s S l i d e  1 3  o f  1 7
+Case Study
+T r a v e l M a t e :  A I  O p p o r t u n i t i e s
+H i g h - P o t e n t i a l  A I  F e a t u r e s :
+S m a r t  R e c o m m e n d a t i o n s :
+" B a s e d  o n  y o u r  g r o u p  p r e f e r e n c e s ,  t r y  t h e s e  d e s t i n a t i o n s "
+•  N e e d s :  U s e r  p r e f e r e n c e s ,  p a s t  t r i p  d a t a ,  r e v i e w  c o r p u s
+•  R i s k :  R e c o m m e n d a t i o n s  f e e l  g e n e r i c  o r  w r o n g
+D y n a m i c  P r i c e  A l e r t s :
+" F l i g h t  p r i c e s  f o r  y o u r  t r i p  j u s t  d r o p p e d  2 0 % "
+•  N e e d s :  P r i c e  p r e d i c t i o n  m o d e l s ,  h i s t o r i c a l  f a r e  d a t a
+•  R i s k :  A l e r t  f a t i g u e  i f  t o o  f r e q u e n t
+E x p e n s e  P r e d i c t i o n s :
+" Y o u r  g r o u p  t y p i c a l l y  s p e n d s  $ X  o n  s i m i l a r  t r i p s "
+•  N e e d s :  S p e n d i n g  h i s t o r y ,  d e s t i n a t i o n  c o s t  d a t a
+•  T r u s t :  U s e r s  m a y  f e e l  s u r v e i l l e d
+P a y P a l  P r o d u c t  M a n a g e m e n t  A c a d e m y   A  I    i  n    P  r  o  d  u  c  t    T  h  i  n  k  i  n  g
+T r a v e l M a t e
+
+--- Page 14 ---
+P a y P a l  P M  A c a d e m y  •  M o d u l e  3 :  A I  i n  P r o d u c t s S l i d e  1 4  o f  1 7
+Framework
+M e a s u r i n g  A I  S u c c e s s
+ M e t r i c s  t h a t  m a t t e r  f o r  A I  f e a t u r e s
+P r o d u c t  M e t r i c s  ( u s e r - f a c i n g ) :
+•  A c c e p t a n c e  r a t e :  D o  u s e r s  a c c e p t  A I  s u g g e s t i o n s ?
+•  C o r r e c t i o n  r a t e :  H o w  o f t e n  d o  u s e r s  o v e r r i d e  A I ?
+•  T a s k  c o m p l e t i o n  t i m e :  I s  t h e  A I  s a v i n g  t i m e ?
+•  U s e r  s a t i s f a c t i o n :  D o  u s e r s  t r u s t  a n d  v a l u e  t h e  A I ?
+M o d e l  M e t r i c s  ( t e c h n i c a l ) :
+•  P r e c i s i o n :  O f  p o s i t i v e  p r e d i c t i o n s ,  h o w  m a n y  w e r e  c o r r e c t ?
+•  R e c a l l :  O f  a c t u a l  p o s i t i v e s ,  h o w  m a n y  d i d  w e  c a t c h ?
+•  F 1  S c o r e :  B a l a n c e  o f  p r e c i s i o n  a n d  r e c a l l
+P a y P a l  P r o d u c t  M a n a g e m e n t  A c a d e m y  A  I    i  n    P  r  o  d  u  c  t    T  h  i  n  k  i  n  g
+
+--- Page 15 ---
+P a y P a l  P M  A c a d e m y  •  M o d u l e  3 :  A I  i n  P r o d u c t s S l i d e  1 5  o f  1 7
+Exercise
+M i r o  E x e r c i s e :  T r a v e l M a t e  A I  E v a l u a t i o n
+ A p p l y  c r i t i c a l  A I  t h i n k i n g
+Exercise Steps:
+1 .
+2 .
+3 .
+4 .
+5 .
+6 .
+7 .
+B r a i n s t o r m  5 +  p o t e n t i a l  A I  f e a t u r e s  f o r  T r a v e l M a t e
+S e l e c t  y o u r  t o p  c a n d i d a t e  a n d  c o m p l e t e  t h e  A I  O p p o r t u n i t y  A s s e s s m e n t  ( s c o r e  1 - 5  f o r  e a c h  d i m e n s i o n )
+D e f i n e  t h e  s p e c i f i c  u s e r  p r o b l e m  t h i s  A I  f e a t u r e  s o l v e s
+D e s c r i b e  h o w  y o u  w o u l d  m e a s u r e  s u c c e s s  ( m o d e l  +  p r o d u c t  m e t r i c s )
+L i s t  2 - 3  r i s k s  r e l a t e d  t o  a c c u r a c y ,  b i a s ,  t r u s t ,  o r  c o s t
+D e s i g n  f o r  f a i l u r e :  W h a t  h a p p e n s  w h e n  t h e  A I  i s  w r o n g ?
+M a k e  a  r e c o m m e n d a t i o n :  B u i l d ,  b u y ,  o r  s k i p ?
+P a y P a l  P r o d u c t  M a n a g e m e n t  A c a d e m y A  I    i  n    P  r  o  d  u  c  t    T  h  i  n  k  i  n  g
+
+--- Page 16 ---
+P a y P a l  P M  A c a d e m y  •  M o d u l e  3 :  A I  i n  P r o d u c t s
+•  A I  F E A T U R E :  _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+•
+•  O P P O R T U N I T Y  A S S E S S M E N T  ( 1 - 5  e a c h ) :
+ •   % ¡    U  s  e  r    P  a  i  n    S  e  v  e  r  i  t  y  :    _  _  _
+ •   % ¡    A  I    S  u  i  t  a  b  i  l  i  t  y  :    _  _  _
+ •   % ¡    D  a  t  a    A  v  a  i  l  a  b  i  l  i  t  y  :    _  _  _
+ •   % ¡    E  r  r  o  r    T  o  l  e  r  a  n  c  e  :    _  _  _
+ •   % ¡    T  r  u  s  t    R  e  q  u  i  r  e  m  e  n  t  :    _  _  _
+•
+•  R I S K  M I T I G A T I O N :
+ •   % ¡    W  h  a  t    h  a  p  p  e  n  s    w  h  e  n    A  I    i  s    w  r  o  n  g  ?    _  _  _  _  _  _  _  _  _  _  _  _  _  _  _
+ •   % ¡    H  o  w    w  i  l  l    w  e    a  u  d  i  t    f  o  r    b  i  a  s  ?    _  _  _  _  _  _  _  _  _  _  _  _  _  _  _
+ •   % ¡    H  o  w    w  i  l  l    w  e    b  u  i  l  d    u  s  e  r    t  r  u  s  t  ?    _  _  _  _  _  _  _  _  _  _  _  _  _  _  _
+•
+•  S U C C E S S  M E T R I C S :
+ •   % ¡    M  o  d  e  l    m  e  t  r  i  c  :    _  _  _  _  _  _  _  _  _  _  _  _  _  _  _
+ •   % ¡    P  r  o  d  u  c  t    m  e  t  r  i  c  :    _  _  _  _  _  _  _  _  _  _  _  _  _  _  _
+•
+ •    D  E  C  I  S  I  O  N  :   % ¡    B  u  i  l  d    c  u  s  t  o  m   % ¡    B  u  y    o  f  f  -  t  h  e  -  s  h  e  l  f   % ¡    S  k  i  p
+S l i d e  1 6  o f  1 7
+Takeaway
+A I  P r o d u c t  E v a l u a t i o n  T e m p l a t e
+Takeaway Template
+P a y P a l  P r o d u c t  M a n a g e m e n t  A c a d e m y  A  I    i  n    P  r  o  d  u  c  t    T  h  i  n  k  i  n  g
+
+--- Page 17 ---
+P a y P a l  P M  A c a d e m y  •  M o d u l e  3 :  A I  i n  P r o d u c t s S l i d e  1 7  o f  1 7
+Content
+K e y  T a k e a w a y s
+A I  i s  a  c a p a b i l i t y ,  n o t  a  s t r a t e g y — e v a l u a t e  i t  l i k e  a n y  p r o d u c t  d e c i s i o n
+A I  e x c e l s  a t  p a t t e r n  r e c o g n i t i o n ,  s c a l e ,  p e r s o n a l i z a t i o n ,  p r e d i c t i o n ,  a u t o m a t i o n
+S c o r e  o p p o r t u n i t i e s  o n  p a i n ,  s u i t a b i l i t y ,  d a t a ,  e r r o r  t o l e r a n c e ,  t r u s t
+D e s i g n  f o r  A I  f a i l u r e :  s h o w  c o n f i d e n c e ,  m a k e  c o r r e c t i o n  e a s y ,  l e a r n  f r o m  m i s t a k e s
+F o l l o w  r e s p o n s i b l e  A I  p r i n c i p l e s :  t r a n s p a r e n c y ,  e x p l a i n a b i l i t y ,  f a i r n e s s ,  h u m a n  o v e r s i g h t
+B u i l d  v s  b u y :  S t a r t  w i t h  o f f - t h e - s h e l f ,  c u s t o m i z e  a s  y o u  g a t h e r  d a t a
+M e a s u r e  b o t h  m o d e l  m e t r i c s  ( p r e c i s i o n ,  r e c a l l )  a n d  p r o d u c t  m e t r i c s  ( a c c e p t a n c e ,  s a t i s f a c t i o n )
+P a y P a l  P r o d u c t  M a n a g e m e n t  A c a d e m y  A  I    i  n    P  r  o  d  u  c  t    T  h  i  n  k  i  n  g
